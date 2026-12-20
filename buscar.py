@@ -36,17 +36,33 @@ MODELOS = {
     "Hikoki 18V": (r"hikoki|hitachi", "hikoki 18v"),
     "Worx 20V": (r"worx", "worx 20v"),
     "Stanley FatMax V20": (r"stanley", "stanley fatmax 18v"),
+    # 20/12 noche: más marcas con producto de sobra (la web solo muestra las que tienen MINIMO_ACCESORIOS)
+    "Dremel": (r"dremel", "dremel"),
+    "Skil": (r"\bskil\b", "skil"),
+    "Stayer": (r"stayer", "stayer"),
+    "Fartools": (r"fartools", "fartools"),
+    "Wolfcraft": (r"wolfcraft", "wolfcraft"),
+    "Irwin": (r"irwin", "irwin"),
+    "Bahco": (r"bahco", "bahco"),
+    "Silverline": (r"silverline", "silverline"),
+    "Karcher": (r"k[aä]rcher", "karcher"),
 }
 # tipos de herramienta que se buscan de cada plataforma, como mucho POR_CONSULTA productos de cada uno (variedad)
 CONSULTAS_MODELO = ["taladro percutor", "atornillador", "atornillador de impacto", "amoladora", "sierra circular",
                     "sierra de calar", "lijadora", "multiherramienta", "bateria", "cargador", "kit combo",
                     "solo cuerpo", "aspirador", "linterna foco", "caja herramientas"]
-POR_CONSULTA = 4
+POR_CONSULTA = 6
+
+
+# marcas sin sistema de batería propio: se buscan por tipo de herramienta, no por «solo cuerpo» ni cargador
+CONSULTAS_MARCA = ["herramientas", "taladro", "atornillador", "sierra", "amoladora", "lijadora", "juego brocas",
+                   "caja herramientas", "llaves", "set"]
+SIN_BATERIA = {"Dremel", "Skil", "Stayer", "Fartools", "Wolfcraft", "Irwin", "Bahco", "Silverline", "Karcher"}
 
 
 def consultas_de_modelo(nombre):
     base = MODELOS[nombre][1]
-    return [f"{q} {base}" for q in CONSULTAS_MODELO]
+    return [f"{q} {base}" for q in (CONSULTAS_MARCA if nombre in SIN_BATERIA else CONSULTAS_MODELO)]
 
 
 # chollos de cualquier marca (tema = grupo del catalogo = sitio/src/core/categorias.ts CATEGORIA_DE_GRUPO)
