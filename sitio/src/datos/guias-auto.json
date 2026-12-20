@@ -69,5 +69,248 @@
       }
     ],
     "publicar": "2026-12-20"
+  },
+  {
+    "slug": "sierras-de-calar-bosch-professional-18v-comparativa",
+    "titulo": "Sierras de calar Bosch Professional 18V: cuál elegir (comparativa)",
+    "h1": "Sierras de calar Bosch Professional 18V: GST 18V-125 B vs GST 18V-LI S",
+    "descripcion": "Comparamos las sierras de calar Bosch Professional 18V System GST 18V-125 B y GST 18V-LI S según sus prestaciones y equipamiento.",
+    "resumen": "Qué cambia entre la sierra de calar GST 18V-125 B y la GST 18V-LI S de Bosch Professional.",
+    "intro": [
+      "Las dos sierras de calar pertenecen a la plataforma Bosch Professional 18V System y funcionan con baterías compatibles, pero ofrecen distinto tipo de empuñadura y equipamiento.",
+      "En corto: si buscas motor Brushless, empuñadura de estribo y realizar cortes biselados en ángulos de hasta 45°, la GST 18V-125 B encaja mejor; si prefieres empuñadura recta para cortar desde abajo e incluye 3 hojas de sierra, conviene la GST 18V-LI S."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 21 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "bosch-professional-18v-system-sierra-de-calar-a-bateria-b0bs9rnd5n",
+        "bosch-professional-18v-system-gst-18v-li-s"
+      ],
+      "nombres": [
+        "Bosch GST 18V-125 B",
+        "Bosch GST 18V-LI S"
+      ],
+      "filas": [
+        [
+          "Diseño de empuñadura",
+          "Empuñadura de estribo",
+          "Empuñadura recta estrecha"
+        ],
+        [
+          "Motor",
+          "Brushless sin escobillas",
+          "No consta"
+        ],
+        [
+          "Cortes biselados",
+          "Ángulos de hasta 45°",
+          "No consta"
+        ],
+        [
+          "Profundidad de corte",
+          "No consta",
+          "120 mm"
+        ],
+        [
+          "Accesorios incluidos",
+          "Maletín L-BOXX y zapata de plástico extraíble",
+          "3 hojas de sierra, protección contra astillas, bandeja y maletín L-BOXX 136"
+        ],
+        [
+          "Para quién",
+          "Quien busca empuñadura de estribo, motor Brushless y cortes en ángulo de hasta 45°",
+          "Quien busca empuñadura recta para cortar desde abajo e incluye 3 hojas de sierra"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Elige el tipo de empuñadura según la comodidad o si vas a cortar desde abajo.",
+      "Comprueba si necesitas realizar cortes biselados en ángulos de hasta 45°.",
+      "Fíjate si prefieres motor Brushless sin escobillas.",
+      "Revisa los accesorios incluidos como las 3 hojas de sierra o el maletín L-BOXX."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más baterías",
+        "categoria": "baterias"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué accesorios vienen con la GST 18V-LI S?",
+        "respuesta": "Incluye 3 hojas de sierra, protección contra astillas, bandeja para L-BOXX y maletín L-BOXX 136."
+      },
+      {
+        "pregunta": "¿Cuál de las dos sierras de calar permite realizar cortes biselados?",
+        "respuesta": "La GST 18V-125 B permite cortes biselados en ángulos de hasta 45°."
+      },
+      {
+        "pregunta": "¿Llevan luz LED integrada?",
+        "respuesta": "Sí, ambas sierras de calar cuentan con luz LED entre sus características."
+      }
+    ],
+    "publicar": "2026-12-21"
+  },
+  {
+    "slug": "taladros-percutores-black-decker-18v-comparativa",
+    "titulo": "Taladros percutores Black+Decker 18V: BCD003C2K vs BDCHD18KB",
+    "h1": "Taladros percutores Black+Decker 18V: BCD003C2K-QW vs BDCHD18KB-QW",
+    "descripcion": "Comparamos los taladros percutores Black+Decker 18V BCD003C2K-QW y BDCHD18KB-QW según sus especificaciones y equipamiento.",
+    "resumen": "Qué cambia entre el taladro percutor BCD003C2K-QW y el BDCHD18KB-QW de Black+Decker 18V.",
+    "intro": [
+      "Los dos taladros percutores pertenecen a la plataforma Black+Decker 18V y permiten perforar, atornillar y trabajar en mampostería con total libertad sin cables.",
+      "En corto: si buscas un taladro con par de apriete de 45 Nm, acción de percusión de 21000 gpm y cargador de 400 mA, el BCD003C2K-QW encaja mejor; si prefieres 11 ajustes de par para atornillar con control y estuche de transporte, el BDCHD18KB-QW es la opción adecuada."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 21 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "black-decker-taladro-percutor-sin-cable-18-v-2",
+        "black-decker-taladro-percutor-inalambrica-2-x-1-5ah"
+      ],
+      "nombres": [
+        "Black+Decker BCD003C2K-QW",
+        "Black+Decker BDCHD18KB-QW"
+      ],
+      "filas": [
+        [
+          "Par de apriete",
+          "45 Nm",
+          "No consta"
+        ],
+        [
+          "Ajustes de par",
+          "No consta",
+          "11 ajustes de par"
+        ],
+        [
+          "Acción de percusión",
+          "21000 gpm",
+          "Función percutora integrada"
+        ],
+        [
+          "Ajustes de velocidad",
+          "2 velocidades",
+          "2 velocidades"
+        ],
+        [
+          "Baterías y equipamiento",
+          "2 baterías de 1.5 Ah y cargador de 400 mA",
+          "2 baterías de 1.5 Ah, cargador y estuche de transporte"
+        ],
+        [
+          "Para quién",
+          "Quien busca un par de 45 Nm, percusión de 21000 gpm y cargador de 400 mA",
+          "Quien busca 11 ajustes de par y un kit completo con estuche de transporte"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Fíjate en los 11 ajustes de par si necesitas mayor control progresivo al atornillar.",
+      "Comprueba si requieres un par de apriete de 45 Nm para realizar tus tareas de bricolaje.",
+      "Valora si la acción de percusión con 21000 gpm resulta clave para taladrar en mampostería.",
+      "Revisa si prefieres que el kit incluya estuche de transporte para guardar la herramienta y las 2 baterías de 1.5 Ah."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más baterías",
+        "categoria": "baterias"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Cuántas baterías vienen incluidas en estos kits de 18V?",
+        "respuesta": "Ambos kits incluyen 2 baterías de 1.5 Ah."
+      },
+      {
+        "pregunta": "¿Cuál de los dos taladros indica un par de apriete de 45 Nm?",
+        "respuesta": "El modelo BCD003C2K-QW indica un par de apriete de 45 Nm en su ficha."
+      },
+      {
+        "pregunta": "¿Qué modelo cuenta con estuche de transporte?",
+        "respuesta": "El modelo BDCHD18KB-QW incluye estuche de transporte dentro de su kit completo."
+      }
+    ],
+    "publicar": "2026-12-21"
+  },
+  {
+    "slug": "taladros-atornilladores-metabo-18v-comparativa",
+    "titulo": "Taladros atornilladores Metabo 18V: BS 18 Quick vs BS 18 BL Edition",
+    "h1": "Taladros atornilladores Metabo 18V: BS 18 Quick vs BS 18 BL Edition",
+    "descripcion": "Comparamos los taladros atornilladores Metabo 18V BS 18 Quick y BS 18 BL Edition según sus especificaciones, motor y equipamiento.",
+    "resumen": "Qué cambia entre los taladros atornilladores BS 18 Quick y BS 18 BL Edition de Metabo 18V.",
+    "intro": [
+      "Los dos taladros atornilladores pertenecen a la plataforma Metabo 18V y permiten afrontar trabajos de atornillado y taladrado sin cables.",
+      "En corto: si buscas un taladro compacto con sistema de cambio rápido Metabo Quick, 48 Nm de par e incluye maletín MetaBOX 145 sin batería ni cargador, el BS 18 Quick es la opción adecuada; si prefieres un motor sin escobillas con 60 Nm de par, batería de 4.0 Ah y cargador SC 36, el BS 18 BL Edition encaja mejor."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 21 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "metabo-bs-18-quick-taladro-atornillador-de-18-v",
+        "metabo-bs-18-bl-edition-taladro-atornillador-sin-escobillas"
+      ],
+      "nombres": [
+        "Metabo BS 18 Quick",
+        "Metabo BS 18 BL Edition"
+      ],
+      "filas": [
+        [
+          "Par de apriete",
+          "48 Nm",
+          "60 Nm"
+        ],
+        [
+          "Tipo de motor",
+          "No consta",
+          "Motor sin escobillas (Brushless)"
+        ],
+        [
+          "Sistema de cambio",
+          "Sistema Metabo Quick y husillo con hexágono interior",
+          "No consta"
+        ],
+        [
+          "Iluminación",
+          "Luz de trabajo integrada",
+          "Luz de trabajo LED integrada con función de retroiluminación"
+        ],
+        [
+          "Batería y equipamiento",
+          "Incluye MetaBOX 145 y portabrocas (sin batería ni cargador)",
+          "Incluye 1 batería 4.0 Ah, cargador SC 36, portabrocas y maletín"
+        ],
+        [
+          "Para quién",
+          "Quien busca un diseño compacto con sistema Metabo Quick y par de 48 Nm sin batería",
+          "Quien prefiere un motor sin escobillas con 60 Nm de par y un kit que incluye batería de 4.0 Ah y cargador SC 36"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Comprueba si necesitas un par de apriete de 60 Nm o si te basta con 48 Nm para tus tareas.",
+      "Valora si requieres un motor sin escobillas para buscar mayor tiempo de funcionamiento.",
+      "Fíjate en el sistema Metabo Quick y el husillo hexagonal si quieres alternar puntas sin portabrocas.",
+      "Revisa si ya tienes baterías del sistema o te conviene recibir el kit con 1 batería de 4.0 Ah y cargador SC 36."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más baterías",
+        "categoria": "baterias"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Cuál de los dos modelos viene equipado con batería y cargador?",
+        "respuesta": "El modelo BS 18 BL Edition incluye 1 batería de 4.0 Ah y cargador SC 36, mientras que el BS 18 Quick se vende sin batería ni cargador."
+      },
+      {
+        "pregunta": "¿Qué par de apriete declara cada uno de estos modelos?",
+        "respuesta": "El modelo BS 18 Quick declara 48 Nm de par, mientras que el modelo BS 18 BL Edition declara 60 Nm."
+      },
+      {
+        "pregunta": "¿Qué ventajas ofrece el husillo con hexágono interior en el BS 18 Quick?",
+        "respuesta": "Permite colocar puntas de destornillador directamente para trabajar sin necesidad de montar el portabrocas."
+      }
+    ],
+    "publicar": "2026-12-21"
   }
 ]
