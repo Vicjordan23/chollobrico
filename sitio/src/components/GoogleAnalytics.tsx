@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import { NO_MEDIR } from "@/lib/no-medir";
 
 /** Google Analytics 4 con modo de consentimiento: no guarda cookies hasta que aceptas (como Chollesla y Recetas). */
-export const GA_ID = "G-MRFKJSF4E8";
+export const GA_ID = "G-SBHZFG0SD1";
 const CLAVE = "chollobrico-cookies";
 
 type Eleccion = "si" | "no";
