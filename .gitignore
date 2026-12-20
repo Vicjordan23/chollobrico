@@ -1,0 +1,12 @@
+__pycache__/
+.env
+fabrica/reales/*/
+!fabrica/reales/marca/
+fabrica/PUBLICAR/
+web/dist/
+
+sitio/node_modules/
+sitio/.next/
+sitio/.open-next/
+sitio/.wrangler/
+sitio/next-env.d.ts

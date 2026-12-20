@@ -1,0 +1,77 @@
+{
+ "fuente": "Plataformas de batería más habituales en España (criterio editorial, 20/12/2026)",
+ "modelos": [
+  {
+   "id": "makita-18v-lxt",
+   "nombre": "Makita 18V LXT",
+   "busca": "makita 18v",
+   "puesto": 1
+  },
+  {
+   "id": "bosch-professional-18v",
+   "nombre": "Bosch Professional 18V",
+   "busca": "bosch professional 18v",
+   "puesto": 2
+  },
+  {
+   "id": "dewalt-18v-xr",
+   "nombre": "DeWalt 18V XR",
+   "busca": "dewalt 18v",
+   "puesto": 3
+  },
+  {
+   "id": "einhell-power-x-change",
+   "nombre": "Einhell Power X-Change",
+   "busca": "einhell power x-change",
+   "puesto": 4
+  },
+  {
+   "id": "ryobi-one",
+   "nombre": "Ryobi ONE+",
+   "busca": "ryobi one+",
+   "puesto": 5
+  },
+  {
+   "id": "parkside-x20v",
+   "nombre": "Parkside X20V",
+   "busca": "parkside x20v",
+   "puesto": 6
+  },
+  {
+   "id": "milwaukee-m18",
+   "nombre": "Milwaukee M18",
+   "busca": "milwaukee m18",
+   "puesto": 7
+  },
+  {
+   "id": "metabo-18v",
+   "nombre": "Metabo 18V",
+   "busca": "metabo 18v",
+   "puesto": 8
+  },
+  {
+   "id": "black-decker-18v",
+   "nombre": "Black+Decker 18V",
+   "busca": "black decker 18v",
+   "puesto": 9
+  },
+  {
+   "id": "hikoki-18v",
+   "nombre": "Hikoki 18V",
+   "busca": "hikoki 18v",
+   "puesto": 10
+  },
+  {
+   "id": "worx-20v",
+   "nombre": "Worx 20V",
+   "busca": "worx 20v",
+   "puesto": 11
+  },
+  {
+   "id": "stanley-fatmax-v20",
+   "nombre": "Stanley FatMax V20",
+   "busca": "stanley fatmax",
+   "puesto": 12
+  }
+ ]
+}

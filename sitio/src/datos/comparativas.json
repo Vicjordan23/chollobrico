@@ -1,0 +1,122 @@
+[
+  {
+    "id": "taladros",
+    "grupo": "Taladros",
+    "icono": "🔩",
+    "nombre": "Taladros y martillos",
+    "intro": "Taladros atornilladores y percutores de batería y de cable para bricolaje en casa y obra ligera.",
+    "productos": []
+  },
+  {
+    "id": "atornilladores",
+    "grupo": "Taladros",
+    "icono": "🪛",
+    "nombre": "Atornilladores e impacto",
+    "intro": "Atornilladores y llaves de impacto: la herramienta que más se usa en montaje de muebles y mecánica.",
+    "productos": []
+  },
+  {
+    "id": "amoladoras",
+    "grupo": "Corte",
+    "icono": "⚙️",
+    "nombre": "Amoladoras",
+    "intro": "Amoladoras angulares de 115 y 125 mm, con cable y de batería, para cortar y desbastar.",
+    "productos": []
+  },
+  {
+    "id": "sierras",
+    "grupo": "Corte",
+    "icono": "🪚",
+    "nombre": "Sierras",
+    "intro": "Sierras circulares, de calar y sable para cortar madera, metal y tubo.",
+    "productos": []
+  },
+  {
+    "id": "lijadoras",
+    "grupo": "Acabado",
+    "icono": "🧽",
+    "nombre": "Lijadoras",
+    "intro": "Lijadoras orbitales y de banda para dejar la madera lista para pintar o barnizar.",
+    "productos": []
+  },
+  {
+    "id": "multiherramientas",
+    "grupo": "Corte",
+    "icono": "🧰",
+    "nombre": "Multiherramientas",
+    "intro": "Multiherramientas oscilantes para cortes a ras, lijado y raspado en sitios estrechos.",
+    "productos": []
+  },
+  {
+    "id": "baterias",
+    "grupo": "Baterías",
+    "icono": "🔋",
+    "nombre": "Baterías",
+    "intro": "Baterías de 18 V para Makita, Bosch, DeWalt, Einhell y más: la forma más barata de ampliar tu juego.",
+    "productos": []
+  },
+  {
+    "id": "cargadores",
+    "grupo": "Baterías",
+    "icono": "🔌",
+    "nombre": "Cargadores",
+    "intro": "Cargadores rápidos y dobles para las plataformas de batería más comunes.",
+    "productos": []
+  },
+  {
+    "id": "kits-herramientas",
+    "grupo": "Kits",
+    "icono": "📦",
+    "nombre": "Kits y packs",
+    "intro": "Combos de varias máquinas con baterías y cargador, normalmente más baratos que comprar cada pieza.",
+    "productos": []
+  },
+  {
+    "id": "aspiradores-taller",
+    "grupo": "Taller",
+    "icono": "🌀",
+    "nombre": "Aspiradores de taller",
+    "intro": "Aspiradores de agua y polvo y de batería para el taller y el garaje.",
+    "productos": []
+  },
+  {
+    "id": "linternas-trabajo",
+    "grupo": "Taller",
+    "icono": "🔦",
+    "nombre": "Linternas y focos de trabajo",
+    "intro": "Focos led de batería para trabajar de noche o en sitios sin luz.",
+    "productos": []
+  },
+  {
+    "id": "cajas-herramientas",
+    "grupo": "Taller",
+    "icono": "🧳",
+    "nombre": "Cajas y organizadores",
+    "intro": "Cajas, maletines y cajoneras para tener las herramientas ordenadas.",
+    "productos": []
+  },
+  {
+    "id": "brocas-discos",
+    "grupo": "Accesorios",
+    "icono": "🗜️",
+    "nombre": "Brocas, discos y accesorios",
+    "intro": "Juegos de brocas, discos de corte y puntas para sacar partido a tus máquinas.",
+    "productos": []
+  },
+  {
+    "id": "niveles-laser",
+    "grupo": "Medición",
+    "icono": "📏",
+    "nombre": "Niveles y medición",
+    "intro": "Niveles láser y metros láser para colgar, alinear y medir con precisión.",
+    "productos": []
+  },
+  {
+    "id": "compresores",
+    "grupo": "Taller",
+    "icono": "💨",
+    "nombre": "Compresores y pistolas",
+    "intro": "Compresores y pistolas de aire, de clavos y de calor.",
+    "productos": []
+  }
+]

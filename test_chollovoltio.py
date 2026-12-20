@@ -1,0 +1,105 @@
+"""Pruebas sin red, con productos INVENTADOS: py -m unittest"""
+import unittest
+
+import buscar
+import publicar
+
+HOY = "2026-12-12"
+
+
+def item(asin, titulo, precio=29.99, antes=None, stock="IN_STOCK"):
+    oferta = {"availability": {"type": stock}, "price": {"money": {"amount": precio, "currency": "EUR"}}}
+    if antes:
+        oferta["price"]["savingBasis"] = {"money": {"amount": antes}}
+    return {"asin": asin, "itemInfo": {"title": {"displayValue": titulo}},
+            "images": {"primary": {"large": {"url": "https://example.test/f.jpg"}}},
+            "offersV2": {"listings": [oferta]}}
+
+
+class NombreCorto(unittest.TestCase):
+    def test_titulo_que_empieza_por_corchete_no_queda_vacio(self):
+        from reels_dia import nombre_corto
+        self.assertEqual(nombre_corto('[2 pzs] MARCAX Protector de pantalla, para coche'), "MARCAX Protector de pantalla")
+
+    def test_pack_dice_que_es(self):
+        from reels_dia import nombre_corto
+        self.assertEqual(nombre_corto("Pack de 2, Martillo de emergencia, rojo"), "Pack de 2 Martillo de emergencia")
+
+
+class Filtros(unittest.TestCase):
+    def test_no_mezcla_modelos_parecidos(self):
+        self.assertFalse(buscar.modelo_vale("BYD Dolphin Surf", "Alfombrillas para BYD Dolphin 2023"))
+        self.assertFalse(buscar.modelo_vale("BYD Seal", "Alfombrillas BYD Seal U 2025"))
+        self.assertFalse(buscar.modelo_vale("BYD Seal", "Alfombra Maletero BYD Seal 6 DM-i 2025"))
+        self.assertFalse(buscar.modelo_vale("BYD Atto 2", "Alfombrillas BYD Atto 2 DM-i 2025"))
+        self.assertTrue(buscar.modelo_vale("BYD Atto 2", "Alfombrilla BYD Atto 2 (EV)/Atto 2 DM-i"))
+        self.assertFalse(buscar.modelo_vale("Renault 5 E-Tech", "Alfombrillas Renault 5 GT Turbo 1985"))
+        # 17/12/2026: modelos nuevos del top 20
+        self.assertFalse(buscar.modelo_vale("Toyota C-HR+", "Alfombrillas Toyota C-HR 2024 hibrido"))
+        self.assertTrue(buscar.modelo_vale("Toyota C-HR+", "Alfombrillas Toyota C-HR+ electrico 2025"))
+        self.assertTrue(buscar.modelo_vale("Citroën ë-C3", "Alfombrillas Citroën ë-C3 2024"))
+        self.assertFalse(buscar.modelo_vale("Citroën ë-C3", "Alfombrillas Citroen C3 Aircross 2024"))
+        self.assertFalse(buscar.modelo_vale("Mercedes CLA", "Alfombrillas Mercedes CLA C117 2015"))
+        self.assertTrue(buscar.modelo_vale("Volkswagen ID.4", "Protector pantalla VW ID.4 ID.5"))
+        self.assertFalse(buscar.modelo_vale("Kia EV2", "Alfombrillas Kia EV3"))
+        self.assertIn("funda llave byd atto 2", buscar.consultas_de_modelo("BYD Atto 2"))
+        self.assertTrue(buscar.modelo_vale("Kia EV3", "Alfombrillas de goma para Kia EV3 2025"))
+
+    def test_sin_stock_no_entra(self):
+        sin = item("B000000001", "Alfombrillas Kia EV3", stock="OUT_OF_STOCK")
+        self.assertIsNone(buscar.producto_de(sin, "Kia EV3", False, HOY))
+
+
+class Publicacion(unittest.TestCase):
+    def setUp(self):
+        general = buscar.producto_de(item("B000000001", "Inflador de aire portátil", 20, 40), "Inflador", True, HOY)
+        ev3 = [buscar.producto_de(item(f"B00000001{i}", f"Alfombrillas Kia EV3 {i}"), "Kia EV3", False, HOY)
+               for i in range(6)]
+        self.catalogo = [general, *ev3]
+
+    def test_alterna_y_no_publica_precios_viejos(self):
+        primero = publicar.elegir(self.catalogo, [], HOY)
+        self.assertTrue(primero["general"])
+        segundo = publicar.elegir(self.catalogo, [{"asin": primero["asin"], "grupo": "Inflador"}], HOY)
+        self.assertEqual(segundo["grupo"], "Kia EV3")
+        self.assertIsNone(publicar.elegir(self.catalogo, [], "2026-12-13"))
+
+    def test_modelo_con_pocos_productos_no_sale(self):
+        elegido = publicar.elegir(self.catalogo[:4], [{"asin": "x", "grupo": "x"}], HOY)
+        self.assertTrue(elegido["general"])
+
+    def test_mensaje_lleva_etiqueta_y_descuento(self):
+        texto, url = publicar.mensaje(self.catalogo[0], "prueba-21")
+        self.assertEqual(url, "https://www.amazon.es/dp/B000000001?tag=prueba-21")
+        self.assertIn("(-50 %)", texto)
+        self.assertTrue(texto.endswith("(-50 %)"))
+
+    def test_descuento_exagerado_no_se_ensena(self):
+        caro = dict(self.catalogo[0], p=2699, antes=9900)
+        self.assertNotIn("<s>", publicar.mensaje(caro, "prueba-21")[0])
+
+
+class EnlaceEnReels(unittest.TestCase):
+    def test_comentario_de_facebook_lleva_la_ficha_de_la_web(self):
+        import publicar_reels
+        texto = "🌐 Ficha: https://chollobrico.es/chollo/x-y?utm_source=facebook&utm_medium=social&utm_campaign=voltio-x\n"
+        self.assertEqual(publicar_reels.enlace_comentario(texto),
+                         "https://chollobrico.es/chollo/x-y?utm_source=facebook&utm_medium=social&utm_campaign=comentario.voltio-x")
+
+    def test_ficha_desconocida_cae_a_la_portada(self):
+        import reels
+        self.assertEqual(reels.ficha_web("NOEXISTE"), "https://chollobrico.es")
+
+    def test_un_reel_solo_sale_el_dia_de_su_precio(self):
+        import publicar_reels
+        from datetime import datetime
+        ahora = datetime(2026, 12, 18, 14, 50)
+        ayer = {"id": "dia-2026-12-17-1-A", "desde": "2026-12-17 21:00", "facebook": "x"}
+        fecha_ajena = {"id": "dia-2026-12-16-2-B", "desde": "2026-12-18 15:30", "facebook": "x"}
+        hoy = {"id": "dia-2026-12-18-1-C", "desde": "2026-12-18 14:00", "facebook": "x"}
+        self.assertIsNone(publicar_reels.pendiente([ayer, fecha_ajena], {}, ahora))
+        self.assertEqual(publicar_reels.pendiente([ayer, fecha_ajena, hoy], {}, ahora)["id"], hoy["id"])
+
+
+if __name__ == "__main__":
+    unittest.main()
