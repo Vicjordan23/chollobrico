@@ -6,6 +6,6 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Web: `sitio/` (Next.js + OpenNext en Cloudflare Workers, Worker `chollobrico-web`, D1 `chollobrico-estadisticas`). Categorías en `sitio/src/core/categorias.ts` y `sitio/scripts/importar.mjs` (mantener iguales).
 - Idea diferencial: ofertas por plataforma de batería, versión «solo cuerpo».
 - Etiquetas de Amazon (hay que crearlas en Amazon Afiliados): `chollobrico-21` (búsqueda), `chollobricoweb-21` (web), `chollobricotg-21` (Telegram).
-- Telegram: @ChollobricoES (por crear). Redes: Facebook, Instagram, TikTok; la clave interna de marca en los vídeos es `brico`.
+- Telegram: @chollobrico_es (por crear). Redes: Facebook, Instagram, TikTok; la clave interna de marca en los vídeos es `brico`.
 - Hasta el lanzamiento la web NO se indexa (`NEXT_PUBLIC_INDEXAR=si` en Cloudflare para activarlo).
 - Pendiente: textos de guías y comparativas propios (ahora solo hay rankings generados y los artículos automáticos de Gemini), fotos de plataformas, hubs escritos a mano.

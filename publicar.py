@@ -151,7 +151,7 @@ def main():
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     if not token:
         sys.exit("Falta TELEGRAM_BOT_TOKEN")
-    chat = os.environ.get("TELEGRAM_CHAT") or "@ChollobricoES"
+    chat = os.environ.get("TELEGRAM_CHAT") or "@chollobrico_es"
     boton = {"inline_keyboard": [[{"text": "🛒 Ver en Amazon", "url": url}]]}
     try:
         enviar(token, chat, p, texto, boton)

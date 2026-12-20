@@ -173,7 +173,7 @@ def panel_cierre_brico(p):
     d.text((w // 2, 160), "Chollobrico", font=fuente("Montserrat-Black.ttf", 92), fill="white", anchor="mm")
     d.rounded_rectangle([w // 2 - 380, 232, w // 2 + 380, 304], 36, fill=(255, 196, 0, 255))
     d.text((w // 2, 268), "chollobrico.es", font=fuente("Montserrat-Black.ttf", 42), fill=(11, 23, 48), anchor="mm")
-    d.text((w // 2, 346), "Telegram: t.me/ChollobricoES", font=fuente("Montserrat-SemiBold.ttf", 36), fill=(205, 207, 213), anchor="mm")
+    d.text((w // 2, 346), "Telegram: t.me/chollobrico_es", font=fuente("Montserrat-SemiBold.ttf", 36), fill=(205, 207, 213), anchor="mm")
     if p.get("precio"):
         d.text((w // 2, 404), "%s en Amazon el %s" % (p["precio"], p["fecha_precio"][:5]),
                font=fuente("Montserrat-Medium.ttf", 30), fill=(170, 172, 180), anchor="mm")
@@ -666,7 +666,7 @@ def textos_brico(g, p):
         enlace = web(red.lower())
         linea_web = "🌐 Ficha con fotos y precio: " + enlace if red == "Facebook" else "🌐 Ficha y más chollos: chollobrico.es (enlace en la bio)"
         base = ["⚡ %s" % (g.get("resumen") or p["corto"]), "💶 %s en Amazon (precio del %s)" % (p["precio"], p["fecha_precio"][:5]), "",
-                linea_web, "📢 Telegram: t.me/ChollobricoES", "",
+                linea_web, "📢 Telegram: t.me/chollobrico_es", "",
                 "#Bricolaje #Herramientas #Chollos %s" % p.get("etiqueta_extra", "")]
         salida.append("\n".join(["## " + red, "TITULO: " + g["titulo"]] + base + [""]))
     return "\n".join(salida)

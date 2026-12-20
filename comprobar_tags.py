@@ -3,7 +3,7 @@
 
 Etiquetas de la marca (todas en la misma cuenta de Amazon Afiliados):
     chollobricoweb-21   la web chollobrico.es (botones «Ver en Amazon», cesta, salida /ir/)
-    chollobricotg-21    el canal de Telegram @ChollobricoES
+    chollobricotg-21    el canal de Telegram @chollobrico_es
     chollobrico-21      la búsqueda del catálogo (AMAZON_TAG de GitHub); no sale en enlaces públicos nuevos
 
 Dos modos:
