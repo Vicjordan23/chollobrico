@@ -1,1 +1,7 @@
-{}
+{
+ "generado": "2026-12-20T20:44:27Z",
+ "dias": 7,
+ "facebook": null,
+ "instagram": null,
+ "error": "Falta el secreto FB_PAGE_TOKEN"
+}
