@@ -1,1 +1,73 @@
-[]
+[
+  {
+    "slug": "baterias-ryobi-18v-one-comparativa",
+    "titulo": "Baterías Ryobi 18V ONE+: cuál elegir (comparativa)",
+    "h1": "Baterías Ryobi 18V ONE+: 4.0 Ah o kit con cargador",
+    "descripcion": "Comparamos las opciones de batería Ryobi 18V ONE+ según su capacidad, el indicador de carga y si incluyen cargador rápido.",
+    "resumen": "Qué cambia entre la batería Ryobi 18V ONE+ de 4.0 Ah y el kit de 2 Ah con cargador.",
+    "intro": [
+      "Las dos opciones pertenecen al sistema Ryobi ONE+ y valen para más de 200 herramientas de bricolaje y jardinería, pero ofrecen distinta capacidad y equipamiento.",
+      "En corto: si ya tienes cargador y buscas mayor autonomía, la batería de 4.0 Ah encaja mejor; si estás empezando en la plataforma, el pack de 2 Ah con cargador conviene más."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 20 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "ryobi-bateria-18v-one-lithium-4-0-ah",
+        "ryobi-1-bateria-one-litio-18-v"
+      ],
+      "nombres": [
+        "Ryobi Batería 4.0 Ah",
+        "Ryobi Batería 2 Ah Kit"
+      ],
+      "filas": [
+        [
+          "Capacidad",
+          "4.0Ah",
+          "2 Ah"
+        ],
+        [
+          "Cargador",
+          "No consta",
+          "Cargador rápido de 2 A"
+        ],
+        [
+          "Indicador de carga",
+          "4 niveles (100%, 75%, 50%, 25%)",
+          "4 LED (25% cada uno)"
+        ],
+        [
+          "Tecnología",
+          "Lithium+ IntelliCell",
+          "Lithium + IntelliCell"
+        ],
+        [
+          "Para quién",
+          "Quien ya tiene cargador y necesita más autonomía",
+          "Quien necesita cargador y una batería de 2 Ah"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Comprueba si ya tienes cargador en tu taller.",
+      "Elige 4.0Ah si vas a realizar tareas largas de corte o taladrado.",
+      "Revisa si el paquete incluye el cargador rápido de 2 A."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más baterías",
+        "categoria": "baterias"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Con cuántas herramientas se pueden usar?",
+        "respuesta": "Son compatibles con más de 200 herramientas de la plataforma Ryobi ONE+."
+      },
+      {
+        "pregunta": "¿Llevan indicador de nivel de energía?",
+        "respuesta": "Sí, ambas disponen de indicador con 4 niveles de carga."
+      }
+    ],
+    "publicar": "2026-12-20"
+  }
+]

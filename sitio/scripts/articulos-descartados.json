@@ -18,5 +18,25 @@
   "bosch-pro-aspirador-a-bateria-gas18v-6ls|bosch-pro-martillo-perforador-sds-plus-a-bateria-gbh|bosch-professional-18v-system-atornillador-de-impacto-a-bateria": {
     "fecha": "2026-12-20",
     "motivo": "Los productos pertenecen a categorías totalmente distintas (atornillador de impacto, aspirador y martillo perforador SDS plus) y no resuelven la misma necesidad."
+  },
+  "black-decker-aspirador-de-polvo-sin-cable-de-18|black-decker-lijadora-de-detalle-mouse-18v|black-decker-taladro-percutor-sds-plus-a-bateria-de": {
+    "fecha": "2026-12-20",
+    "motivo": "Los productos pertenecen a distintas categorías (un taladro percutor SDS-Plus, una lijadora de detalle y un aspirador de mano) y no resuelven la misma necesidad de trabajo, por lo que compararlos no aporta valor ni ayuda al usuario a elegir entre alternativas similares."
+  },
+  "dewalt-dcs331n-xj-sierra-de-calar-xr-18v|dewalt-dcw210nt-xj-lijadora-rotorbital-sin-escobillas-xr-18|dewalt-taladro-atornillador-percutor-con-motor-brushless-xr-incluye": {
+    "fecha": "2026-12-20",
+    "motivo": "Los productos pertenecen a tipos de herramientas completamente distintos (taladro atornillador percutor, lijadora rotorbital y sierra de calar), por lo que no resuelven la misma necesidad y compararlos entre sí no resulta útil para el usuario."
+  },
+  "18v-5000mah-ion-de-litio-bateria-de-repuesto-para|hikoki-luz-de-trabajo-led-recargable|hikoki-uc18yfslw0z-l-bateria-externa": {
+    "fecha": "2026-12-20",
+    "motivo": "Los productos pertenecen a tipos totalmente distintos (un cargador, una batería y una luz de trabajo LED), por lo que no resuelven la misma necesidad ni procede una comparativa entre ellos."
+  },
+  "makita-dcl286fzb-18v-li-ion-lxt-aspiradora-sin-escobillas|makita-djv185z-sierra-de-calar-oscilante-con-bateria-18|makita-dtd173z-destornillador-de-impacto-lxt-sin-escobillas-de": {
+    "fecha": "2026-12-20",
+    "motivo": "Los productos provistos corresponden a tipos de herramientas totalmente diferentes (una aspiradora, una sierra de calar y un destornillador de impacto), por lo que no responden a la misma necesidad y su comparativa no aporta valor al usuario."
+  },
+  "metabo-as-18-hepa-pc-compact-aspiradora-en-seco|metabo-sierra-de-jardin-ms-18-ltx-15-motosierra|metabo-sse-18-ltx-compact-sierra-de-sable-sierra": {
+    "fecha": "2026-12-20",
+    "motivo": "Los productos pertenecen a categorías totalmente distintas (aspiradora en seco, sierra de sable y motosierra de poda), por lo que no resuelven la misma necesidad."
   }
 }
