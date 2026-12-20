@@ -1,1 +1,842 @@
-{}
+{
+ "B01861LGA2": {
+  "antes": 9500,
+  "fecha": "2026-12-20"
+ },
+ "B00S6OMGY0": {
+  "antes": 17900,
+  "fecha": "2026-12-20"
+ },
+ "B079QF54JP": {
+  "antes": 16437,
+  "fecha": "2026-12-20"
+ },
+ "B079GWPRMS": {
+  "antes": 18680,
+  "fecha": "2026-12-20"
+ },
+ "B00ID86YVK": {
+  "antes": 15132,
+  "fecha": "2026-12-20"
+ },
+ "B00HYYTHLS": {
+  "antes": 16830,
+  "fecha": "2026-12-20"
+ },
+ "B008KXATOG": {
+  "antes": 4049,
+  "fecha": "2026-12-20"
+ },
+ "B00E9VM01S": {
+  "antes": 3739,
+  "fecha": "2026-12-20"
+ },
+ "B0DQV7RH4G": {
+  "antes": 36120,
+  "fecha": "2026-12-20"
+ },
+ "B0DQV7TBQ7": {
+  "antes": 34690,
+  "fecha": "2026-12-20"
+ },
+ "B0DQV6F475": {
+  "antes": 19900,
+  "fecha": "2026-12-20"
+ },
+ "B0C3VLYJQJ": {
+  "antes": 19880,
+  "fecha": "2026-12-20"
+ },
+ "B0BS9TZZN2": {
+  "antes": 18271,
+  "fecha": "2026-12-20"
+ },
+ "B0BS9Q2Z1R": {
+  "antes": 24980,
+  "fecha": "2026-12-20"
+ },
+ "B0CZPBHJGT": {
+  "antes": 14283,
+  "fecha": "2026-12-20"
+ },
+ "B0CPQ5MT6X": {
+  "antes": 29090,
+  "fecha": "2026-12-20"
+ },
+ "B0CPQ58P42": {
+  "antes": 31702,
+  "fecha": "2026-12-20"
+ },
+ "B00FAMADXW": {
+  "antes": 4685,
+  "fecha": "2026-12-20"
+ },
+ "B07FYY5WWY": {
+  "antes": 20825,
+  "fecha": "2026-12-20"
+ },
+ "B07M6QQCWM": {
+  "antes": 5566,
+  "fecha": "2026-12-20"
+ },
+ "B0D35TQ759": {
+  "antes": 3499,
+  "fecha": "2026-12-20"
+ },
+ "B07587Y6D6": {
+  "antes": 11979,
+  "fecha": "2026-12-20"
+ },
+ "B0G66S1PXS": {
+  "antes": 15680,
+  "fecha": "2026-12-20"
+ },
+ "B01N4F9W2N": {
+  "antes": 13470,
+  "fecha": "2026-12-20"
+ },
+ "B0CGX642YG": {
+  "antes": 8655,
+  "fecha": "2026-12-20"
+ },
+ "B00MIUZAZA": {
+  "antes": 7289,
+  "fecha": "2026-12-20"
+ },
+ "B0CGX6MLZW": {
+  "antes": 15580,
+  "fecha": "2026-12-20"
+ },
+ "B01BU0GH5U": {
+  "antes": 26574,
+  "fecha": "2026-12-20"
+ },
+ "B01BU0GIGS": {
+  "antes": 26460,
+  "fecha": "2026-12-20"
+ },
+ "B0B1DKZCF5": {
+  "antes": 16251,
+  "fecha": "2026-12-20"
+ },
+ "B099X7HBQF": {
+  "antes": 21253,
+  "fecha": "2026-12-20"
+ },
+ "B07YPX5G72": {
+  "antes": 29900,
+  "fecha": "2026-12-20"
+ },
+ "B07P57P7KZ": {
+  "antes": 24180,
+  "fecha": "2026-12-20"
+ },
+ "B01HRYEB4W": {
+  "antes": 7400,
+  "fecha": "2026-12-20"
+ },
+ "B0GY9T1G31": {
+  "antes": 69770,
+  "fecha": "2026-12-20"
+ },
+ "B099K5BXQM": {
+  "antes": 18916,
+  "fecha": "2026-12-20"
+ },
+ "B0B1QJZHZF": {
+  "antes": 16293,
+  "fecha": "2026-12-20"
+ },
+ "B0FF4RM73G": {
+  "antes": 3799,
+  "fecha": "2026-12-20"
+ },
+ "B00N9T943S": {
+  "antes": 6478,
+  "fecha": "2026-12-20"
+ },
+ "B00QNXC8IU": {
+  "antes": 9392,
+  "fecha": "2026-12-20"
+ },
+ "B0D9B9WSC8": {
+  "antes": 2049,
+  "fecha": "2026-12-20"
+ },
+ "B0987W5VK6": {
+  "antes": 13995,
+  "fecha": "2026-12-20"
+ },
+ "B01M3SPEZF": {
+  "antes": 3995,
+  "fecha": "2026-12-20"
+ },
+ "B084JZY2HX": {
+  "antes": 13995,
+  "fecha": "2026-12-20"
+ },
+ "B08LQHYX4C": {
+  "antes": 9995,
+  "fecha": "2026-12-20"
+ },
+ "B0FD3K4KGF": {
+  "antes": 16990,
+  "fecha": "2026-12-20"
+ },
+ "B09VPV3NZD": {
+  "antes": 16995,
+  "fecha": "2026-12-20"
+ },
+ "B0DJDF8FCB": {
+  "antes": 16310,
+  "fecha": "2026-12-20"
+ },
+ "B0DHCHGGPF": {
+  "antes": 8995,
+  "fecha": "2026-12-20"
+ },
+ "B0853SGR52": {
+  "antes": 6995,
+  "fecha": "2026-12-20"
+ },
+ "B088931Q61": {
+  "antes": 7490,
+  "fecha": "2026-12-20"
+ },
+ "B0816XBGB1": {
+  "antes": 4495,
+  "fecha": "2026-12-20"
+ },
+ "B0DDY5J16C": {
+  "antes": 7995,
+  "fecha": "2026-12-20"
+ },
+ "B08WDF5BNL": {
+  "antes": 8490,
+  "fecha": "2026-12-20"
+ },
+ "B0GSFX2CXJ": {
+  "antes": 4995,
+  "fecha": "2026-12-20"
+ },
+ "B08W9Z3XN3": {
+  "antes": 28890,
+  "fecha": "2026-12-20"
+ },
+ "B00TA6NTTO": {
+  "antes": 24995,
+  "fecha": "2026-12-20"
+ },
+ "B082TD4R4L": {
+  "antes": 2995,
+  "fecha": "2026-12-20"
+ },
+ "B0D93VF4PB": {
+  "antes": 4995,
+  "fecha": "2026-12-20"
+ },
+ "B08WLPXR9S": {
+  "antes": 1800,
+  "fecha": "2026-12-20"
+ },
+ "B08W56FL5Y": {
+  "antes": 9495,
+  "fecha": "2026-12-20"
+ },
+ "B07L6Z3HQY": {
+  "antes": 7495,
+  "fecha": "2026-12-20"
+ },
+ "B01HU474NO": {
+  "antes": 12099,
+  "fecha": "2026-12-20"
+ },
+ "B01N5OH8FT": {
+  "antes": 9999,
+  "fecha": "2026-12-20"
+ },
+ "B00HZRXPQM": {
+  "antes": 8492,
+  "fecha": "2026-12-20"
+ },
+ "B0DDKW33Y4": {
+  "antes": 16999,
+  "fecha": "2026-12-20"
+ },
+ "B09YML131S": {
+  "antes": 6254,
+  "fecha": "2026-12-20"
+ },
+ "B09VTGKQYG": {
+  "antes": 12885,
+  "fecha": "2026-12-20"
+ },
+ "B01B6EDVO0": {
+  "antes": 11899,
+  "fecha": "2026-12-20"
+ },
+ "B09VTG4T6W": {
+  "antes": 24999,
+  "fecha": "2026-12-20"
+ },
+ "B0BL133JBP": {
+  "antes": 7999,
+  "fecha": "2026-12-20"
+ },
+ "B0B9XQMDXB": {
+  "antes": 5978,
+  "fecha": "2026-12-20"
+ },
+ "B00REL3FYG": {
+  "antes": 7279,
+  "fecha": "2026-12-20"
+ },
+ "B09QQMMSTW": {
+  "antes": 4135,
+  "fecha": "2026-12-20"
+ },
+ "B08CS3ZT8D": {
+  "antes": 4560,
+  "fecha": "2026-12-20"
+ },
+ "B08TQ13BR2": {
+  "antes": 7030,
+  "fecha": "2026-12-20"
+ },
+ "B09FT8VZRN": {
+  "antes": 3640,
+  "fecha": "2026-12-20"
+ },
+ "B0C3PLKT3K": {
+  "antes": 3508,
+  "fecha": "2026-12-20"
+ },
+ "B08FBLMK3X": {
+  "antes": 4180,
+  "fecha": "2026-12-20"
+ },
+ "B0BTTFTR1R": {
+  "antes": 52500,
+  "fecha": "2026-12-20"
+ },
+ "B0GSYYWBSM": {
+  "antes": 7699,
+  "fecha": "2026-12-20"
+ },
+ "B0BPP4K8GL": {
+  "antes": 6298,
+  "fecha": "2026-12-20"
+ },
+ "B0DQ2NBMKZ": {
+  "antes": 21300,
+  "fecha": "2026-12-20"
+ },
+ "B0B7RHLB8D": {
+  "antes": 10994,
+  "fecha": "2026-12-20"
+ },
+ "B097C38SY6": {
+  "antes": 13189,
+  "fecha": "2026-12-20"
+ },
+ "B01N5T6SL4": {
+  "antes": 14500,
+  "fecha": "2026-12-20"
+ },
+ "B07NFLGYHM": {
+  "antes": 15496,
+  "fecha": "2026-12-20"
+ },
+ "B07N8YLLG7": {
+  "antes": 5934,
+  "fecha": "2026-12-20"
+ },
+ "B0GZWS7T7L": {
+  "antes": 8499,
+  "fecha": "2026-12-20"
+ },
+ "B0142TN6PA": {
+  "antes": 7495,
+  "fecha": "2026-12-20"
+ },
+ "B07B9ZB8Z9": {
+  "antes": 11900,
+  "fecha": "2026-12-20"
+ },
+ "B0787JNJ5J": {
+  "antes": 5295,
+  "fecha": "2026-12-20"
+ },
+ "B0B6FP5ZDX": {
+  "antes": 12514,
+  "fecha": "2026-12-20"
+ },
+ "B0142TN6NC": {
+  "antes": 8495,
+  "fecha": "2026-12-20"
+ },
+ "B0B2Q82T65": {
+  "antes": 7513,
+  "fecha": "2026-12-20"
+ },
+ "B0HQJY5F49": {
+  "antes": 20498,
+  "fecha": "2026-12-20"
+ },
+ "B0H26QZTBZ": {
+  "antes": 8499,
+  "fecha": "2026-12-20"
+ },
+ "B07P91DQ22": {
+  "antes": 7994,
+  "fecha": "2026-12-20"
+ },
+ "B003LKNHO2": {
+  "antes": 9394,
+  "fecha": "2026-12-20"
+ },
+ "B00LE8WF8C": {
+  "antes": 11900,
+  "fecha": "2026-12-20"
+ },
+ "B0B6FYH8LT": {
+  "antes": 10948,
+  "fecha": "2026-12-20"
+ },
+ "B00HVZ7P82": {
+  "antes": 2957,
+  "fecha": "2026-12-20"
+ },
+ "B01CIM0JXK": {
+  "antes": 2695,
+  "fecha": "2026-12-20"
+ },
+ "B00JZLBNU6": {
+  "antes": 7484,
+  "fecha": "2026-12-20"
+ },
+ "B0FGXR8FZN": {
+  "antes": 3876,
+  "fecha": "2026-12-20"
+ },
+ "B003BUAE70": {
+  "antes": 3995,
+  "fecha": "2026-12-20"
+ },
+ "B003NE4USI": {
+  "antes": 3700,
+  "fecha": "2026-12-20"
+ },
+ "B08474DM7F": {
+  "antes": 10900,
+  "fecha": "2026-12-20"
+ },
+ "B09S6M52CF": {
+  "antes": 8845,
+  "fecha": "2026-12-20"
+ },
+ "B00S76L580": {
+  "antes": 5712,
+  "fecha": "2026-12-20"
+ },
+ "B0B18RTFJD": {
+  "antes": 7568,
+  "fecha": "2026-12-20"
+ },
+ "B0B2T3VSHN": {
+  "antes": 11401,
+  "fecha": "2026-12-20"
+ },
+ "B0B2TH4SL3": {
+  "antes": 5999,
+  "fecha": "2026-12-20"
+ },
+ "B0CH3MVQLJ": {
+  "antes": 17999,
+  "fecha": "2026-12-20"
+ },
+ "B09YS18K82": {
+  "antes": 7707,
+  "fecha": "2026-12-20"
+ },
+ "B09GW62ZJN": {
+  "antes": 15999,
+  "fecha": "2026-12-20"
+ },
+ "B09GW5TMLF": {
+  "antes": 18595,
+  "fecha": "2026-12-20"
+ },
+ "B0CZ7LH5HC": {
+  "antes": 10533,
+  "fecha": "2026-12-20"
+ },
+ "B0GWS4QSL5": {
+  "antes": 13999,
+  "fecha": "2026-12-20"
+ },
+ "B0GWRKB7K9": {
+  "antes": 7999,
+  "fecha": "2026-12-20"
+ },
+ "B084TM74TP": {
+  "antes": 11155,
+  "fecha": "2026-12-20"
+ },
+ "B07GY5DM49": {
+  "antes": 11407,
+  "fecha": "2026-12-20"
+ },
+ "B098XPMJTX": {
+  "antes": 10320,
+  "fecha": "2026-12-20"
+ },
+ "B09TB9NF8Y": {
+  "antes": 12100,
+  "fecha": "2026-12-20"
+ },
+ "B07GXT2ZWF": {
+  "antes": 7427,
+  "fecha": "2026-12-20"
+ },
+ "B07RCMPNF6": {
+  "antes": 12999,
+  "fecha": "2026-12-20"
+ },
+ "B08HSF91DG": {
+  "antes": 8294,
+  "fecha": "2026-12-20"
+ },
+ "B0CCYV8NN9": {
+  "antes": 4299,
+  "fecha": "2026-12-20"
+ },
+ "B01N33OIAF": {
+  "antes": 7499,
+  "fecha": "2026-12-20"
+ },
+ "B08NDTHTTP": {
+  "antes": 3299,
+  "fecha": "2026-12-20"
+ },
+ "B07RX8812J": {
+  "antes": 5750,
+  "fecha": "2026-12-20"
+ },
+ "B0FKH2Q69V": {
+  "antes": 1899,
+  "fecha": "2026-12-20"
+ },
+ "B0G1RRK8XQ": {
+  "antes": 10168,
+  "fecha": "2026-12-20"
+ },
+ "B0B8NZ9KPK": {
+  "antes": 8377,
+  "fecha": "2026-12-20"
+ },
+ "B0D5DB67NT": {
+  "antes": 9749,
+  "fecha": "2026-12-20"
+ },
+ "B098Y186GH": {
+  "antes": 5917,
+  "fecha": "2026-12-20"
+ },
+ "B0GYSD8X78": {
+  "antes": 17448,
+  "fecha": "2026-12-20"
+ },
+ "B00B0W5Q9C": {
+  "antes": 10500,
+  "fecha": "2026-12-20"
+ },
+ "B085FZ91S9": {
+  "antes": 13900,
+  "fecha": "2026-12-20"
+ },
+ "B07ZTJ4PFJ": {
+  "antes": 15999,
+  "fecha": "2026-12-20"
+ },
+ "B085G2BKSD": {
+  "antes": 10500,
+  "fecha": "2026-12-20"
+ },
+ "B002KFZ83C": {
+  "antes": 2197,
+  "fecha": "2026-12-20"
+ },
+ "B08DY7W7F1": {
+  "antes": 22306,
+  "fecha": "2026-12-20"
+ },
+ "B002STCCMU": {
+  "antes": 20700,
+  "fecha": "2026-12-20"
+ },
+ "B00CTMF3FY": {
+  "antes": 4788,
+  "fecha": "2026-12-20"
+ },
+ "B07GZ4BWZ2": {
+  "antes": 4577,
+  "fecha": "2026-12-20"
+ },
+ "B092ZNHV8K": {
+  "antes": 5999,
+  "fecha": "2026-12-20"
+ },
+ "B07KYQH55Y": {
+  "antes": 5995,
+  "fecha": "2026-12-20"
+ },
+ "B00HT94XF8": {
+  "antes": 5895,
+  "fecha": "2026-12-20"
+ },
+ "B0B77CYRVX": {
+  "antes": 3998,
+  "fecha": "2026-12-20"
+ },
+ "B0CBTZ7F57": {
+  "antes": 6899,
+  "fecha": "2026-12-20"
+ },
+ "B0FDF7JFZX": {
+  "antes": 6799,
+  "fecha": "2026-12-20"
+ },
+ "B0H9WYKXL1": {
+  "antes": 5999,
+  "fecha": "2026-12-20"
+ },
+ "B0BPZXM6X3": {
+  "antes": 2390,
+  "fecha": "2026-12-20"
+ },
+ "B07RGK11RY": {
+  "antes": 2699,
+  "fecha": "2026-12-20"
+ },
+ "B0HNP3X1YW": {
+  "antes": 6599,
+  "fecha": "2026-12-20"
+ },
+ "B018YPAKS4": {
+  "antes": 8107,
+  "fecha": "2026-12-20"
+ },
+ "B07C12FTZL": {
+  "antes": 6900,
+  "fecha": "2026-12-20"
+ },
+ "B0F2SN186D": {
+  "antes": 3499,
+  "fecha": "2026-12-20"
+ },
+ "B078HR358D": {
+  "antes": 8407,
+  "fecha": "2026-12-20"
+ },
+ "B0CPQ4SL1Z": {
+  "antes": 12100,
+  "fecha": "2026-12-20"
+ },
+ "B0F2SMB8QL": {
+  "antes": 3398,
+  "fecha": "2026-12-20"
+ },
+ "B07BRS1KXS": {
+  "antes": 8591,
+  "fecha": "2026-12-20"
+ },
+ "B00UMH2CA2": {
+  "antes": 11300,
+  "fecha": "2026-12-20"
+ },
+ "B0BJ2G1WQX": {
+  "antes": 5599,
+  "fecha": "2026-12-20"
+ },
+ "B0GT7JWNNG": {
+  "antes": 4999,
+  "fecha": "2026-12-20"
+ },
+ "B0CWQS93JQ": {
+  "antes": 4459,
+  "fecha": "2026-12-20"
+ },
+ "B0BV25ZGP6": {
+  "antes": 6495,
+  "fecha": "2026-12-20"
+ },
+ "B0CYYWY1C2": {
+  "antes": 4406,
+  "fecha": "2026-12-20"
+ },
+ "B09YR8NFKR": {
+  "antes": 3498,
+  "fecha": "2026-12-20"
+ },
+ "B08DHP1D2X": {
+  "antes": 3599,
+  "fecha": "2026-12-20"
+ },
+ "B0DBTRCPKM": {
+  "antes": 16999,
+  "fecha": "2026-12-20"
+ },
+ "B0C2P5FV6H": {
+  "antes": 5599,
+  "fecha": "2026-12-20"
+ },
+ "B0HCTT9GLW": {
+  "antes": 5990,
+  "fecha": "2026-12-20"
+ },
+ "B0GCLJGY2F": {
+  "antes": 3999,
+  "fecha": "2026-12-20"
+ },
+ "B09MRYY4PV": {
+  "antes": 6999,
+  "fecha": "2026-12-20"
+ },
+ "B0G6YX6LYL": {
+  "antes": 7999,
+  "fecha": "2026-12-20"
+ },
+ "B0FJ816WCZ": {
+  "antes": 5599,
+  "fecha": "2026-12-20"
+ },
+ "B0C9ZN9RCJ": {
+  "antes": 5999,
+  "fecha": "2026-12-20"
+ },
+ "B0FHWF5JT9": {
+  "antes": 13779,
+  "fecha": "2026-12-20"
+ },
+ "B01N9OLD7L": {
+  "antes": 17990,
+  "fecha": "2026-12-20"
+ },
+ "B08BTRBNCG": {
+  "antes": 8499,
+  "fecha": "2026-12-20"
+ },
+ "B01MZ6QPSM": {
+  "antes": 15600,
+  "fecha": "2026-12-20"
+ },
+ "B00M2O3CHA": {
+  "antes": 9200,
+  "fecha": "2026-12-20"
+ },
+ "B0CC1Z3SM7": {
+  "antes": 2499,
+  "fecha": "2026-12-20"
+ },
+ "B09MLTN7QV": {
+  "antes": 2955,
+  "fecha": "2026-12-20"
+ },
+ "B0C9MCCCS4": {
+  "antes": 2399,
+  "fecha": "2026-12-20"
+ },
+ "B0CFX9WCM6": {
+  "antes": 2499,
+  "fecha": "2026-12-20"
+ },
+ "B0FG2PKGGS": {
+  "antes": 3899,
+  "fecha": "2026-12-20"
+ },
+ "B0777BH1CF": {
+  "antes": 2184,
+  "fecha": "2026-12-20"
+ },
+ "B0DRY8JDRG": {
+  "antes": 2699,
+  "fecha": "2026-12-20"
+ },
+ "B0FG773DK3": {
+  "antes": 4299,
+  "fecha": "2026-12-20"
+ },
+ "B0BQB4MKD5": {
+  "antes": 4999,
+  "fecha": "2026-12-20"
+ },
+ "B07V4TFJC9": {
+  "antes": 3499,
+  "fecha": "2026-12-20"
+ },
+ "B0CJTR599T": {
+  "antes": 5199,
+  "fecha": "2026-12-20"
+ },
+ "B01NCXCY4L": {
+  "antes": 2600,
+  "fecha": "2026-12-20"
+ },
+ "B0076VLVXG": {
+  "antes": 1862,
+  "fecha": "2026-12-20"
+ },
+ "B00EKPVT10": {
+  "antes": 3931,
+  "fecha": "2026-12-20"
+ },
+ "B08F9YHC2M": {
+  "antes": 3099,
+  "fecha": "2026-12-20"
+ },
+ "B0FBLVRDY2": {
+  "antes": 6999,
+  "fecha": "2026-12-20"
+ },
+ "B0H6B2TR8M": {
+  "antes": 7999,
+  "fecha": "2026-12-20"
+ },
+ "B082DDJ3SJ": {
+  "antes": 17999,
+  "fecha": "2026-12-20"
+ },
+ "B0CXJ6SQFZ": {
+  "antes": 3599,
+  "fecha": "2026-12-20"
+ },
+ "B0F83L18KB": {
+  "antes": 3699,
+  "fecha": "2026-12-20"
+ },
+ "B0GG9VK3DT": {
+  "antes": 4799,
+  "fecha": "2026-12-20"
+ },
+ "B0CS3B7MD8": {
+  "antes": 2999,
+  "fecha": "2026-12-20"
+ },
+ "B0D3KM6T9T": {
+  "antes": 2899,
+  "fecha": "2026-12-20"
+ },
+ "B0H457BN4V": {
+  "antes": 2499,
+  "fecha": "2026-12-20"
+ },
+ "B0GGHRS6S8": {
+  "antes": 4799,
+  "fecha": "2026-12-20"
+ },
+ "B08HQHW4LS": {
+  "antes": 7299,
+  "fecha": "2026-12-20"
+ }
+}

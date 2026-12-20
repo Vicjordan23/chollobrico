@@ -1,4 +1,1121 @@
 {
  "f": "2026-12-20",
- "items": []
+ "items": [
+  {
+   "asin": "B09GW62ZJN",
+   "ahora": 9301,
+   "antes": 15999,
+   "pct": 42,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B082DDJ3SJ",
+   "ahora": 10499,
+   "antes": 17999,
+   "pct": 42,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CPQ58P42",
+   "ahora": 18812,
+   "antes": 31702,
+   "pct": 41,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0H9WYKXL1",
+   "ahora": 3599,
+   "antes": 5999,
+   "pct": 40,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B01BU0GH5U",
+   "ahora": 16200,
+   "antes": 26574,
+   "pct": 39,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07RCMPNF6",
+   "ahora": 8218,
+   "antes": 12999,
+   "pct": 37,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0DHCHGGPF",
+   "ahora": 5900,
+   "antes": 8995,
+   "pct": 34,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07N8YLLG7",
+   "ahora": 3957,
+   "antes": 5934,
+   "pct": 33,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B01N9OLD7L",
+   "ahora": 11999,
+   "antes": 17990,
+   "pct": 33,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B002STCCMU",
+   "ahora": 14025,
+   "antes": 20700,
+   "pct": 32,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0787JNJ5J",
+   "ahora": 3653,
+   "antes": 5295,
+   "pct": 31,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00EKPVT10",
+   "ahora": 2701,
+   "antes": 3931,
+   "pct": 31,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0B1DKZCF5",
+   "ahora": 11400,
+   "antes": 16251,
+   "pct": 30,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07L6Z3HQY",
+   "ahora": 5229,
+   "antes": 7495,
+   "pct": 30,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09YML131S",
+   "ahora": 4400,
+   "antes": 6254,
+   "pct": 30,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CZ7LH5HC",
+   "ahora": 7394,
+   "antes": 10533,
+   "pct": 30,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09MRYY4PV",
+   "ahora": 4899,
+   "antes": 6999,
+   "pct": 30,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0FGXR8FZN",
+   "ahora": 2741,
+   "antes": 3876,
+   "pct": 29,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CPQ4SL1Z",
+   "ahora": 8570,
+   "antes": 12100,
+   "pct": 29,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07FYY5WWY",
+   "ahora": 15085,
+   "antes": 20825,
+   "pct": 28,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0B18RTFJD",
+   "ahora": 5484,
+   "antes": 7568,
+   "pct": 28,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CCYV8NN9",
+   "ahora": 3107,
+   "antes": 4299,
+   "pct": 28,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07RX8812J",
+   "ahora": 4156,
+   "antes": 5750,
+   "pct": 28,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0853SGR52",
+   "ahora": 5109,
+   "antes": 6995,
+   "pct": 27,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09VTG4T6W",
+   "ahora": 18264,
+   "antes": 24999,
+   "pct": 27,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07P91DQ22",
+   "ahora": 5849,
+   "antes": 7994,
+   "pct": 27,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0BPP4K8GL",
+   "ahora": 4748,
+   "antes": 6298,
+   "pct": 25,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0142TN6NC",
+   "ahora": 6389,
+   "antes": 8495,
+   "pct": 25,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0B2TH4SL3",
+   "ahora": 4524,
+   "antes": 5999,
+   "pct": 25,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0BPZXM6X3",
+   "ahora": 1790,
+   "antes": 2390,
+   "pct": 25,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0HNP3X1YW",
+   "ahora": 4939,
+   "antes": 6599,
+   "pct": 25,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B01CIM0JXK",
+   "ahora": 2060,
+   "antes": 2695,
+   "pct": 24,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0GWRKB7K9",
+   "ahora": 6090,
+   "antes": 7999,
+   "pct": 24,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B084TM74TP",
+   "ahora": 8524,
+   "antes": 11155,
+   "pct": 24,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00B0W5Q9C",
+   "ahora": 8019,
+   "antes": 10500,
+   "pct": 24,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0D3KM6T9T",
+   "ahora": 2199,
+   "antes": 2899,
+   "pct": 24,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CS3B7MD8",
+   "ahora": 2308,
+   "antes": 2999,
+   "pct": 23,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B079QF54JP",
+   "ahora": 12790,
+   "antes": 16437,
+   "pct": 22,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07M6QQCWM",
+   "ahora": 4351,
+   "antes": 5566,
+   "pct": 22,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0987W5VK6",
+   "ahora": 10900,
+   "antes": 13995,
+   "pct": 22,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0816XBGB1",
+   "ahora": 3499,
+   "antes": 4495,
+   "pct": 22,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09YR8NFKR",
+   "ahora": 2742,
+   "antes": 3498,
+   "pct": 22,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00S6OMGY0",
+   "ahora": 14147,
+   "antes": 17900,
+   "pct": 21,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07587Y6D6",
+   "ahora": 9499,
+   "antes": 11979,
+   "pct": 21,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00MIUZAZA",
+   "ahora": 5738,
+   "antes": 7289,
+   "pct": 21,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07GY5DM49",
+   "ahora": 8972,
+   "antes": 11407,
+   "pct": 21,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0B8NZ9KPK",
+   "ahora": 6644,
+   "antes": 8377,
+   "pct": 21,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08DHP1D2X",
+   "ahora": 2835,
+   "antes": 3599,
+   "pct": 21,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B088931Q61",
+   "ahora": 5983,
+   "antes": 7490,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0D93VF4PB",
+   "ahora": 3988,
+   "antes": 4995,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09VTGKQYG",
+   "ahora": 10320,
+   "antes": 12885,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0BL133JBP",
+   "ahora": 6368,
+   "antes": 7999,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00LE8WF8C",
+   "ahora": 9526,
+   "antes": 11900,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07GXT2ZWF",
+   "ahora": 5954,
+   "antes": 7427,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0D5DB67NT",
+   "ahora": 7794,
+   "antes": 9749,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B092ZNHV8K",
+   "ahora": 4799,
+   "antes": 5999,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0G6YX6LYL",
+   "ahora": 6399,
+   "antes": 7999,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0H457BN4V",
+   "ahora": 1988,
+   "antes": 2499,
+   "pct": 20,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09VPV3NZD",
+   "ahora": 13850,
+   "antes": 16995,
+   "pct": 19,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00TA6NTTO",
+   "ahora": 20189,
+   "antes": 24995,
+   "pct": 19,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0B77CYRVX",
+   "ahora": 3228,
+   "antes": 3998,
+   "pct": 19,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0F2SN186D",
+   "ahora": 2848,
+   "antes": 3499,
+   "pct": 19,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B01NCXCY4L",
+   "ahora": 2100,
+   "antes": 2600,
+   "pct": 19,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CXJ6SQFZ",
+   "ahora": 2932,
+   "antes": 3599,
+   "pct": 19,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08W56FL5Y",
+   "ahora": 7828,
+   "antes": 9495,
+   "pct": 18,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00HZRXPQM",
+   "ahora": 6999,
+   "antes": 8492,
+   "pct": 18,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09QQMMSTW",
+   "ahora": 3394,
+   "antes": 4135,
+   "pct": 18,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09YS18K82",
+   "ahora": 6330,
+   "antes": 7707,
+   "pct": 18,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0GYSD8X78",
+   "ahora": 14299,
+   "antes": 17448,
+   "pct": 18,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B082TD4R4L",
+   "ahora": 2484,
+   "antes": 2995,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B09FT8VZRN",
+   "ahora": 3010,
+   "antes": 3640,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CH3MVQLJ",
+   "ahora": 14995,
+   "antes": 17999,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08HSF91DG",
+   "ahora": 6895,
+   "antes": 8294,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B01N33OIAF",
+   "ahora": 6255,
+   "antes": 7499,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07RGK11RY",
+   "ahora": 2248,
+   "antes": 2699,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CWQS93JQ",
+   "ahora": 3704,
+   "antes": 4459,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0FHWF5JT9",
+   "ahora": 11499,
+   "antes": 13779,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08BTRBNCG",
+   "ahora": 7043,
+   "antes": 8499,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08HQHW4LS",
+   "ahora": 6081,
+   "antes": 7299,
+   "pct": 17,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0FF4RM73G",
+   "ahora": 3199,
+   "antes": 3799,
+   "pct": 16,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0B2T3VSHN",
+   "ahora": 9536,
+   "antes": 11401,
+   "pct": 16,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00CTMF3FY",
+   "ahora": 3999,
+   "antes": 4788,
+   "pct": 16,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00HT94XF8",
+   "ahora": 4945,
+   "antes": 5895,
+   "pct": 16,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0F2SMB8QL",
+   "ahora": 2848,
+   "antes": 3398,
+   "pct": 16,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CZPBHJGT",
+   "ahora": 12202,
+   "antes": 14283,
+   "pct": 15,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B01N5T6SL4",
+   "ahora": 12274,
+   "antes": 14500,
+   "pct": 15,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B003LKNHO2",
+   "ahora": 8030,
+   "antes": 9394,
+   "pct": 15,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0B6FYH8LT",
+   "ahora": 9351,
+   "antes": 10948,
+   "pct": 15,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08474DM7F",
+   "ahora": 9265,
+   "antes": 10900,
+   "pct": 15,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B085FZ91S9",
+   "ahora": 11780,
+   "antes": 13900,
+   "pct": 15,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B018YPAKS4",
+   "ahora": 6856,
+   "antes": 8107,
+   "pct": 15,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0DBTRCPKM",
+   "ahora": 14449,
+   "antes": 16999,
+   "pct": 15,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0BS9Q2Z1R",
+   "ahora": 21402,
+   "antes": 24980,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0D9B9WSC8",
+   "ahora": 1757,
+   "antes": 2049,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08WDF5BNL",
+   "ahora": 7311,
+   "antes": 8490,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08CS3ZT8D",
+   "ahora": 3899,
+   "antes": 4560,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0142TN6PA",
+   "ahora": 6423,
+   "antes": 7495,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0GWS4QSL5",
+   "ahora": 11995,
+   "antes": 13999,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B07C12FTZL",
+   "ahora": 5900,
+   "antes": 6900,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CJTR599T",
+   "ahora": 4457,
+   "antes": 5199,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08F9YHC2M",
+   "ahora": 2657,
+   "antes": 3099,
+   "pct": 14,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00FAMADXW",
+   "ahora": 4097,
+   "antes": 4685,
+   "pct": 13,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B01HU474NO",
+   "ahora": 10489,
+   "antes": 12099,
+   "pct": 13,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B098Y186GH",
+   "ahora": 5129,
+   "antes": 5917,
+   "pct": 13,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00M2O3CHA",
+   "ahora": 8030,
+   "antes": 9200,
+   "pct": 13,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0FBLVRDY2",
+   "ahora": 6118,
+   "antes": 6999,
+   "pct": 13,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0DDY5J16C",
+   "ahora": 6999,
+   "antes": 7995,
+   "pct": 12,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B078HR358D",
+   "ahora": 7407,
+   "antes": 8407,
+   "pct": 12,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CC1Z3SM7",
+   "ahora": 2199,
+   "antes": 2499,
+   "pct": 12,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0CFX9WCM6",
+   "ahora": 2199,
+   "antes": 2499,
+   "pct": 12,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0GY9T1G31",
+   "ahora": 62186,
+   "antes": 69770,
+   "pct": 11,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B00QNXC8IU",
+   "ahora": 8390,
+   "antes": 9392,
+   "pct": 11,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B01B6EDVO0",
+   "ahora": 10590,
+   "antes": 11899,
+   "pct": 11,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08FBLMK3X",
+   "ahora": 3706,
+   "antes": 4180,
+   "pct": 11,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B003NE4USI",
+   "ahora": 3306,
+   "antes": 3700,
+   "pct": 11,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B098XPMJTX",
+   "ahora": 9183,
+   "antes": 10320,
+   "pct": 11,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B08NDTHTTP",
+   "ahora": 2968,
+   "antes": 3299,
+   "pct": 10,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0BJ2G1WQX",
+   "ahora": 5039,
+   "antes": 5599,
+   "pct": 10,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0GT7JWNNG",
+   "ahora": 4499,
+   "antes": 4999,
+   "pct": 10,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0C2P5FV6H",
+   "ahora": 5039,
+   "antes": 5599,
+   "pct": 10,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0FJ816WCZ",
+   "ahora": 5039,
+   "antes": 5599,
+   "pct": 10,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0C9ZN9RCJ",
+   "ahora": 5399,
+   "antes": 5999,
+   "pct": 10,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0DRY8JDRG",
+   "ahora": 2422,
+   "antes": 2699,
+   "pct": 10,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  },
+  {
+   "asin": "B0GG9VK3DT",
+   "ahora": 4299,
+   "antes": 4799,
+   "pct": 10,
+   "ref": "antes",
+   "flash": false,
+   "fin": ""
+  }
+ ]
 }

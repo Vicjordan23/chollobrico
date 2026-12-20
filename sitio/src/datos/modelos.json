@@ -1,1 +1,74 @@
-[]
+[
+ {
+  "id": "dewalt-18v-xr",
+  "nombre": "DeWalt 18V XR",
+  "marca": "DeWalt",
+  "n": 58
+ },
+ {
+  "id": "makita-18v-lxt",
+  "nombre": "Makita 18V LXT",
+  "marca": "Makita",
+  "n": 58
+ },
+ {
+  "id": "worx-20v",
+  "nombre": "Worx 20V",
+  "marca": "Worx",
+  "n": 56
+ },
+ {
+  "id": "ryobi-one",
+  "nombre": "Ryobi ONE+",
+  "marca": "Ryobi",
+  "n": 53
+ },
+ {
+  "id": "einhell-power-x-change",
+  "nombre": "Einhell Power X-Change",
+  "marca": "Einhell",
+  "n": 52
+ },
+ {
+  "id": "bosch-professional-18v",
+  "nombre": "Bosch Professional 18V",
+  "marca": "Bosch",
+  "n": 50
+ },
+ {
+  "id": "milwaukee-m18",
+  "nombre": "Milwaukee M18",
+  "marca": "Milwaukee",
+  "n": 49
+ },
+ {
+  "id": "metabo-18v",
+  "nombre": "Metabo 18V",
+  "marca": "Metabo",
+  "n": 46
+ },
+ {
+  "id": "black-decker-18v",
+  "nombre": "Black+Decker 18V",
+  "marca": "Black+Decker",
+  "n": 45
+ },
+ {
+  "id": "hikoki-18v",
+  "nombre": "Hikoki 18V",
+  "marca": "Hikoki",
+  "n": 41
+ },
+ {
+  "id": "stanley-fatmax-v20",
+  "nombre": "Stanley FatMax V20",
+  "marca": "Stanley",
+  "n": 38
+ },
+ {
+  "id": "parkside-x20v",
+  "nombre": "Parkside X20V",
+  "marca": "Parkside",
+  "n": 36
+ }
+]
