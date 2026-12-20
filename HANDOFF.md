@@ -9,3 +9,7 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Telegram: @chollobrico_es (por crear). Redes: Facebook, Instagram, TikTok; la clave interna de marca en los vídeos es `brico`.
 - Hasta el lanzamiento la web NO se indexa (`NEXT_PUBLIC_INDEXAR=si` en Cloudflare para activarlo).
 - Pendiente: textos de guías y comparativas propios (ahora solo hay rankings generados y los artículos automáticos de Gemini), fotos de plataformas, hubs escritos a mano.
+
+## 20/12/2026 puesta en marcha
+- Dominio chollobrico.es activo en el Worker chollobrico-web (raiz y www). Indexacion activada (NEXT_PUBLIC_INDEXAR=si, variable de build en Cloudflare). Catalogo inicial 687 productos. ADMIN_CLAVE en variables del Worker; BRICO_ADMIN_CLAVE en el Worker chollesla.
+- Pendiente: disparo externo cada 30 min (cron-job.org) para publicar.yml/actualizar.yml, secretos FB_PAGE_TOKEN y BUFFER_API_KEY, cuentas de redes.
