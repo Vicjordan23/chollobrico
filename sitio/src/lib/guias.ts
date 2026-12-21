@@ -3,6 +3,7 @@ import type { IdOrden } from "@/datos/chollos";
 import { yaPublicado } from "./calendario";
 import { GUIAS_NUEVAS } from "./guias-nuevas";
 import guiasAuto from "@/datos/guias-auto.json";
+import guiasBusquedas from "@/datos/guias-busquedas.json";
 
 /**
  * Guías de compra (páginas editoriales). El texto son consejos generales verdaderos para cualquier unidad;
@@ -65,7 +66,7 @@ const PREGUNTA_AFILIADO: PreguntaFrecuente = {
 const GUIAS_DE_SIEMPRE: Guia[] = [];
 
 /** Comparativas y análisis que escribe cada día el workflow «Artículos automáticos» (scripts/articulos-auto.mjs, 17/12/2026). */
-const GUIAS_AUTO = guiasAuto as unknown as Guia[];
+const GUIAS_AUTO = [...(guiasAuto as unknown as Guia[]), ...(guiasBusquedas as unknown as Guia[])];
 
 /** Guías publicadas hoy: las de siempre y las nuevas cuya fecha ha llegado. */
 export const GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_AUTO].filter(yaPublicado);
