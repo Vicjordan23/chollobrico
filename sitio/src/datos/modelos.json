@@ -1,74 +1,128 @@
 [
  {
-  "id": "dewalt-18v-xr",
-  "nombre": "DeWalt 18V XR",
-  "marca": "DeWalt",
-  "n": 58
- },
- {
   "id": "makita-18v-lxt",
   "nombre": "Makita 18V LXT",
   "marca": "Makita",
-  "n": 58
+  "n": 79
+ },
+ {
+  "id": "dewalt-18v-xr",
+  "nombre": "DeWalt 18V XR",
+  "marca": "DeWalt",
+  "n": 75
  },
  {
   "id": "worx-20v",
   "nombre": "Worx 20V",
   "marca": "Worx",
-  "n": 56
+  "n": 70
  },
  {
   "id": "ryobi-one",
   "nombre": "Ryobi ONE+",
   "marca": "Ryobi",
-  "n": 53
+  "n": 68
  },
  {
   "id": "einhell-power-x-change",
   "nombre": "Einhell Power X-Change",
   "marca": "Einhell",
-  "n": 52
+  "n": 64
  },
  {
   "id": "bosch-professional-18v",
   "nombre": "Bosch Professional 18V",
   "marca": "Bosch",
-  "n": 50
+  "n": 61
  },
  {
   "id": "milwaukee-m18",
   "nombre": "Milwaukee M18",
   "marca": "Milwaukee",
-  "n": 49
+  "n": 61
  },
  {
-  "id": "metabo-18v",
-  "nombre": "Metabo 18V",
-  "marca": "Metabo",
-  "n": 46
+  "id": "wolfcraft",
+  "nombre": "Wolfcraft",
+  "marca": "Wolfcraft",
+  "n": 53
  },
  {
   "id": "black-decker-18v",
   "nombre": "Black+Decker 18V",
   "marca": "Black+Decker",
-  "n": 45
+  "n": 52
  },
  {
   "id": "hikoki-18v",
   "nombre": "Hikoki 18V",
   "marca": "Hikoki",
-  "n": 41
+  "n": 48
  },
  {
-  "id": "stanley-fatmax-v20",
-  "nombre": "Stanley FatMax V20",
-  "marca": "Stanley",
-  "n": 38
+  "id": "metabo-18v",
+  "nombre": "Metabo 18V",
+  "marca": "Metabo",
+  "n": 48
  },
  {
   "id": "parkside-x20v",
   "nombre": "Parkside X20V",
   "marca": "Parkside",
-  "n": 36
+  "n": 46
+ },
+ {
+  "id": "stanley-fatmax-v20",
+  "nombre": "Stanley FatMax V20",
+  "marca": "Stanley",
+  "n": 45
+ },
+ {
+  "id": "dremel",
+  "nombre": "Dremel",
+  "marca": "Dremel",
+  "n": 33
+ },
+ {
+  "id": "skil",
+  "nombre": "Skil",
+  "marca": "Skil",
+  "n": 33
+ },
+ {
+  "id": "fartools",
+  "nombre": "Fartools",
+  "marca": "Fartools",
+  "n": 29
+ },
+ {
+  "id": "irwin",
+  "nombre": "Irwin",
+  "marca": "Irwin",
+  "n": 28
+ },
+ {
+  "id": "karcher",
+  "nombre": "Karcher",
+  "marca": "Karcher",
+  "n": 26
+ },
+ {
+  "id": "bahco",
+  "nombre": "Bahco",
+  "marca": "Bahco",
+  "n": 18
+ },
+ {
+  "id": "silverline",
+  "nombre": "Silverline",
+  "marca": "Silverline",
+  "n": 18
+ },
+ {
+  "id": "stayer",
+  "nombre": "Stayer",
+  "marca": "Stayer",
+  "n": 2
  }
 ]
