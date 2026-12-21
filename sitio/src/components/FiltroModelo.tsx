@@ -21,12 +21,12 @@ export function FiltroModelo() {
   const [abierta, setAbierta] = useState<string | null>(null);
   const marca = MARCAS_WEB.find((m) => m.marca === abierta);
   return (
-    <nav aria-label="Filtrar por tu marca" className="flex w-full shrink-0 flex-col gap-3 rounded-2xl border border-borde bg-superficie p-4 lg:max-w-md">
+    <nav aria-label="Filtrar por tu marca" className="flex w-full shrink-0 flex-col gap-3 rounded-2xl border border-borde bg-superficie p-3">
       <span className="text-sm font-semibold">¿Qué marca de herramientas tienes?</span>
-      <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4">
+      <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-7">
         {MARCAS_WEB.map((m) => {
           const activa = m.marca === abierta;
-          const clase = `flex h-full w-full flex-col items-center justify-center rounded-xl border-2 px-2 py-3 text-center transition ${
+          const clase = `flex h-full w-full flex-col items-center justify-center rounded-xl border-2 px-2 py-2 text-center transition ${
             activa ? "border-verde-boton bg-verde-claro text-texto" : "border-borde text-texto hover:border-verde-boton"
           }`;
           // Una marca con un solo modelo lleva directa a sus productos; con varios, los despliega.
