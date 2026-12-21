@@ -226,10 +226,14 @@ class Logo:
         mascara = Image.new("L", ico.size, 0)
         ImageDraw.Draw(mascara).ellipse([4, 4, d2 - 5, d2 - 5], fill=255)
         ico.putalpha(mascara)
-        texto = Image.new("RGB", (330, self.ALTO), (255, 255, 255))
+        # 21/12: «Chollobrico» salía cortado (lienzo de 330 px): una sola línea, con el ancho medido del texto
+        f = fuente("Montserrat-Black.ttf", 76)
+        a, b = "Chollo", "brico"
+        wa, wb = int(f.getlength(a)), int(f.getlength(b))
+        texto = Image.new("RGB", (wa + wb + 24, self.ALTO), (255, 255, 255))
         d = ImageDraw.Draw(texto)
-        d.text((8, 42), "Chollo", font=fuente("Montserrat-Black.ttf", 66), fill=(11, 23, 48), anchor="lm")
-        d.text((8, 102), "Chollobrico", font=fuente("Montserrat-Black.ttf", 66), fill=(226, 154, 0), anchor="lm")
+        d.text((8, self.ALTO // 2), a, font=f, fill=(11, 23, 48), anchor="lm")
+        d.text((8 + wa, self.ALTO // 2), b, font=f, fill=(226, 154, 0), anchor="lm")
         return ico, texto
 
     def __init__(self):
