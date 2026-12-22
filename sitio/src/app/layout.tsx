@@ -90,7 +90,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Chollobrico, inicio">
               <Image src="/logo-96.png" alt="" width={40} height={40} priority />
               <span className="font-display text-xl font-bold uppercase leading-none tracking-normal sm:text-3xl sm:tracking-[0.1em]">
-                chollo<span className="rayo-voltio">voltio</span>
+                chollo<span className="rayo-brico">brico</span>
               </span>
             </Link>
             <details className="group shrink-0 sm:relative">

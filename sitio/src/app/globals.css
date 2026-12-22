@@ -439,4 +439,4 @@ input:focus-visible, textarea:focus-visible, select:focus-visible, a:focus-visib
 :root[data-tema="claro"] { --sobre-acento: #ffffff; }
 [class*="bg-verde-boton"], [class*="bg-ficha-boton"] { color: var(--sobre-acento) !important; }
 .zona-cabecera > nav a:hover { background: #ff8a00; color: #0a1120; }
-.rayo-voltio { color: #ff8a00; }
+.rayo-brico { color: #ff8a00; }
