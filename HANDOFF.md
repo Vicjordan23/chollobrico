@@ -28,3 +28,6 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Solo transform/opacity y animaciones ligadas al scroll por CSS, sin JavaScript nuevo. Con «reducir movimiento» no se anima nada.
 - El brillo de `.btn-reclamo` movía `left`; ahora usa transform.
 - Clases: `tarjeta-viva` (tarjeta), `brillo` (botón), `brillo-fijo` (brillo cada 5 s).
+
+## 22/12/2026 - Retirada de «Avísame si baja» (decisión de Vic)
+- Las políticas de Amazon Afiliados (requisitos de participación, 6 y) prohíben que el sitio tenga seguimiento o alertas de precio sin acuerdo con Amazon. Quitado de las fichas, de las guías de temporada y de la política de privacidad. No volver a ponerlo.
