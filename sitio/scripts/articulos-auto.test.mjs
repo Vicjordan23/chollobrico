@@ -1,6 +1,7 @@
 // Comprobaciones de los artículos automáticos (scripts/articulos-auto.mjs). Ejecutar: npm test
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { clon, construirGuia, propuestasPropias, validarGuia } from "./lib/articulos-auto.mjs";
 
 const p = (slug, categoria, titulo, precioTienda, modelos = "") => ({ slug, categoria, titulo, precioTienda, modelos, descripcion: "", puntos: ["a", "b", "c", "d"] });
@@ -51,7 +52,7 @@ test("la guía sale con fecha de publicación de hoy", () => {
 });
 
 // ───── temas por búsquedas reales de Google (lib/temas-busquedas.mjs) ─────
-import { demandaDe, numerosPermitidos, temasDeBusquedas, validarTema } from "./lib/temas-busquedas.mjs";
+import { busquedasPorPlataforma, demandaDe, numerosPermitidos, temasDeBusquedas, validarTema } from "./lib/temas-busquedas.mjs";
 
 test("las búsquedas de Google deciden los temas: top con 4+ productos, guía con 2-3, nada sin productos", () => {
   const busquedas = { "makita-lxt": ["makita lxt opiniones", "atornillador makita lxt", "taladro makita lxt", "taladro makita lxt percutor", "amoladora makita lxt", "makita lxt maletero litros"] };
@@ -99,4 +100,14 @@ test("las búsquedas de otra versión del coche no dan temas", () => {
   const coches = [{ id: "makita-lxt", nombre: "Makita LXT", puesto: 13, excluir: ["lxt u"] }];
   assert.equal(temasDeBusquedas({ coches, busquedas: { "makita-lxt": ["atornillador makita lxt u dm i"] }, catalogo }).length, 0);
   assert.equal(temasDeBusquedas({ coches, busquedas: { "makita-lxt": ["atornillador makita lxt u dm i", "atornillador makita lxt"] }, catalogo })[0].busqueda, "atornillador makita lxt");
+});
+
+test("las búsquedas de Google se reparten por la marca de cada plataforma", () => {
+  const { modelos } = JSON.parse(readFileSync(new URL("../src/datos/coches-top.json", import.meta.url), "utf8"));
+  const { busquedas } = JSON.parse(readFileSync(new URL("../src/datos/busquedas-google.json", import.meta.url), "utf8"));
+  const r = busquedasPorPlataforma(busquedas, modelos);
+  for (const m of modelos) assert.ok(Array.isArray(r[m.id]), m.id);
+  assert.ok(r["makita-18v-lxt"].length > 0 && r["makita-18v-lxt"].every((q) => q.includes("makita")));
+  const suelta = busquedasPorPlataforma([{ q: "taladro black+decker" }, { q: "taladro bosch" }], [{ id: "bd", busca: "black decker 18v" }]);
+  assert.deepEqual(suelta, { bd: ["taladro black+decker"] });
 });

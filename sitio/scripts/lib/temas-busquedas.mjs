@@ -21,6 +21,18 @@ export const TEMAS = {
   combos: { re: /\b(kit|pack|combo)\b/, nombre: "kits y packs", genero: "m" },
 };
 
+/**
+ * Las búsquedas de cada plataforma: { id: [búsqueda...] }. busquedas-google.json es desde el 21/12 una sola lista ordenada
+ * por popularidad ([{ q, peso }]), así que a cada plataforma le tocan las que nombran su marca.
+ */
+export function busquedasPorPlataforma(lista, plataformas) {
+  const simple = (t) => t.toLowerCase().replace(/\+/g, " ");
+  return Object.fromEntries(plataformas.map(({ id, busca }) => {
+    const marca = new RegExp(`\\b${simple(busca).split(" ")[0]}\\b`);
+    return [id, lista.map((x) => x.q).filter((q) => marca.test(simple(q)))];
+  }));
+}
+
 /** Lo que piden las búsquedas de un coche, por tema: [{ tema, principal, relacionadas, demanda }]. */
 export function demandaDe(busquedas) {
   const salida = [];
