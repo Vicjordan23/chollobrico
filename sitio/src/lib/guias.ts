@@ -1,6 +1,7 @@
 import type { IdCategoria, IdModelo, IdTienda, PreguntaFrecuente } from "@/core";
 import type { IdOrden } from "@/datos/chollos";
 import { yaPublicado } from "./calendario";
+import { GUIAS_TEMPORADA } from "./guias-temporada";
 import { GUIAS_NUEVAS } from "./guias-nuevas";
 import { GUIAS_ELEGIR } from "./guias-elegir";
 import guiasAuto from "@/datos/guias-auto.json";
@@ -67,14 +68,14 @@ const PREGUNTA_AFILIADO: PreguntaFrecuente = {
 const GUIAS_DE_SIEMPRE: Guia[] = [];
 
 /** Comparativas y análisis que escribe cada día el workflow «Artículos automáticos» (scripts/articulos-auto.mjs, 17/12/2026). */
-const A_MANO = new Set([...GUIAS_ELEGIR, ...GUIAS_NUEVAS].map((g) => g.slug));
+const A_MANO = new Set([...GUIAS_ELEGIR, ...GUIAS_NUEVAS, ...GUIAS_TEMPORADA].map((g) => g.slug));
 const GUIAS_AUTO = [...GUIAS_ELEGIR, ...(guiasAuto as unknown as Guia[]), ...(guiasBusquedas as unknown as Guia[]).filter((g) => !A_MANO.has(g.slug))];
 
 /** Guías publicadas hoy: las de siempre y las nuevas cuya fecha ha llegado. */
-export const GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_AUTO].filter(yaPublicado);
+export const GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_TEMPORADA, ...GUIAS_AUTO].filter(yaPublicado);
 
 /** Todas, también las programadas (para el calendario y las pruebas). */
-export const TODAS_LAS_GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_AUTO];
+export const TODAS_LAS_GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_TEMPORADA, ...GUIAS_AUTO];
 
 export const GUIA_POR_SLUG = new Map(GUIAS.map((g) => [g.slug, g]));
 
