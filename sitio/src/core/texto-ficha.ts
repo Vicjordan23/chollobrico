@@ -360,6 +360,16 @@ const CONSEJOS: Record<IdCategoria, string[]> = {
     "Mira el alcance, si trae trípode y cuántas líneas proyecta.",
     "Comprueba la precisión que indica la ficha.",
   ],
+  jardin: [
+    "En una hidrolimpiadora, mira el caudal además de la presión y la longitud de la manguera. En máquinas de batería, comprueba si la incluyen.",
+    "Antes de comprar un soplador, un cortasetos o una podadora, revisa el peso y si comparte batería con tus herramientas.",
+    "Comprueba qué accesorios trae la caja y si los recambios son de tu misma serie.",
+  ],
+  manuales: [
+    "En llaves y vasos, busca las medidas que usas y acero cromo-vanadio. Comprueba si son métricas o en pulgadas.",
+    "Antes de comprar un juego, mira qué piezas trae y no solo cuántas: muchas pueden ser puntas pequeñas.",
+    "Un mango cómodo y la medida exacta importan más que la cantidad. Revisa las medidas en la ficha.",
+  ],
   compresores: [
     "Mira la presión máxima, los litros del depósito y el ruido.",
     "Comprueba los accesorios incluidos y si es portátil.",
@@ -441,10 +451,10 @@ export function generarTextoFicha(e: EntradaFicha, ctx: ContextoFichas, extras: 
     ? "Al no nombrar un modelo concreto, la tienda lo plantea como universal; aun así, comprueba que el conector o el encaje sirva para tu herramienta."
     : aMedida
       ? elegir(
-          ["Los accesorios a medida cambian entre generaciones: confirma el año y la versión de tu herramienta antes de pagar.", "Como es una pieza a medida, verifica año y versión en la tienda antes de comprarla."],
+          ["Confirma la plataforma de batería y el modelo de tu herramienta antes de pagar.", "Comprueba en la tienda la plataforma de batería y qué incluye la caja antes de comprar."],
           k("compat"),
         )
-      : elegir(["Confirma igualmente el modelo y el año de tu herramienta antes de pagar.", "Antes de comprar, comprueba en la tienda que tu año y versión estén incluidos."], k("compat"));
+      : elegir(["Confirma igualmente la plataforma de batería y el modelo antes de pagar.", "Antes de comprar, comprueba en la tienda que tu plataforma o máquina esté incluida."], k("compat"));
   const compat = !c.textoTienda
     ? `${t.nombre} no detalla para qué modelos es este producto. ${notaCompat}`
     : c.universal
@@ -578,10 +588,10 @@ export function generarTextoFicha(e: EntradaFicha, ctx: ContextoFichas, extras: 
     {
       pregunta: c.universal ? `¿Vale para cualquier marca este producto de ${t.nombre}?` : `¿Sirve para el ${sujeto}?`,
       respuesta: !c.textoTienda
-        ? `${t.nombre} no detalla para qué modelos es este producto, así que confirma con la tienda el año y la versión de tu herramienta antes de pagar.`
+        ? `${t.nombre} no detalla para qué modelos es este producto, así que confirma con la tienda la plataforma de batería y el modelo de tu herramienta antes de pagar.`
         : c.universal
         ? `${t.nombre} lo describe como «${c.textoTienda}». Comprueba que el conector o el encaje coincida con tu herramienta y consulta la ficha de la tienda antes de pagar.`
-        : `Según la ficha de ${t.nombre}, el producto figura para «${c.textoTienda}». Chollobrico lo clasifica como compatible con ${c.frase}, pero conviene confirmar el año exacto y la versión de tu herramienta en la tienda.`,
+        : `Según la ficha de ${t.nombre}, el producto figura para «${c.textoTienda}». Chollobrico lo clasifica como compatible con ${c.frase}, pero conviene confirmar en la tienda la plataforma de batería y el modelo de tu herramienta.`,
     },
     {
       pregunta: `¿Cuánto cuesta ${recortar(T, 60)}${t.codigo ? " con el descuento" : ""}?`,

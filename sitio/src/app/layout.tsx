@@ -163,7 +163,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/guias" className="hover:text-texto hover:underline">Guías de compra</Link>
               <Link href="/comparativas/taladros" className="hover:text-texto hover:underline">Taladros</Link>
               <Link href="/comparativas/amoladoras" className="hover:text-texto hover:underline">Amoladoras</Link>
-              <Link href="/guias/regalos-para-manitas" className="hover:text-texto hover:underline">Regalos para un manitas</Link>
+              <Link href="/guias/regalos-de-herramientas-para-navidad" className="hover:text-texto hover:underline">Regalos de herramientas</Link>
               <Link href="/como-elegimos" className="hover:text-texto hover:underline">Cómo elegimos los chollos</Link>
             </nav>
             <nav aria-label="Legal" className="flex flex-wrap gap-x-4 gap-y-1">

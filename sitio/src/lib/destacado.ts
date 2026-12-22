@@ -4,4 +4,4 @@ export interface Destacado {
   titulo: string;
 }
 
-export const DESTACADO: Destacado = { ruta: "/guias/regalos-para-manitas", titulo: "Regalos para un manitas" };
+export const DESTACADO: Destacado = { ruta: "/guias/regalos-de-herramientas-para-navidad", titulo: "Regalos de herramientas" };

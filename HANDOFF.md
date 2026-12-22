@@ -13,3 +13,9 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 ## 20/12/2026 puesta en marcha
 - Dominio chollobrico.es activo en el Worker chollobrico-web (raiz y www). Indexacion activada (NEXT_PUBLIC_INDEXAR=si, variable de build en Cloudflare). Catalogo inicial 687 productos. ADMIN_CLAVE en variables del Worker; BRICO_ADMIN_CLAVE en el Worker chollesla.
 - Pendiente: disparo externo cada 30 min (cron-job.org) para publicar.yml/actualizar.yml, secretos FB_PAGE_TOKEN y BUFFER_API_KEY, cuentas de redes.
+
+## 22/12/2026 posicionamiento (pedido de vic, «hazlo todo»)
+- Clasificación nueva por el primer producto del título (`sitio/src/core/clasificar.mjs`, con pruebas) y dos categorías: Jardín y limpieza y Herramienta manual.
+- Guía propia en las 17 comparativas, texto por marca, 17 guías escritas a mano (`lib/guias-elegir.ts`, 22/12 a 5/1). Las guías generadas por plantilla bajan de 60 a 10 (1 al día) para no publicar páginas casi iguales.
+- Fichas con título único, marca e imágenes en los datos estructurados; enlaces entre categoría, comparativa y guía (`lib/enlaces.ts`); sin enlaces rotos ni páginas huérfanas.
+- `worker.mjs`: http y www redirigen (301) a https://chollobrico.es.

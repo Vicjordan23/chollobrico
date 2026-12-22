@@ -2,6 +2,7 @@ import type { IdCategoria, IdModelo, IdTienda, PreguntaFrecuente } from "@/core"
 import type { IdOrden } from "@/datos/chollos";
 import { yaPublicado } from "./calendario";
 import { GUIAS_NUEVAS } from "./guias-nuevas";
+import { GUIAS_ELEGIR } from "./guias-elegir";
 import guiasAuto from "@/datos/guias-auto.json";
 import guiasBusquedas from "@/datos/guias-busquedas.json";
 
@@ -66,7 +67,8 @@ const PREGUNTA_AFILIADO: PreguntaFrecuente = {
 const GUIAS_DE_SIEMPRE: Guia[] = [];
 
 /** Comparativas y análisis que escribe cada día el workflow «Artículos automáticos» (scripts/articulos-auto.mjs, 17/12/2026). */
-const GUIAS_AUTO = [...(guiasAuto as unknown as Guia[]), ...(guiasBusquedas as unknown as Guia[])];
+const A_MANO = new Set([...GUIAS_ELEGIR, ...GUIAS_NUEVAS].map((g) => g.slug));
+const GUIAS_AUTO = [...GUIAS_ELEGIR, ...(guiasAuto as unknown as Guia[]), ...(guiasBusquedas as unknown as Guia[]).filter((g) => !A_MANO.has(g.slug))];
 
 /** Guías publicadas hoy: las de siempre y las nuevas cuya fecha ha llegado. */
 export const GUIAS: Guia[] = [...GUIAS_DE_SIEMPRE, ...GUIAS_NUEVAS, ...GUIAS_AUTO].filter(yaPublicado);

@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { tipoDeTitulo } from "../src/core/clasificar.mjs";
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const DATOS = join(AQUI, "..", "src", "datos");
@@ -58,24 +59,6 @@ const CATEGORIA_DE_GRUPO = {
   Compresor: "compresores",
 };
 
-const sinAcentos = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-const REGLAS = [
-  ["combos", /\b(kit|pack|combo|set)\b.{0,30}(\d ?(piezas )?(herramientas|maquinas)|2 ?x|3 ?x|bateria|taladro)|\bcombo\b|\bkit\b.{0,20}(taladro|atornillador|amoladora|sierra)/],
-  ["baterias", /\bbateria\b(?!.*(taladro|atornillador|amoladora|sierra|aspirador|linterna))|\bbaterias\b|\d ?ah\b.{0,20}\bbateria|bateria.{0,15}\d ?ah/],
-  ["cargadores", /cargador.{0,30}(bateria|18 ?v|12 ?v|20 ?v|lxt|power x|one\+|m18)|\bcargador\b/],
-  ["amoladoras", /amoladora|radial|esmeril/],
-  ["lijadoras", /lijadora|lija orbital|pulidora/],
-  ["sierras", /sierra|serrucho|caladora|ingletadora|motosierra/],
-  ["multiherramientas", /multiherramienta|multi.?tool|oscilante/],
-  ["atornilladores", /atornillador|destornillador electrico|llave de impacto|impacto/],
-  ["taladros", /taladro|martillo (perforador|percutor|demoledor)|perforador|rotomartillo/],
-  ["aspiradores", /aspirador/],
-  ["linternas", /linterna|foco (led|de trabajo)|lampara de trabajo/],
-  ["compresores", /compresor|pistola (de )?(aire|pintura|calor|clavos|grapas)|clavadora|grapadora/],
-  ["niveles", /nivel|laser|medidor|telemetro|metro laser/],
-  ["cajas", /caja de herramientas|maletin|organizador|cajonera|carro de herramientas|mochila de herramientas/],
-  ["accesorios", /broca|disco|hoja de sierra|puntas? de atornillar|juego de (puntas|brocas)|cinta|abrazadera/],
-];
 /** Tipo de producto → comparativa del menú lateral (src/datos/comparativas.json). */
 export const COMPARATIVA_DE = {
   taladros: "taladros",
@@ -93,12 +76,14 @@ export const COMPARATIVA_DE = {
   accesorios: "brocas-discos",
   niveles: "niveles-laser",
   compresores: "compresores",
+  jardin: "jardin-limpieza",
+  manuales: "herramientas-manuales",
 };
 
 export function categoriaDe(p) {
-  if (p.general && CATEGORIA_DE_GRUPO[p.grupo]) return CATEGORIA_DE_GRUPO[p.grupo];
-  const t = sinAcentos(p.titulo);
-  return REGLAS.find(([, r]) => r.test(t))?.[0] ?? "otros";
+  const tipo = tipoDeTitulo(p.titulo);
+  if (tipo === "otros" && p.general) return CATEGORIA_DE_GRUPO[p.grupo] ?? "otros";
+  return tipo;
 }
 
 const limpio = (t) => t.replace(/\s+/g, " ").trim();
