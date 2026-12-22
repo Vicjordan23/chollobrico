@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export { acortarSinPuntos } from "@/core";
 
 /** Imagen para compartir por defecto (logo dibujado a mano, sin IA). Las fichas usan la foto del producto. */
-export const OG_POR_DEFECTO = "/og.jpg";
+export const OG_POR_DEFECTO = "/og.jpg?v=2";
 
 /** Recorta un texto a `max` caracteres sin partir palabras. */
 export function acortar(texto: string, max: number): string {
