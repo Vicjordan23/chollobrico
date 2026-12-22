@@ -19,3 +19,4 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Guía propia en las 17 comparativas, texto por marca, 17 guías escritas a mano (`lib/guias-elegir.ts`, 22/12 a 5/1). Las guías generadas por plantilla bajan de 60 a 10 (1 al día) para no publicar páginas casi iguales.
 - Fichas con título único, marca e imágenes en los datos estructurados; enlaces entre categoría, comparativa y guía (`lib/enlaces.ts`); sin enlaces rotos ni páginas huérfanas.
 - `worker.mjs`: http y www redirigen (301) a https://chollobrico.es.
+- 22/12/2026: `comprobar_tags.py --vivo` miraba un canal de Telegram ajeno con el mismo nombre (`Chollobrico`); ahora revisa el nuestro, `chollobrico_es` (20 enlaces, 0 con problema).
