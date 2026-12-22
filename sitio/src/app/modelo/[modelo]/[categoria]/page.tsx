@@ -8,7 +8,7 @@ import { Migas } from "@/components/Migas";
 import { Rejilla } from "@/components/Rejilla";
 import { chollosSoloDeModelo, formatoFecha, primeros, resumen, ULTIMA_REVISION } from "@/datos/chollos";
 import { A_MEDIDA, CONSEJOS_CATEGORIA, HUBS } from "@/lib/contenido";
-import { metaPagina } from "@/lib/seo";
+import { acortar, metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
 
 export const dynamicParams = false;
@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: PageProps<"/modelo/[modelo]/[
   if (!r) return {};
   const { hub, cat, lista } = r;
   return metaPagina({
-    titulo: `${cat.nombre} para ${hub.nombre}: ${lista.length} opciones a medida`,
-    descripcion: `${lista.length} ${cat.nombre.toLowerCase()} compatibles con el ${hub.completo}, con su precio en Amazon.es`,
+    titulo: `${cat.nombre} ${hub.nombre}: ${lista.length} opciones y precios`,
+    descripcion: acortar(`${cat.nombre} ${hub.nombre} desde ${formatoEuros(resumen(lista).minimo)}: ${lista.length} opciones con el precio de Amazon.es revisado cada día. ${CONSEJOS_CATEGORIA[cat.id]}`, 158),
     ruta: `/modelo/${hub.modelo}/${cat.id}`,
   });
 }
@@ -55,16 +55,16 @@ export default async function PaginaVersionCategoria({ params }: PageProps<"/mod
   const mostrados = primeros(lista, MAXIMO);
   const preguntas = [
     {
-      pregunta: `¿Cuánto cuestan las ${nombre} para el ${hub.nombre}?`,
-      respuesta: `En Chollobrico hay ${lista.length} opciones de ${nombre} para el ${hub.nombre}, desde ${formatoEuros(res.minimo)} hasta ${formatoEuros(res.maximo)} (precio de Amazon.es revisado el ${formatoFecha(ULTIMA_REVISION)}). Pueden cambiar: confirma el importe en Amazon.`,
+      pregunta: `¿Cuánto cuestan? ${cat.nombre} ${hub.nombre}`,
+      respuesta: `En Chollobrico hay ${lista.length} opciones de ${nombre} ${hub.nombre}, desde ${formatoEuros(res.minimo)} hasta ${formatoEuros(res.maximo)} (precio de Amazon.es revisado el ${formatoFecha(ULTIMA_REVISION)}). Pueden cambiar: confirma el importe en Amazon.`,
     },
     {
       pregunta: `¿Dónde se pueden comprar?`,
       respuesta: "Todas las opciones de esta página se venden en Amazon.es. Cada ficha te lleva allí con nuestro enlace de afiliado, sin coste extra para ti.",
     },
     {
-      pregunta: `¿Valen para mi plataforma de batería?`,
-      respuesta: `${hub.nota} Si el producto no indica el año, pregunta a la tienda antes de comprar.`,
+      pregunta: `${hub.bateria ? "¿Valen para mi plataforma de batería?" : "¿Qué debo comprobar antes de comprar?"}`,
+      respuesta: `${hub.nota}`,
     },
   ];
   return (
@@ -78,14 +78,14 @@ export default async function PaginaVersionCategoria({ params }: PageProps<"/mod
       <JsonLd
         datos={jsonLdColeccion({
           url: `${SITIO}${ruta}`,
-          nombre: `${cat.nombre} para ${hub.completo}`,
-          descripcion: `${lista.length} ${nombre} compatibles con el ${hub.completo}.`,
+          nombre: `${cat.nombre} ${hub.completo}`,
+          descripcion: `${lista.length} ${nombre} ${hub.completo}.`,
           elementos: mostrados.slice(0, 24).map((c) => ({ nombre: c.titulo, url: `${SITIO}/chollo/${c.slug}` })),
         })}
       />
       <section className="flex max-w-3xl flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">
-          {cat.nombre} para {hub.completo}
+          {cat.nombre} {hub.completo}
         </h1>
         <p className="text-texto-suave">{CONSEJOS_CATEGORIA[cat.id]}</p>
         <p className="text-texto-suave">{hub.nota}</p>
@@ -101,7 +101,7 @@ export default async function PaginaVersionCategoria({ params }: PageProps<"/mod
           <Link href={`/categoria/${cat.id}`} className="font-medium text-verde-boton hover:underline">
             {nombre}
           </Link>{" "}
-          o vuelve a <Link href={`/modelo/${hub.modelo}`} className="font-medium text-verde-boton hover:underline">todos los accesorios para {hub.nombre}</Link>.
+          o vuelve a <Link href={`/modelo/${hub.modelo}`} className="font-medium text-verde-boton hover:underline">todo lo de {hub.nombre}</Link>.
         </p>
       )}
       <Faq preguntas={preguntas} />

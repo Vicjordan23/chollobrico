@@ -152,7 +152,7 @@ export default async function PaginaComparativa({ params }: PageProps<"/comparat
   const secciones = [
     ["que-es", "Qué es y para qué sirve"],
     ["comparativa", "Comparativa y precios"],
-    ["instalacion", "Cómo se instala"],
+    ["instalacion", "Cómo se usa"],
     ["comprar", "Qué mirar al comprar"],
     ["preguntas", "Preguntas"],
   ];
@@ -246,7 +246,7 @@ export default async function PaginaComparativa({ params }: PageProps<"/comparat
 
       {g && (
         <>
-          <Parrafos id="instalacion" titulo="Cómo se instala">
+          <Parrafos id="instalacion" titulo="Cómo se usa">
             <p><strong>Dificultad:</strong> {g.dificultad}.</p>
             <ol className="flex list-decimal flex-col gap-1 pl-5">
               {g.pasos.map((p) => (

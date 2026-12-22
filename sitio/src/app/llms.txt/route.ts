@@ -9,7 +9,7 @@ export const dynamic = "force-static";
 
 /** Resumen para asistentes de IA (formato llms.txt). Google no lo usa; es opcional y solo describe lo que ya es público. */
 export function GET() {
-  const modelos = MODELOS.map((m) => `- [Accesorios ${m.nombre}](${SITIO}/modelo/${m.id}): accesorios a medida y universales para el ${m.nombre}.`).join("\n");
+  const modelos = MODELOS.map((m) => `- [Herramientas ${m.nombre}](${SITIO}/modelo/${m.id}): máquinas, baterías y accesorios de ${m.nombre}.`).join("\n");
   const guias = GUIAS.map((g) => `- [${g.h1}](${SITIO}/guias/${g.slug}): ${g.resumen}`).join("\n");
   const mejores = publicables(RANKINGS).map((r) => `- [${r.h1}](${SITIO}/mejores/${r.slug}): ${r.resumen}`).join("\n");
   const cuerpo = `# Chollobrico

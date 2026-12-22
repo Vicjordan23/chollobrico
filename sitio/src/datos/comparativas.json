@@ -118,5 +118,21 @@
     "nombre": "Compresores y pistolas",
     "intro": "Compresores y pistolas de aire, de clavos y de calor.",
     "productos": []
+  },
+  {
+    "id": "jardin-limpieza",
+    "grupo": "Taller",
+    "icono": "🌿",
+    "nombre": "Jardín y limpieza",
+    "intro": "Hidrolimpiadoras, sopladores, cortasetos y podadoras para el exterior de la casa.",
+    "productos": []
+  },
+  {
+    "id": "herramientas-manuales",
+    "grupo": "Accesorios",
+    "icono": "🔧",
+    "nombre": "Herramienta manual",
+    "intro": "Llaves, vasos, alicates, destornilladores y formones para el día a día.",
+    "productos": []
   }
 ]

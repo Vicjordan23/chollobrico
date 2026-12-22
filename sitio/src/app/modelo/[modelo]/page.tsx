@@ -11,7 +11,7 @@ import { TiraChollos } from "@/components/TiraChollos";
 import { CHOLLOS, chollosSoloDeModelo, formatoFecha, primeros, resumen, ULTIMA_REVISION } from "@/datos/chollos";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
 import { GUIAS, guiasMejores } from "@/lib/guias";
-import { metaPagina } from "@/lib/seo";
+import { acortar, metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
 
 export const dynamicParams = false;
@@ -24,6 +24,13 @@ const UNIVERSALES = [
   { titulo: "Aspiradores de taller", categoria: "aspiradores" },
 ] as const;
 
+/** Tipos de producto con más artículos de la marca. */
+function tiposDe(lista: { categoria: string }[]): string[] {
+  const cuenta = new Map<string, number>();
+  for (const p of lista) if (p.categoria !== "otros") cuenta.set(p.categoria, (cuenta.get(p.categoria) ?? 0) + 1);
+  return [...cuenta].sort((a, b) => b[1] - a[1]).map(([id]) => CATEGORIAS.find((c) => c.id === id)?.nombre ?? id);
+}
+
 export function generateStaticParams() {
   return MODELOS_WEB.map((m) => ({ modelo: m.id }));
 }
@@ -32,10 +39,11 @@ export async function generateMetadata({ params }: PageProps<"/modelo/[modelo]">
   const { modelo } = await params;
   const hub = HUBS[modelo];
   if (!hub) return {};
-  const n = chollosSoloDeModelo(modelo).length;
+  const propios = chollosSoloDeModelo(modelo);
+  const tipos = tiposDe(propios).slice(0, 4).map((t) => t.toLowerCase());
   return metaPagina({
-    titulo: `Ofertas ${hub.nombre}: ${n} productos y los mejores accesorios`,
-    descripcion: `Herramientas ${hub.completo} con el precio de Amazon.es revisado cada día: taladros, atornilladores, amoladoras, sierras, baterías y kits «solo cuerpo».`,
+    titulo: hub.bateria ? `Herramientas ${hub.nombre}: ofertas, baterías y solo cuerpo` : `Herramientas ${hub.nombre}: ofertas y precios de hoy`,
+    descripcion: acortar(`${propios.length} productos ${hub.nombre} con el precio de Amazon.es revisado cada día: ${tipos.join(", ")} y más. ${hub.bateria ? "Qué baterías son compatibles y qué incluye cada uno." : "Qué mirar antes de comprar."}`, 158),
     ruta: `/modelo/${modelo}`,
   });
 }
@@ -62,7 +70,7 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
         })}
       />
       <section className="flex max-w-3xl flex-col gap-3">
-        <h1 className="text-2xl font-semibold sm:text-3xl">Accesorios para {hub.completo}</h1>
+        <h1 className="text-2xl font-semibold sm:text-3xl">Herramientas {hub.completo}</h1>
         {hub.parrafos.map((p) => (
           <p key={p.slice(0, 30)} className="text-texto-suave">
             {p}
@@ -70,7 +78,7 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
         ))}
         {propios.length > 0 && (
           <p>
-            Hoy hay <strong>{r.total}</strong> accesorios a medida del {hub.nombre}, desde <strong>{formatoEuros(r.minimo)}</strong> hasta{" "}
+            Hoy hay <strong>{r.total}</strong> productos {hub.nombre}, desde <strong>{formatoEuros(r.minimo)}</strong> hasta{" "}
             <strong>{formatoEuros(r.maximo)}</strong> en Amazon.es. Precios revisados el {formatoFecha(ULTIMA_REVISION)}.
           </p>
         )}
@@ -88,24 +96,24 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
 
       {secciones.map((s) => (
         <div key={s.c.id} id={s.c.id} className="flex scroll-mt-4 flex-col gap-2">
-          <TiraChollos titulo={`${s.c.nombre} para ${hub.nombre}`} etiqueta={`${s.c.nombre} para ${hub.nombre}`} lista={primeros(s.lista, 6)} />
+          <TiraChollos titulo={`${s.c.nombre} ${hub.nombre}`} etiqueta={`${s.c.nombre} ${hub.nombre}`} lista={primeros(s.lista, 6)} />
           {s.lista.length >= 3 && (
             <Link href={`/modelo/${modelo}/${s.c.id}`} className="w-fit text-sm font-medium text-verde-boton hover:underline">
-              Ver las {s.lista.length} opciones de {s.c.nombre.toLowerCase()} para {hub.nombre} →
+              Ver las {s.lista.length} opciones de {s.c.nombre.toLowerCase()} {hub.nombre} →
             </Link>
           )}
         </div>
       ))}
-      {otros.length > 0 && <TiraChollos titulo={`Más accesorios para ${hub.nombre}`} etiqueta={`Más para ${hub.nombre}`} lista={otros} />}
+      {otros.length > 0 && <TiraChollos titulo={`Más productos ${hub.nombre}`} etiqueta={`Más para ${hub.nombre}`} lista={otros} />}
 
       <section className="flex flex-col gap-4">
-        <h2 className="text-2xl font-semibold">Universales que también valen para tu {hub.nombre}</h2>
+        <h2 className="text-2xl font-semibold">Accesorios que valen con cualquier marca</h2>
         {universales.map((u) => (
           <TiraChollos key={u.categoria} titulo={u.titulo} etiqueta={u.titulo} lista={u.lista} />
         ))}
       </section>
 
-      <ListaGuias titulo={`Guías para tu ${hub.nombre}`} guias={[...new Set([...GUIAS.filter((g) => g.version === modelo), ...guiasMejores()])].slice(0, 6)} />
+      <ListaGuias titulo={`Guías para elegir ${hub.nombre}`} guias={[...new Set([...GUIAS.filter((g) => g.version === modelo), ...guiasMejores()])].slice(0, 6)} />
       <AvisoTelegram />
       <Faq preguntas={hub.preguntas} />
     </main>
