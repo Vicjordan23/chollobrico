@@ -31,7 +31,6 @@ export const GUIAS_TEMPORADA: Guia[] = [
       "Mira qué incluye la caja: «solo cuerpo» quiere decir sin batería ni cargador.",
       "Compara el modelo exacto: una letra distinta en la referencia puede ser otro motor u otro kit.",
       "Las baterías sueltas pocas veces son baratas: si necesitas una, compara con el precio de un kit que ya la traiga.",
-      "En cada ficha tienes «Avísame si baja»: dejas tu email o usas Telegram y te escribimos una sola vez, cuando baje el precio.",
     ],
     bloques: [
       { titulo: "Lo que más ha bajado hoy", orden: "descuento" },
@@ -162,7 +161,6 @@ export const GUIAS_TEMPORADA: Guia[] = [
     ],
     comoElegir: [
       "Decide la plataforma de batería antes de ese día: es lo que te ata durante años.",
-      "En cada ficha tienes «Avísame si baja»: dejas tu email o usas Telegram y te escribimos una sola vez, cuando baje el precio.",
       "En España, cuando una tienda anuncia una rebaja, el precio «antes» debe ser el más bajo de los 30 días anteriores. El «precio recomendado» es otra cosa: no te dice a cuánto se vendía la semana pasada.",
       "Apunta la referencia completa: en ofertas aparecen versiones parecidas con menos batería o sin maletín.",
       "Fíjate en los amperios hora de las baterías incluidas: es donde más se recorta en los kits baratos.",
@@ -199,7 +197,6 @@ export const GUIAS_TEMPORADA: Guia[] = [
       "Si empiezas, busca un kit con dos baterías: trabajas con una mientras carga la otra.",
       "Si ya tienes plataforma, aprovecha para los «solo cuerpo».",
       "No olvides los consumibles: brocas y discos también bajan y siempre hacen falta.",
-      "En cada ficha tienes «Avísame si baja»: dejas tu email o usas Telegram y te escribimos una sola vez, cuando baje el precio.",
     ],
     bloques: [
       { titulo: "Lo que más ha bajado hoy", orden: "descuento" },
