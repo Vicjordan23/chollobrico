@@ -33,3 +33,7 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 
 - Motivo: las políticas de Amazon Afiliados, apartado (y), no permiten seguimiento ni alertas de precio sin acuerdo con Amazon (https://afiliados.amazon.es/help/operating/policies). Vic eligió quitarlo sin pedir permiso. No volver a ponerlo.
 - Los datos y el borrado siguen en teslachollos (ver su HANDOFF.md).
+
+## 22/12/2026 - «Bajadas de precio» solo con datos de Amazon (decisión de Vic)
+
+- Amazon Afiliados prohíbe el seguimiento de precios (requisitos de participación, 6 y). Aquí los datos ya eran de Amazon (`savingBasis`); se corrigen los textos y etiquetas, que hablaban de una revisión propia y de la fecha del cambio.
