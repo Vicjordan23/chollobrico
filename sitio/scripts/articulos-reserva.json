@@ -1,1 +1,299 @@
-[]
+[
+  {
+    "slug": "mejores-atornilladores-impacto-dewalt-18v-xr",
+    "titulo": "Los 5 mejores atornilladores de impacto DeWalt 18V XR",
+    "h1": "Los 5 mejores atornilladores de impacto DeWalt 18V XR",
+    "descripcion": "Comparamos los modelos de atornillador de impacto, llave de impacto y atornillador DeWalt 18V XR según par, motor sin escobillas y equipamiento.",
+    "resumen": "Diferencias entre el atornillador de impacto, la llave de impacto, el de pladur y el kit doble DeWalt 18V XR.",
+    "intro": [
+      "Todos estos modelos pertenecen a la plataforma DeWalt 18V XR y equipan motor sin escobillas, aunque cada uno resuelve un trabajo distinto desde el atornillado de impacto hasta el pladur o el uso con vasos.",
+      "En corto: si buscas un atornillador de impacto de 1/4\" con modo PrecisionDrive, encaja el DCF887N-XJ; si prefieres un cuerpo ultracompacto de 101 mm, el DCF850N-XJ; para fijar panel de yeso con tope de profundidad y maletín TSTAK, el DCF620NT-XJ; para vasos con cuadradillo de 1/2 pulgada y hasta 406 Nm de apriete, la llave de impacto DCF921N-XJ; y si necesitas sumar un taladro combinado, el kit doble con DCF887N y DCD796N."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 23 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "dewalt-dcf887n-xj-atornillador-de-impacto",
+        "dewalt-atornillador-de-impacto-compacto-brushless-18v-xr-dcf850n",
+        "dewalt-dcf620nt-xj-atornillador-panel-yeso",
+        "dewalt-llave-de-impacto-1-2-pulg-sin-escobillas",
+        "dewalt-destornillador-de-impacto-inalambrico-lxt-de-18-v"
+      ],
+      "nombres": [
+        "DeWalt DCF887N-XJ",
+        "DeWalt DCF850N-XJ",
+        "DeWalt DCF620NT-XJ",
+        "DeWalt DCF921N-XJ",
+        "Kit DCF887N y DCD796N"
+      ],
+      "filas": [
+        [
+          "Par de apriete",
+          "205 Nm",
+          "Hasta 205 Nm",
+          "No consta",
+          "Hasta 406 Nm (610 Nm de arranque)",
+          "Hasta 205 Nm (DCF887N); 15 posiciones en DCD796N"
+        ],
+        [
+          "Tipo y enganche",
+          "Atornillador de impacto; portapuntas de 1/4\" (6.35 mm)",
+          "Atornillador de impacto compacto (101 mm)",
+          "Atornillador para panel de yeso; boquilla con tope de profundidad",
+          "Llave de impacto; cuadradillo de 1/2 pulgada con anillo de bloqueo",
+          "Atornillador de impacto DCF887N y taladro combinado DCD796N"
+        ],
+        [
+          "Motor y control",
+          "Sin escobillas; 3 velocidades y modo PrecisionDrive",
+          "Motor sin escobillas",
+          "Motor sin escobillas; 0-4400rpm",
+          "Motor sin escobillas; interruptor de 4 modos (incluye Scaffold)",
+          "Sin escobillas; 3 velocidades/PrecisionDrive (DCF887N) y dos velocidades (DCD796N)"
+        ],
+        [
+          "Iluminación",
+          "Anillo luminoso de 3 LED",
+          "Anillo de 3 LED",
+          "Iluminación LED",
+          "No consta",
+          "3 anillos de luz LED \"Halo\" (DCF887N)"
+        ],
+        [
+          "Batería y equipamiento",
+          "Sin batería ni cargador",
+          "No consta",
+          "Sin cargador/batería; incluye maletín TSTAK y broca de 25 mm",
+          "No consta",
+          "Solo cuerpo (paquete doble)"
+        ],
+        [
+          "Para quién",
+          "Quien busca un atornillador de impacto de 1/4\" con 3 velocidades y modo PrecisionDrive",
+          "Quien necesita un cuerpo ultracompacto de 101 mm con 205 Nm para espacios reducidos",
+          "Quien fija placas de yeso y quiere tope de profundidad y maletín TSTAK",
+          "Quien precisa una llave de impacto de 1/2 pulgada con hasta 406 Nm de apriete",
+          "Quien ya tiene baterías 18V XR y quiere atornillador de impacto más taladro percutor"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Elige portapuntas de 1/4\" si vas a usar puntas de atornillar, o cuadradillo de 1/2 pulgada en la llave de impacto si trabajas con vasos.",
+      "Fíjate en el par que declara cada modelo: hasta 205 Nm en los atornilladores de impacto o hasta 406 Nm de apriete en el DCF921N-XJ.",
+      "Valora la longitud de 101 mm del DCF850N-XJ si trabajas en espacios reducidos, o la boquilla con tope de profundidad del DCF620NT-XJ para panel de yeso.",
+      "Comprueba si ya cuentas con baterías DeWalt 18V XR, ya que modelos como el DCF887N-XJ, el DCF620NT-XJ o el paquete doble vienen sin batería ni cargador."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más atornilladores e impacto para DeWalt 18V XR",
+        "version": "dewalt-18v-xr",
+        "categoria": "atornilladores"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué diferencia hay entre el atornillador de impacto DCF887N-XJ y la llave de impacto DCF921N-XJ?",
+        "respuesta": "El DCF887N-XJ lleva portapuntas de 1/4\" (6.35 mm), 205 Nm y 3 velocidades con modo PrecisionDrive; el DCF921N-XJ usa cuadradillo de 1/2 pulgada con anillo de bloqueo, hasta 406 Nm de apriete, 610 Nm de arranque e interruptor de 4 modos."
+      },
+      {
+        "pregunta": "¿Qué diferencia aporta el DCF850N-XJ frente al DCF887N-XJ?",
+        "respuesta": "Ambos cuentan con motor sin escobillas, hasta 205 Nm de par y anillo de 3 LED, pero el DCF850N-XJ destaca por su cuerpo ultracompacto de 101 mm de longitud para espacios reducidos, mientras que el DCF887N-XJ especifica 3 velocidades y modo PrecisionDrive."
+      },
+      {
+        "pregunta": "¿Qué incluye el atornillador para panel de yeso DCF620NT-XJ?",
+        "respuesta": "Viene con maletín TSTAK, una broca atornilladora de 25 mm y boquilla con tope de profundidad; se vende sin cargador ni batería."
+      }
+    ],
+    "version": "dewalt-18v-xr",
+    "busqueda": "atornillador de impacto dewalt"
+  },
+  {
+    "slug": "mejores-atornilladores-makita-18v-lxt",
+    "titulo": "Los 5 mejores atornilladores Makita 18V LXT",
+    "h1": "Los 5 mejores atornilladores Makita 18V LXT",
+    "descripcion": "Comparamos 5 atornilladores y destornilladores de impacto Makita 18V LXT según sus especificaciones, velocidad y funciones de trabajo.",
+    "resumen": "Analizamos cinco opciones de atornillador Makita 18V LXT para elegir el modelo adecuado.",
+    "intro": [
+      "Los atornilladores de la gama Makita 18V LXT permiten realizar trabajos de fijación y atornillado sin cables en diversos materiales.",
+      "En corto: si buscas alta velocidad de 4.000 RPM para tornillos en placa, los modelos DFS451Z o DFS452Z con Push Drive son ideales; si necesitas control de impacto, los modelos 0088381699099, BL 140Nm o DTD173Z ofrecen funciones específicas según tus tareas."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 23 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "makita-0088381699099-atornillador-de-impacto",
+        "atornillador-impacto-bl-18v-lxt-140nm-2-velocidades-marca",
+        "makita-dfs451z-atornillador-18v-litio-4-000rpm",
+        "makita-dfs452z-atornillador-inalambrico",
+        "makita-dtd173z-destornillador-de-impacto-lxt-sin-escobillas-de"
+      ],
+      "nombres": [
+        "Makita 0088381699099",
+        "Makita BL 140Nm",
+        "Makita DFS451Z",
+        "Makita DFS452Z",
+        "Makita DTD173Z"
+      ],
+      "filas": [
+        [
+          "Tipo de herramienta",
+          "Atornillador de impacto inalámbrico",
+          "Atornillador de impacto BL de 2 velocidades",
+          "Atornillador",
+          "Atornillador inalámbrico",
+          "Destornillador de impacto sin escobillas"
+        ],
+        [
+          "Velocidad y par",
+          "Control variable por disparador",
+          "140Nm y 2 velocidades",
+          "0-4.000 RPM",
+          "4000 RPM",
+          "No consta"
+        ],
+        [
+          "Funciones destacadas",
+          "Circuito de protección de batería y luz LED gemela",
+          "Cuerpo compacto, estructura anti-oscilaciones y 2 mm más corto que DTD155",
+          "No consta",
+          "Tecnología Push Drive, botón de bloqueo y localizador de un solo toque",
+          "Selección de potencia, botón de conmutación rápida y luces LED dobles"
+        ],
+        [
+          "Baterías y cargador",
+          "Alimentado por batería 18 V Li-ion (no consta si se incluyen)",
+          "No consta",
+          "No consta",
+          "No consta",
+          "Baterías y cargador no incluidos"
+        ],
+        [
+          "Para quién",
+          "Para apriete de tornillos autoperforantes o para máquinas ligeras",
+          "Para quienes necesitan trabajar en espacios reducidos con par de 140Nm",
+          "Para quienes buscan un atornillador de 0-4.000 RPM en la plataforma 18V LXT",
+          "Para atornillado continuo con aceleración al insertar el tornillo en placa",
+          "Para quienes precisan control preciso de fijación y luces LED dobles con prebrillo"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Valora si necesitas la velocidad de 4.000 RPM de modelos como el DFS451Z o DFS452Z para atornillar en placas.",
+      "Fíjate en las prestaciones de impacto si vas a trabajar con tornillos autoperforantes o máquinas ligeras.",
+      "Revisa el tamaño del cuerpo si tienes que trabajar habitualmente en espacios reducidos.",
+      "Comprueba la presencia de luces LED integradas si requieres iluminación adicional en el área de trabajo."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más atornilladores e impacto para Makita 18V LXT",
+        "version": "makita-18v-lxt",
+        "categoria": "atornilladores"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué atornillador Makita 18V LXT ofrece tecnología Push Drive?",
+        "respuesta": "El modelo Makita DFS452Z cuenta con tecnología Push Drive, la cual minimiza el consumo de energía sin carga y acelera el motor al insertar el tornillo en la placa."
+      },
+      {
+        "pregunta": "¿El destornillador de impacto Makita DTD173Z incluye batería y cargador?",
+        "respuesta": "No, en la ficha del modelo DTD173Z se indica explícitamente que las baterías y el cargador no están incluidos."
+      },
+      {
+        "pregunta": "¿Qué modelo ayuda a reducir la oscilación de la punta?",
+        "respuesta": "El atornillador de impacto BL de 140Nm emplea dos rodamientos de bola para aguantar el mecanismo y reducir la oscilación de la punta."
+      }
+    ],
+    "version": "makita-18v-lxt",
+    "busqueda": "atornillador electrico makita"
+  },
+  {
+    "slug": "atornillador-de-impacto-milwaukee-m18-guia",
+    "titulo": "Atornillador de impacto Milwaukee M18: guía de compra",
+    "h1": "Atornillador de impacto Milwaukee M18: guía de compra",
+    "descripcion": "Comparamos los modelos de atornillador de impacto Milwaukee M18 según su par máximo, modos de control y equipamiento para facilitarte la elección.",
+    "resumen": "Analizamos las características de los atornilladores de impacto Milwaukee M18 para que elijas el adecuado según tus necesidades.",
+    "intro": [
+      "Los atornilladores de impacto de la gama Milwaukee M18 están diseñados para proporcionar un par de apriete elevado y acelerar el trabajo en fijaciones exigentes dentro de la misma plataforma de batería.",
+      "En corto: si buscas la máxima fuerza con 226 Nm de par y control de 4 modos, el M18FID3-0 es la opción ideal; si prefieres un diseño compacto con 190 Nm de par y 3 modos de control, el 3651-20 encaja perfectamente; si necesitas una unidad que incluya batería de serie, el modelo 15207312 es la alternativa adecuada."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 23 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "milwaukee-m18-compact-3651-20",
+        "milwaukee-gen-4-18v-fuel-de-1-4-pulgadas",
+        "milwaukee-15207312-destornillador-de-impacto-con-bateria"
+      ],
+      "nombres": [
+        "Milwaukee M18 Compact 3651-20",
+        "Milwaukee Gen-4 M18FID3-0",
+        "Milwaukee 15207312"
+      ],
+      "filas": [
+        [
+          "Par máximo",
+          "190 Nm (1.7 pulgadas-libras)",
+          "226 Nm",
+          "No consta"
+        ],
+        [
+          "Velocidad e impactos",
+          "3600 rpm / 4900 ipm",
+          "3.900 rpm / 4.400 IPM",
+          "No consta"
+        ],
+        [
+          "Modos de control",
+          "Control de 3 modos",
+          "Control de 4 modos",
+          "No consta"
+        ],
+        [
+          "Iluminación",
+          "Luz LED integrada",
+          "Triple iluminación LED",
+          "No consta"
+        ],
+        [
+          "Equipamiento de batería",
+          "Herramienta desnuda (sin batería)",
+          "Herramienta desnuda",
+          "Con batería"
+        ],
+        [
+          "Para quién",
+          "Quien busca un formato compacto con 190 Nm de par, motor sin escobillas y 3 modos de ajuste sin batería",
+          "Quien precisa un par elevado de 226 Nm, gatillo rediseñado y control de 4 modos",
+          "Quien requiere un destornillador de impacto Milwaukee M18 que incluya la batería en el suministro"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Evalúa el par máximo requerido: elige entre los 226 Nm del modelo M18FID3-0 para máxima exigencia o los 190 Nm del modelo 3651-20.",
+      "Comprueba el control de modos de la unidad: opta por 4 modos si buscas mayor precisión en la salida o 3 modos para aplicaciones estándar.",
+      "Verifica si ya dispones de baterías del sistema M18 o si necesitas una opción suministrada con batería como el modelo 15207312.",
+      "Considera el tipo de iluminación de la herramienta para trabajar en zonas oscuras sin generar sombras."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más atornilladores e impacto para Milwaukee M18",
+        "version": "milwaukee-m18",
+        "categoria": "atornilladores"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué par máximo alcanza el atornillador de impacto Milwaukee M18FID3-0?",
+        "respuesta": "El modelo Milwaukee Gen-4 M18FID3-0 declara un par máximo de 226 Nm."
+      },
+      {
+        "pregunta": "¿Cuál de estos atornilladores de impacto Milwaukee incluye la batería?",
+        "respuesta": "El modelo Milwaukee 15207312 especifica que incluye batería, mientras que los modelos 3651-20 y M18FID3-0 se venden como herramienta desnuda."
+      },
+      {
+        "pregunta": "¿Cuántos modos de control ofrece el modelo Milwaukee M18 Compact 3651-20?",
+        "respuesta": "El modelo Milwaukee M18 Compact 3651-20 cuenta con un control de accionamiento de 3 modos."
+      }
+    ],
+    "version": "milwaukee-m18",
+    "busqueda": "atornillador de impacto milwaukee"
+  }
+]
