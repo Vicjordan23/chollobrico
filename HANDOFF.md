@@ -20,3 +20,11 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Fichas con título único, marca e imágenes en los datos estructurados; enlaces entre categoría, comparativa y guía (`lib/enlaces.ts`); sin enlaces rotos ni páginas huérfanas.
 - `worker.mjs`: http y www redirigen (301) a https://chollobrico.es.
 - 22/12/2026: `comprobar_tags.py --vivo` miraba un canal de Telegram ajeno con el mismo nombre (`Chollobrico`); ahora revisa el nuestro, `chollobrico_es` (20 enlaces, 0 con problema).
+
+## 22/12/2026 - Animaciones y dinamismo (pedido de Vic, las 4 webs)
+
+- `app/movimiento.css` + `components/Escaparate.tsx` (iguales en Chollesla, Chollo Voltio y Chollobrico): cinta con los mayores descuentos de hoy en la portada (con botón de pausa; no sale con menos de 6 ofertas), tarjetas que entran con el scroll y se elevan al pasar el ratón, brillo en «Ver en Amazon» y carrito que salta.
+- «Ahorras X €» en los chollos del día (antes − ahora, dato real).
+- Solo transform/opacity y animaciones ligadas al scroll por CSS, sin JavaScript nuevo. Con «reducir movimiento» no se anima nada.
+- El brillo de `.btn-reclamo` movía `left`; ahora usa transform.
+- Clases: `tarjeta-viva` (tarjeta), `brillo` (botón), `brillo-fijo` (brillo cada 5 s).
