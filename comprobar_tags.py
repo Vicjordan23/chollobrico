@@ -8,7 +8,7 @@ Etiquetas de la marca (todas en la misma cuenta de Amazon Afiliados):
 
 Dos modos:
     python3 comprobar_tags.py --codigo   revisa el código del repo (web, Telegram, reels): ninguna otra etiqueta fija
-    python3 comprobar_tags.py --vivo     descarga chollobrico.es y t.me/s/Chollobrico y revisa cada enlace publicado
+    python3 comprobar_tags.py --vivo     descarga chollobrico.es y t.me/s/chollobrico_es y revisa cada enlace publicado
 
 Falla (código de salida 1) si algún enlace de Amazon sale sin etiqueta o con la de otra marca
 (Chollesla usa tesla*-21 y Recetas freidoras*-21). El workflow «Comprobar etiquetas» lo lanza en cada cambio
@@ -83,7 +83,7 @@ def revisar_texto(nombre, texto, validas):
 
 PAGINAS = [("https://chollobrico.es/", {TAG_WEB}), ("https://chollobrico.es/mejores", {TAG_WEB}),
            # los mensajes de Telegram anteriores al 16/12 llevan chollobrico-21 y siguen valiendo
-           ("https://t.me/s/Chollobrico", {TAG_TELEGRAM, TAG_BUSQUEDA})]
+           ("https://t.me/s/chollobrico_es", {TAG_TELEGRAM, TAG_BUSQUEDA})]
 
 
 def revisar_vivo():
