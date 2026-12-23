@@ -78,3 +78,8 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Bot propio, distinto del que publica en los canales. Secreto de Cloudflare `MEVALE_BOT_TOKEN` en el Worker chollobrico-web; sin él la ruta da 404. Después se abre una vez `https://chollobrico.es/api/mevale/activar`.
 - Los textos de las baterías han pasado de `lib/compatibles.ts` a `core/sistemas.mjs` (los usan la página y el bot). `bot/coches.mjs` es copia de `lib/carga.ts` de chollovoltio: si cambia allí, cambiarlo aquí.
 - Quitarlo: borrar el secreto o revertir el PR.
+
+## 23/12/2026 - Aviso automático a Bing (IndexNow)
+- `indexnow.py` (igual en Chollesla, Chollo Voltio y Chollobrico) y el flujo «Avisar a los buscadores»: una vez al día manda a IndexNow las páginas nuevas y retiradas del sitemap. La primera vez las manda todas. Google no usa IndexNow.
+- La clave es pública: el archivo `.txt` con nombre de 32 letras y números en la carpeta `public`. No borrarlo.
+- Deshacer: borrar el flujo.
