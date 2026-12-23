@@ -58,3 +58,9 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Hora junto a los precios (la pide Amazon Afiliados, licencia 2.i): `buscar.py` guarda `h` en `catalogo.json`, `SelloPrecio.tsx` la pinta y la declaración completa está en el pie (`#aviso-precios`).
 - `/que-broca-necesito`: datos con fuentes en `sitio/src/lib/brocas.ts`. Grupos nuevos en `buscar.py`: brocas por material y tacos.
 - La banda de las fichas decía «varias veces al día» y el catálogo se consulta una vez: corregido.
+
+## 23/12/2026 - Bot de Telegram «¿me vale?»
+- `sitio/bot/`: responde de accesorios de freidora, baterías, carga de coche eléctrico y Tesla. Lo atiende `worker.mjs` antes que Next. Sin IA, sin guardar mensajes y solo con enlaces a nuestras webs (Amazon no permite enlaces con etiqueta en grupos ajenos).
+- Bot propio, distinto del que publica en los canales. Secreto de Cloudflare `MEVALE_BOT_TOKEN` en el Worker chollobrico-web; sin él la ruta da 404. Después se abre una vez `https://chollobrico.es/api/mevale/activar`.
+- Los textos de las baterías han pasado de `lib/compatibles.ts` a `core/sistemas.mjs` (los usan la página y el bot). `bot/coches.mjs` es copia de `lib/carga.ts` de chollovoltio: si cambia allí, cambiarlo aquí.
+- Quitarlo: borrar el secreto o revertir el PR.
