@@ -58,3 +58,11 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Hora junto a los precios (la pide Amazon Afiliados, licencia 2.i): `buscar.py` guarda `h` en `catalogo.json`, `SelloPrecio.tsx` la pinta y la declaración completa está en el pie (`#aviso-precios`).
 - `/que-broca-necesito`: datos con fuentes en `sitio/src/lib/brocas.ts`. Grupos nuevos en `buscar.py`: brocas por material y tacos.
 - La banda de las fichas decía «varias veces al día» y el catálogo se consulta una vez: corregido.
+
+## 23/12/2026 - Kits en un clic (pedido de Vic)
+
+- `/kits` y, dentro de cada `/para/` que toca, su kit: productos que se usan juntos, con casillas, tres opciones por pieza, total y un botón que los manda todos a la cesta de Amazon.
+- `lib/kits.ts`, `KitCompra.tsx`, `KitsWeb.tsx` y `app/kits` son iguales en Chollesla, Voltio y Chollobrico (un cambio va en las tres); los kits de cada web están en `lib/kits-datos.ts`.
+- Los productos no se fijan a mano: salen del catálogo de cada día con los filtros de la pieza, primero los rebajados hoy y después los más baratos. Si falta una pieza obligatoria, el kit no sale. Al cambiar un filtro, mirar qué productos entran.
+- No hay descuento por llevarlo junto y la página lo dice.
+- Deshacer: revertir el PR.
