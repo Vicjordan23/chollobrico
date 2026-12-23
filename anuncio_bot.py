@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Anuncio de @me_vale_bot en los cuatro canales, el 26/12/2026 y el 7/1/2027 (fechas elegidas por Vic el 23/12/2026).
 
+Igual en chollobrico y chollovoltio: el bot de cada uno publica en los canales que dice SUYOS (el de Voltio es otro bot).
+
   python anuncio_bot.py --prueba      enseña los mensajes sin mandar nada
   python anuncio_bot.py --comprobar   mira si el bot puede publicar en cada canal, sin mandar nada
   python anuncio_bot.py               manda el del día; cualquier otra fecha no hace nada
@@ -27,6 +29,7 @@ CANALES = {
                          "¿Le vale ese accesorio a tu Tesla? Pregúntaselo al bot", "¿Accesorios para el Tesla por Reyes? Mira si son de tu versión"),
 }
 FECHAS = {"2026-12-26": 4, "2027-01-07": 5}
+SUYOS = ["@recetasdeairfryer_es", "@chollobrico_es", "@teslaaccesorios"]
 
 
 def mensaje(canal, fecha):
@@ -56,7 +59,7 @@ def comprobar():
     """Canales en los que el bot no puede publicar."""
     yo = telegram("getMe", {})["result"]["id"]
     mal = []
-    for canal in CANALES:
+    for canal in SUYOS:
         r = telegram("getChatMember", {"chat_id": canal, "user_id": yo}).get("result", {})
         puede = r.get("status") == "administrator" and r.get("can_post_messages") is True
         print(canal, "puede publicar" if puede else f"NO puede publicar ({r.get('status', 'sin acceso')})")
@@ -67,7 +70,7 @@ def comprobar():
 def main():
     if "--prueba" in sys.argv:
         for fecha in FECHAS:
-            for canal in CANALES:
+            for canal in SUYOS:
                 print(f"--- {fecha} {canal}\n{mensaje(canal, fecha)['text']}\n")
         return
     if "--comprobar" in sys.argv:
@@ -79,7 +82,7 @@ def main():
     if os.environ.get("GITHUB_RUN_ATTEMPT", "1") != "1":
         sys.exit("Repetir la ejecución duplicaría los mensajes ya mandados.")
     fallos = 0
-    for canal in CANALES:
+    for canal in SUYOS:
         try:
             r = telegram("sendMessage", mensaje(canal, hoy))
         except OSError as e:  # sin respuesta: pudo salir, así que no se reintenta

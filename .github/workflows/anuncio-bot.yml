@@ -1,6 +1,6 @@
 name: Anuncio del bot «¿me vale?»
 
-# Manda el anuncio de @me_vale_bot en los cuatro canales el 26/12/2026 y el 7/1/2027 a las 12:00 (anuncio_bot.py).
+# Manda el anuncio de @me_vale_bot en los canales de este bot el 26/12/2026 y el 7/1/2027 a las 12:00 (anuncio_bot.py).
 # A mano solo comprueba los permisos del bot, no manda nada. Pasada la segunda fecha se puede borrar.
 on:
   schedule:
