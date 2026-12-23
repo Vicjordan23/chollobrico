@@ -231,8 +231,13 @@ export const MENU_LATERAL: EntradaMenu[] = [
   ...COMPARATIVAS.map((c) => ({ grupo: c.grupo, icono: c.icono, nombre: c.nombre, href: `/comparativas/${c.id}` })),
   ...MODELOS_WEB.slice(0, 8).map((m) => ({ grupo: "Tu marca", icono: "🔋", nombre: m.nombre, href: `/modelo/${m.id}`, soloAncho: true })),
   { grupo: "Tu marca", icono: "🔎", nombre: "Elegir otra marca", href: "/#tu-marca", soloAncho: true },
+  { grupo: "Ayuda", icono: "🧺", nombre: "Kits en un clic", href: "/kits" },
   { grupo: "Ayuda", icono: "🔋", nombre: "¿Me vale mi batería?", href: "/me-vale-mi-bateria" },
   { grupo: "Ayuda", icono: "🔩", nombre: "¿Qué broca necesito?", href: "/que-broca-necesito" },
+  { grupo: "Ayuda", icono: "🧰", nombre: "Mi taller", href: "/mi-taller" },
+  { grupo: "Ayuda", icono: "🎨", nombre: "¿Cuánta pintura?", href: "/calculadora-pintura" },
+  { grupo: "Ayuda", icono: "🪵", nombre: "¿Cuántas cajas de suelo?", href: "/calculadora-tarima" },
+  { grupo: "Ayuda", icono: "🔨", nombre: "¿Cuántos tacos?", href: "/calculadora-tacos" },
   { grupo: "Ayuda", icono: "📚", nombre: "Guías de compra", href: "/guias" },
   { grupo: "Ayuda", icono: "🏆", nombre: "Las mejores…", href: "/mejores" },
 ];

@@ -8,11 +8,15 @@ import { AFILIADO } from "@/core";
 /** 15/12/2026: sale del único punto de configuración (core/afiliado.ts). Antes estaba fija la etiqueta de Chollesla. */
 export const TAG_AMAZON = AFILIADO.amazonTag;
 
-export function urlCestaAmazon(asins: string[]): string {
+/** `cantidad`: unidades de cada producto; una si no se dice. */
+export function urlCestaAmazon(asins: string[], cantidad = 1): string {
   const p = new URLSearchParams({ AssociateTag: TAG_AMAZON });
   asins.forEach((a, i) => {
     p.set(`ASIN.${i + 1}`, a);
-    p.set(`Quantity.${i + 1}`, "1");
+    p.set(`Quantity.${i + 1}`, String(cantidad));
   });
   return `https://www.amazon.es/gp/aws/cart/add.html?${p}`;
 }
+
+/** Búsqueda en Amazon.es con la etiqueta de la web, para lo que no está en el catálogo. */
+export const urlBusquedaAmazon = (que: string) => `https://www.amazon.es/s?${new URLSearchParams({ k: que, tag: TAG_AMAZON })}`;
