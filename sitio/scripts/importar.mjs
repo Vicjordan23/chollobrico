@@ -57,6 +57,11 @@ const CATEGORIA_DE_GRUPO = {
   Accesorios: "accesorios",
   Nivel: "niveles",
   Compresor: "compresores",
+  Cortacésped: "jardin",
+  Desbrozadora: "jardin",
+  Cortasetos: "jardin",
+  Motosierra: "jardin",
+  Soplador: "jardin",
 };
 
 /** Tipo de producto → comparativa del menú lateral (src/datos/comparativas.json). */

@@ -20,6 +20,7 @@ function indice() {
     ...publicables(RANKINGS).map((r) => ({ ruta: `/mejores/${r.slug}`, titulo: r.h1, lecturas: r.lecturas ?? [] })),
   ];
   const titulos = new Map(piezas.map((p) => [p.ruta, p.titulo]));
+  titulos.set("/me-vale-mi-bateria", "¿Me vale mi batería? Compatibilidad por marca");
   const piden = new Map<string, string[]>();
   for (const p of piezas) for (const destino of p.lecturas) piden.set(destino, [...(piden.get(destino) ?? []), p.ruta]);
   cache = { titulos, piden };

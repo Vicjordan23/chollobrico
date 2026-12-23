@@ -4,6 +4,7 @@ import { CHOLLOS, chollosDeCategoria, chollosSoloDeModelo, ULTIMA_REVISION } fro
 import { RETIRADOS } from "@/datos/retirados";
 import { fichaIndexable } from "@/datos/textos";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
+import { COMPATIBLES } from "@/lib/compatibles";
 import { COMPARATIVAS } from "@/lib/comparativas";
 import { GUIAS } from "@/lib/guias";
 import { publicables } from "@/lib/ranking-motor";
@@ -23,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITIO}/bajadas-de-precio`, lastModified: revision, changeFrequency: "daily", priority: 0.9 },
     { url: `${SITIO}/comparativas`, lastModified: revision, changeFrequency: "daily", priority: 0.9 },
     ...COMPARATIVAS.map((c) => ({ url: `${SITIO}/comparativas/${c.id}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.9 })),
+    { url: `${SITIO}/me-vale-mi-bateria`, lastModified: revision, changeFrequency: "weekly", priority: 0.9 },
+    ...COMPATIBLES.map((c) => ({ url: `${SITIO}/me-vale-mi-bateria/${c.id}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.8 })),
     { url: `${SITIO}/guias`, lastModified: revision, changeFrequency: "weekly", priority: 0.8 },
     ...GUIAS.map((g) => ({ url: `${SITIO}/guias/${g.slug}`, lastModified: revision, changeFrequency: "weekly" as const, priority: 0.8 })),
     { url: `${SITIO}/mejores`, lastModified: revision, changeFrequency: "daily", priority: 0.8 },

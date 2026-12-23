@@ -37,3 +37,11 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 ## 22/12/2026 - «Bajadas de precio» solo con datos de Amazon (decisión de Vic)
 
 - Amazon Afiliados prohíbe el seguimiento de precios (requisitos de participación, 6 y). Aquí los datos ya eran de Amazon (`savingBasis`); se corrigen los textos y etiquetas, que hablaban de una revisión propia y de la fecha del cambio.
+
+## 23/12/2026 - «¿Me vale mi batería?» y sección de jardín
+
+- `/me-vale-mi-bateria` y una página por sistema (12). Qué vale y qué no, con fuente (`lib/compatibles.ts`), y las herramientas del catálogo que van sin batería. Reglas estrictas en `core/plataformas.mjs` (con pruebas): fuera otros voltajes, máquinas «compatibles con…» de otras marcas, con cable y la serie G de Makita. Ante la duda, un producto no sale.
+- Lo que no se pudo confirmar se dice en la página (Bosch azul y verde, Stanley con DeWalt, Black+Decker de níquel). No cambiarlo sin fuente.
+- `buscar.py`: grupos de cortacésped, desbrozadora, cortasetos, motosierra y soplador; soplador y cortasetos también por marca. Las motosierras pasan de «Sierras» a «Jardín y limpieza».
+- Guías programadas: robot cortacésped (22/2), desbrozadora o cortabordes (1/3) y cortasetos (15/3).
+- Arreglado: «← Volver atrás» salía con el texto blanco sobre blanco (globals.css miraba cualquier clase que contuviera `bg-verde-boton`, también la de `hover:`).

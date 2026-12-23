@@ -15,6 +15,7 @@ test("no hay dos piezas con la misma ruta", () => {
 
 test("las lecturas apuntan a guías o artículos que existen", () => {
   const rutas = todasLasRutas();
+  rutas.add("/me-vale-mi-bateria"); // herramienta fija, con título propio en lib/lecturas.ts
   const conModelo = (r) => r.includes("${m.id}");
   for (const p of programadas())
     for (const l of p.lecturas) {
