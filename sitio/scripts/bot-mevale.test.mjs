@@ -72,6 +72,8 @@ test("en grupos solo habla si se lo piden", () => {
   assert.equal(preguntaDe({ chat: g, text: "/mevale@me_vale_bot kia ev3" }, "9"), "kia ev3");
   assert.equal(preguntaDe({ chat: g, text: "5 litros", reply_to_message: { from: { id: 9 } } }, "9"), "5 litros");
   assert.equal(preguntaDe({ chat: { type: "private", id: 1 }, text: "/start" }, "9"), "");
+  assert.equal(preguntaDe({ chat: { type: "private", id: 1 }, text: "/start coche" }, "9"), "coche electrico");
+  assert.equal(preguntaDe({ chat: { type: "private", id: 1 }, text: "/start otra" }, "9"), "");
   assert.equal(atender({ message: { chat: g, text: "hola" } }, "9"), null);
   assert.equal(atender({ inline_query: { id: "1", query: "tesla" } }, "9").results.length, 0);
   assert.equal(atender({ inline_query: { id: "1", query: "kia ev3" } }, "9").results.length, 1);
