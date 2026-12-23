@@ -88,6 +88,12 @@ GENERALES = {
     "Cortasetos": (r"^(?!.*(recambio|repuesto|funda|aceite)).*cortasetos", "cortasetos bateria"),
     "Motosierra": (r"^(?!.*(cadenas? (de |para )|espada|afilador|recambio|repuesto|aceite)).*motosierra", "motosierra bateria"),
     "Soplador": (r"^(?!.*(recambio|repuesto|bolsa (de |para ))).*soplador(a)?.{0,30}(hojas|bater[ií]a|jard[ií]n|aspirador)", "soplador hojas bateria"),
+    # 23/12/2026: consumibles de /que-broca-necesito
+    "Brocas hormigón": (r"broca.{0,60}(hormig[oó]n|sds|piedra|mamposter[ií]a)|(hormig[oó]n|sds).{0,40}broca", "juego brocas hormigon"),
+    "Brocas metal": (r"broca.{0,60}(metal|hss|cobalto|titanio)|(hss|cobalto).{0,40}broca", "juego brocas metal hss"),
+    "Brocas madera": (r"broca.{0,60}madera|madera.{0,40}broca", "juego brocas madera"),
+    "Brocas azulejo": (r"(broca|corona).{0,60}(azulejo|vidrio|cristal|porcel[aá]nico|gres|cer[aá]mica)", "brocas azulejo porcelanico"),
+    "Tacos": (r"\btacos?\b.{0,60}(pared|tornillo|nylon|nailon|pladur|yeso|fischer|expansi)|fischer.{0,40}\btacos?\b", "tacos pared tornillos fischer"),
 }
 EXCLUIR = re.compile(r"juguete|ni[ñn]os|infantil|miniatura|lego|peluche|camiseta|replica|r[eé]plica|stickers?|pegatina|funda para|bolso|reloj", re.I)
 
@@ -129,7 +135,7 @@ def fotos_de(item, primera):
     return [primera] + [u for u in otras if u and u != primera][:5]
 
 
-def producto_de(item, grupo, general, hoy):
+def producto_de(item, grupo, general, hoy, hora=None):
     titulo = ((item.get("itemInfo") or {}).get("title") or {}).get("displayValue", "")
     foto = (((item.get("images") or {}).get("primary") or {}).get("large") or {}).get("url", "")
     asin, oferta = item.get("asin", ""), oferta_de(item)
@@ -137,7 +143,8 @@ def producto_de(item, grupo, general, hoy):
     if not re.fullmatch(r"[A-Z0-9]{10}", asin) or not foto or not oferta or not vale(grupo, titulo):
         return None
     return {"asin": asin, "titulo": titulo, "grupo": grupo, "general": general,
-            "p": oferta[0], "antes": oferta[1], "foto": foto, "f": hoy, "fotos": fotos_de(item, foto), "puntos": puntos_de(item)}
+            "p": oferta[0], "antes": oferta[1], "foto": foto, "f": hoy, "fotos": fotos_de(item, foto), "puntos": puntos_de(item),
+            **({"h": hora} if hora else {})}
 
 
 def hoy_madrid():
@@ -146,6 +153,16 @@ def hoy_madrid():
         return datetime.datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
     except ImportError:  # Python antiguo en el PC: la hora del equipo
         return datetime.date.today().isoformat()
+
+
+def hora_madrid():
+    """Hora H:MM que la web enseña junto al precio (la pide Amazon). Sin zona horaria no se inventa: None."""
+    try:
+        from zoneinfo import ZoneInfo
+        d = datetime.datetime.now(ZoneInfo("Europe/Madrid"))
+        return f"{d.hour}:{d.minute:02d}"
+    except ImportError:
+        return None
 
 
 def post_json(url, cuerpo, cabeceras):
@@ -193,7 +210,7 @@ def main():
     tag = os.environ.get("AMAZON_TAG")
     if not tag:
         sys.exit("Falta AMAZON_TAG (etiqueta de afiliado de Chollobrico)")
-    hoy = hoy_madrid()
+    hoy, hora = hoy_madrid(), hora_madrid()  # la hora de inicio: ningún precio es más viejo que ella
     token = obtener_token()
     catalogo = {}
     consultas = [(m, False, q) for m in MODELOS for q in consultas_de_modelo(m)]
@@ -203,7 +220,7 @@ def main():
         for item in buscar(token, tag, consulta, general):
             if not general and nuevos >= POR_CONSULTA:
                 break  # variedad: el resto de tipos de accesorio del coche cuenta mas que el quinto juego de alfombrillas
-            p = producto_de(item, grupo, general, hoy)
+            p = producto_de(item, grupo, general, hoy, hora)
             if p and p["asin"] not in catalogo:
                 catalogo[p["asin"]] = p
                 nuevos += 1

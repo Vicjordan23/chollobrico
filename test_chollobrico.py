@@ -35,6 +35,14 @@ class Filtros(unittest.TestCase):
         self.assertTrue(buscar.modelo_vale("Black+Decker 18V", "Black & Decker BCD001 atornillador"))
         self.assertIn("taladro percutor makita 18v", buscar.consultas_de_modelo("Makita 18V LXT"))
 
+    def test_brocas_por_material_y_tacos(self):
+        self.assertTrue(buscar.general_vale("Brocas hormigón", "Bosch Professional Juego de 7 brocas para hormigón"))
+        self.assertTrue(buscar.general_vale("Brocas metal", "Juego de brocas HSS cobalto 25 piezas"))
+        self.assertTrue(buscar.general_vale("Brocas azulejo", "Silverline Brocas para vidrio y azulejos, 3 pzas"))
+        self.assertTrue(buscar.general_vale("Tacos", "fischer Caja de tacos y tornillos SX Plus"))
+        self.assertFalse(buscar.general_vale("Tacos", "Taco de billar profesional de madera"))
+        self.assertFalse(buscar.general_vale("Brocas hormigón", "Taladro atornillador 18V"))
+
     def test_jardin_deja_la_maquina_y_no_los_recambios(self):
         self.assertTrue(buscar.general_vale("Cortacésped", "WORX Landroid robot cortacésped 500 m2"))
         self.assertFalse(buscar.general_vale("Cortacésped", "30 cuchillas para robot cortacésped Husqvarna"))

@@ -45,3 +45,8 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - `buscar.py`: grupos de cortacésped, desbrozadora, cortasetos, motosierra y soplador; soplador y cortasetos también por marca. Las motosierras pasan de «Sierras» a «Jardín y limpieza».
 - Guías programadas: robot cortacésped (22/2), desbrozadora o cortabordes (1/3) y cortasetos (15/3).
 - Arreglado: «← Volver atrás» salía con el texto blanco sobre blanco (globals.css miraba cualquier clase que contuviera `bg-verde-boton`, también la de `hover:`).
+
+## 23/12/2026 (segunda tanda)
+- Hora junto a los precios (la pide Amazon Afiliados, licencia 2.i): `buscar.py` guarda `h` en `catalogo.json`, `SelloPrecio.tsx` la pinta y la declaración completa está en el pie (`#aviso-precios`).
+- `/que-broca-necesito`: datos con fuentes en `sitio/src/lib/brocas.ts`. Grupos nuevos en `buscar.py`: brocas por material y tacos.
+- La banda de las fichas decía «varias veces al día» y el catálogo se consulta una vez: corregido.

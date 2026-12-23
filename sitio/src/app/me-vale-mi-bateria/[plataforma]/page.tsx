@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { Migas } from "@/components/Migas";
 import { TiraChollos } from "@/components/TiraChollos";
-import { formatoFecha, primeros, ULTIMA_REVISION } from "@/datos/chollos";
+import { primeros, TEXTO_REVISION } from "@/datos/chollos";
 import { COMPATIBLE_POR_ID, COMPATIBLES } from "@/lib/compatibles";
 import { acortar, metaPagina } from "@/lib/seo";
 
@@ -66,7 +66,7 @@ export default async function PaginaPlataforma({ params }: PageProps<"/me-vale-m
           <div className="flex max-w-3xl flex-col gap-2">
             <h2 className="text-2xl font-semibold">Herramientas sin batería para aprovechar la tuya</h2>
             <p className="text-texto-suave">
-              Son {c.total}, de la más barata a la más cara. Solo salen las que indican tu sistema en el título y que van sin batería. Precios revisados el {formatoFecha(ULTIMA_REVISION)}.
+              Son {c.total}, de la más barata a la más cara. Solo salen las que indican tu sistema en el título y que van sin batería. Precios revisados el {TEXTO_REVISION}.
             </p>
           </div>
           {c.grupos.map((g) => (

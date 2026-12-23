@@ -21,6 +21,7 @@ function indice() {
   ];
   const titulos = new Map(piezas.map((p) => [p.ruta, p.titulo]));
   titulos.set("/me-vale-mi-bateria", "¿Me vale mi batería? Compatibilidad por marca");
+  titulos.set("/que-broca-necesito", "¿Qué broca necesito? Taco, tornillo y material");
   const piden = new Map<string, string[]>();
   for (const p of piezas) for (const destino of p.lecturas) piden.set(destino, [...(piden.get(destino) ?? []), p.ruta]);
   cache = { titulos, piden };
