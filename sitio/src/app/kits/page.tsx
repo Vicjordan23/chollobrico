@@ -1,4 +1,5 @@
 import { jsonLdColeccion } from "@/core";
+import { AvisoEmpresa } from "@/components/AvisoEmpresa";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { JsonLd } from "@/components/JsonLd";
 import { Migas } from "@/components/Migas";
@@ -33,6 +34,7 @@ export default function PaginaKits() {
           <TarjetaKit key={k.kit.slug} k={k} />
         ))}
       </ul>
+      <AvisoEmpresa />
       <AvisoTelegram pos="kits" />
     </main>
   );

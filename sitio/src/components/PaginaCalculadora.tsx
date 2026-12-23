@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { AvisoEmpresa } from "@/components/AvisoEmpresa";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { Faq } from "@/components/Faq";
 import { JsonLd } from "@/components/JsonLd";
@@ -53,6 +54,7 @@ export function PaginaCalculadora({ ruta, h1, intro, fuentes, preguntas, childre
           </span>
         ))}
       </p>
+      <AvisoEmpresa />
       <nav aria-label="Otras calculadoras" className="flex flex-col gap-2">
         <h2 className="text-2xl font-semibold">Otras calculadoras</h2>
         {TODAS.filter((t) => t.ruta !== ruta).map((t) => (
