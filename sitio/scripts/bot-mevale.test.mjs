@@ -87,3 +87,10 @@ test("la ruta exige token y clave de Telegram", async () => {
   const r = await atenderBot(pide(await clave("9:prueba")), env, ctx);
   assert.equal((await r.json()).method, "sendMessage");
 });
+
+test("la foto sale de nuestra web y solo en freidoras", () => {
+  const m = (text) => atender({ message: { message_id: 1, chat: { id: 5, type: "private" }, text } }, "9").link_preview_options;
+  assert.match(m("molde freidora 5 litros").url, /recetasdeairfryer\.com\/molde-de-silicona/);
+  assert.match(m("freidora 5 litros").url, /accesorios-compatibles/);
+  assert.equal(m("bateria makita").is_disabled, true);
+});

@@ -5,7 +5,8 @@
  *
  * Cada botón es { texto, url } o { texto, pregunta }: el segundo vuelve a entrar aquí como si se hubiera escrito.
  * @typedef {{ texto: string, url?: string, pregunta?: string }} Boton
- * @typedef {{ titulo: string, lineas: string[], botones: Boton[], entendida: boolean }} Respuesta
+ * @typedef {{ titulo: string, lineas: string[], botones: Boton[], entendida: boolean, foto?: string }} Respuesta
+ * `foto`: página nuestra cuya imagen se enseña bajo la respuesta. Nunca fotos de Amazon: tendrían que enlazar a su ficha.
  */
 import { PLATAFORMAS } from "../src/core/plataformas.mjs";
 import { SISTEMAS } from "../src/core/sistemas.mjs";
@@ -88,7 +89,8 @@ function freidora(t) {
   else lineas.push("Mide la base por dentro: si vas justo, elige el tamaño menor.");
   if (doble) lineas.push("⚠️ En las de doble cesta cuentan los litros de cada cajón, no los totales.");
   if (tipo !== "molde" && tipo !== "rejilla") lineas.push("No dejes nunca el papel sin comida encima: puede tocar la resistencia y quemarse.");
-  return resp(`Freidora de ${coma(litros)} L`, lineas, [...valen.map((a) => ({ texto: a.nombre.split(",")[0], url: enlace("recetas", a.ruta) })), guia]);
+  const enlaces = valen.map((a) => ({ texto: a.nombre.split(",")[0], url: enlace("recetas", a.ruta) }));
+  return { ...resp(`Freidora de ${coma(litros)} L`, lineas, [...enlaces, guia]), foto: (tipo && enlaces[0]?.url) || guia.url };
 }
 
 // ---------- Baterías de herramientas ----------

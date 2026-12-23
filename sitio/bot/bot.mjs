@@ -40,7 +40,7 @@ function teclado(botones, soloEnlaces = false) {
 }
 
 /** @param {import("./respuestas.mjs").Respuesta} r @param {boolean} [soloEnlaces] */
-const mensaje = (r, soloEnlaces) => ({ text: texto(r), parse_mode: "HTML", link_preview_options: { is_disabled: true }, reply_markup: teclado(r.botones, soloEnlaces) });
+const mensaje = (r, soloEnlaces) => ({ text: texto(r), parse_mode: "HTML", link_preview_options: r.foto ? { url: r.foto, prefer_large_media: true } : { is_disabled: true }, reply_markup: teclado(r.botones, soloEnlaces) });
 
 /** Qué pregunta hay que contestar, o null para callar. @param {any} m @param {string} idBot */
 export function preguntaDe(m, idBot) {
@@ -85,7 +85,7 @@ export function atender(aviso, idBot) {
       method: "answerInlineQuery",
       inline_query_id: q.id,
       cache_time: 300,
-      results: vale ? [{ type: "article", id: "r", title: r.titulo, description: r.lineas[0], reply_markup, input_message_content: { message_text: contenido.text, parse_mode: "HTML", link_preview_options: { is_disabled: true } } }] : [],
+      results: vale ? [{ type: "article", id: "r", title: r.titulo, description: r.lineas[0], reply_markup, input_message_content: { message_text: contenido.text, parse_mode: "HTML", link_preview_options: contenido.link_preview_options } }] : [],
     };
   }
   return null;
