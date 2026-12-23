@@ -10,6 +10,14 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Hasta el lanzamiento la web NO se indexa (`NEXT_PUBLIC_INDEXAR=si` en Cloudflare para activarlo).
 - Pendiente: textos de guías y comparativas propios (ahora solo hay rankings generados y los artículos automáticos de Gemini), fotos de plataformas, hubs escritos a mano.
 
+## 23/12/2026 - Canal de Telegram más visible (pedido de Vic, las 4 webs)
+
+- `lib/telegram.ts`: frase y regalo del canal (un PDF en el mensaje fijado). `AvisoTelegram` y `BotonTelegram` salen en fichas, guías, categorías y portada; `pos` dice desde dónde se pulsa.
+- `AvisoSalida.tsx` (igual en Chollesla, Voltio y Chollobrico): tarjeta pequeña al irse, una vez por visita. En ordenador, cuando el ratón sale por arriba; en móvil, al volver hacia arriba tras 25 s de lectura. No sale con el aviso de cookies abierto, viniendo de Telegram ni a quien ya entró.
+- Los clics al canal se guardan como `/telegram/<sitio>` y salen en Tráfico, en campañas, como «Clics hacia Telegram». No cuentan como páginas vistas.
+- Fuera los textos que prometían avisar de bajadas de un producto (Amazon Afiliados no permite alertas de precio).
+- Deshacer: revertir el PR. Solo la tarjeta de salida: quitar `<AvisoSalida />` de `app/layout.tsx`.
+
 ## 20/12/2026 puesta en marcha
 - Dominio chollobrico.es activo en el Worker chollobrico-web (raiz y www). Indexacion activada (NEXT_PUBLIC_INDEXAR=si, variable de build en Cloudflare). Catalogo inicial 687 productos. ADMIN_CLAVE en variables del Worker; BRICO_ADMIN_CLAVE en el Worker chollesla.
 - Pendiente: disparo externo cada 30 min (cron-job.org) para publicar.yml/actualizar.yml, secretos FB_PAGE_TOKEN y BUFFER_API_KEY, cuentas de redes.

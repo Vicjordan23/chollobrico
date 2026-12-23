@@ -157,6 +157,8 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
         </p>
       </section>
 
+      <AvisoTelegram pos="mejores-arriba" texto="¿Prefieres que las herramientas rebajadas te lleguen al móvil?" />
+
       {/* Cuál elegir según tu caso */}
       {casos.length > 0 && (
         <section className="flex flex-col gap-3">
@@ -324,7 +326,7 @@ export default async function PaginaRanking({ params }: PageProps<"/mejores/[slu
         </ul>
       </section>
 
-      <AvisoTelegram texto="Publicamos cada día los chollos de verdad (al menos un 10 % y 2 € de rebaja) en herramientas." />
+      <AvisoTelegram pos="mejores-final" />
 
       <div className="max-w-3xl">
         <Faq preguntas={r.preguntas} />

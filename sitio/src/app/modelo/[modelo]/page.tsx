@@ -114,7 +114,7 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
       </section>
 
       <ListaGuias titulo={`Guías para elegir ${hub.nombre}`} guias={[...new Set([...GUIAS.filter((g) => g.version === modelo), ...guiasMejores()])].slice(0, 6)} />
-      <AvisoTelegram />
+      <AvisoTelegram pos="modelo" />
       <Faq preguntas={hub.preguntas} />
     </main>
   );
