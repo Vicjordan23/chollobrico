@@ -1,0 +1,212 @@
+{
+ "titulo": "IRWIN 10503533 Serrucho | 8,03 €",
+ "estilo": "viral",
+ "marca": "brico",
+ "fecha": "2026-12-23",
+ "sin_telegram": true,
+ "producto": {
+  "asin": "B000C79HKU",
+  "nombre": "IRWIN 10503533 Serrucho",
+  "corto": "IRWIN 10503533 Serrucho",
+  "precio": "8,03 €",
+  "fecha_precio": "23/12/2026",
+  "ficha_web": "https://chollobrico.es/chollo/irwin-10503533-serrucho-para-planchas-chapas-de-madera",
+  "campana": "brico-flash-irwin-10503533-serrucho",
+  "cierre_titulo": "Lo tienes en",
+  "etiqueta_extra": "#Irwin",
+  "frase": "Si se te atraviesa cortar planchas de madera, mira esto."
+ },
+ "resumen": "Si se te atraviesa cortar planchas de madera, mira esto.\n👉 IRWIN 10503533 Serrucho: 8,03 € (-42 %)",
+ "fotos_origen": "Fotos de la ficha de Amazon.es B000C79HKU.",
+ "datos": [
+  {
+   "dato": "Precio 8,03 € en Amazon.es",
+   "fuentes": [
+    "https://www.amazon.es/dp/B000C79HKU (23/12/2026)"
+   ]
+  }
+ ],
+ "voces": {
+  "narra": {
+   "gemini": "Fenrir",
+   "ritmo": 1.0,
+   "rate": "+12%",
+   "edge": "es-ES-AlvaroNeural",
+   "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"
+  }
+ },
+ "musica": [
+  {
+   "estilo": "electronica"
+  },
+  {
+   "linea": "precio",
+   "desde": "Hoy",
+   "estilo": "epica"
+  }
+ ],
+ "cola": 0.5,
+ "lineas": [
+  {
+   "id": "gancho",
+   "voz": "narra",
+   "pausa": 0.1,
+   "texto": "Si se te atraviesa cortar planchas de madera, mira esto.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      178
+     ],
+     "aspecto": 1.5,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "SI CORTAS\nPLANCHAS DE MADERA",
+      "estilo": "gancho",
+      "chip": "-42 % HOY",
+      "fijo": true,
+      "y": 0.235
+     }
+    }
+   ]
+  },
+  {
+   "id": "l0",
+   "voz": "narra",
+   "texto": "Este serrucho para chapas de madera es sencillo de usar.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      178
+     ],
+     "aspecto": 1.5,
+     "mov": "izq",
+     "efecto": "destello",
+     "sonido": "golpe",
+     "rotulo": {
+      "txt": "Sencillo de usar",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      178
+     ],
+     "aspecto": 1.5,
+     "mov": "der",
+     "desde": "madera#1"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "voz": "narra",
+   "texto": "Logra un resultado óptimo gracias a su material de calidad.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      178
+     ],
+     "aspecto": 1.5,
+     "mov": "der",
+     "rotulo": {
+      "txt": "Resultado óptimo",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      178
+     ],
+     "aspecto": 1.5,
+     "mov": "sube",
+     "desde": "a#1"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "voz": "narra",
+   "texto": "Hoy, un {42 %|cuarenta y dos por ciento} más barato: {8,03 €|ocho euros con tres}.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      178
+     ],
+     "aspecto": 1.5,
+     "mov": "aleja",
+     "rotulo": {
+      "txt": "8,03 €",
+      "estilo": "rebaja",
+      "antes": "13,95 €",
+      "pct": "-42 %",
+      "y": 0.24
+     },
+     "sonido": "caja_registradora"
+    },
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      178
+     ],
+     "aspecto": 1.5,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "8,03 €",
+      "estilo": "rebaja",
+      "antes": "13,95 €",
+      "pct": "-42 %",
+      "y": 0.24,
+      "fijo": true
+     },
+     "desde": "barato#1"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "voz": "narra",
+   "texto": "Lo tienes en {chollobrico.es|chollo brico punto es}. Mándaselo a quien tenga Irwin.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      178
+     ],
+     "aspecto": 1.5,
+     "mov": "acerca",
+     "modo": "cierre"
+    }
+   ]
+  }
+ ]
+}

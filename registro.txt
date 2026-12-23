@@ -1,0 +1,31 @@
+  voz: clave 1, gemini-3.8-flash-tts
+voz gemini · 16.5 s · 8 planos · 1 peticiones
+aviso: plano 1 (a01) dura 3.0 s
+aviso: plano 1 (a01) amplía la foto x3.78 (puede verse blanda)
+aviso: plano 2 (a01) amplía la foto x3.78 (puede verse blanda)
+aviso: plano 3 (a01) amplía la foto x3.78 (puede verse blanda)
+aviso: plano 4 (a01) amplía la foto x3.78 (puede verse blanda)
+aviso: plano 5 (a01) dura 1.1 s
+aviso: plano 5 (a01) amplía la foto x3.78 (puede verse blanda)
+aviso: plano 6 (a01) amplía la foto x3.78 (puede verse blanda)
+aviso: plano 7 (a01) amplía la foto x3.78 (puede verse blanda)
+aviso: plano 8 (a01) dura 3.8 s
+aviso: plano 8 (a01) amplía la foto x3.60 (puede verse blanda)
+fondo bajado solo en: l0 (-1.6 dB)
+sonidos: 13
+volumen: -17.9 -> -14.2 LUFS, pico -2.4 dB
+  fotograma 0/496
+  fotograma 150/496
+  fotograma 300/496
+  fotograma 450/496
+{"duracion": 16.53, "tamano_mb": 2.5, "negros": 0, "quemados": 0, "lufs": -14.3, "pico": -2.0, "parecido_voz": 0.83, "claridad_voz_db": 9.0, "palabras_por_segundo": 3.43}
+PUBLICABLE: está en PUBLICAR/brico-flash-irwin-10503533-serrucho.mp4
+Gemini clave 1 gemini-3.8-flash: TimeoutError
+Gemini clave 2 gemini-3.8-flash: HTTP 429 (hoy ya no se usa)
+Gemini clave 3 gemini-3.8-flash: HTTP 429 (hoy ya no se usa)
+Gemini clave 1 gemini-4-hydrogen: HTTP 429 (hoy ya no se usa)
+Gemini clave 2 gemini-4-hydrogen: HTTP 429 (hoy ya no se usa)
+Gemini clave 3 gemini-4-hydrogen: HTTP 429 (hoy ya no se usa)
+Gemini: clave 1, gemini-3.6-flash
+guion flash: Gemini gemini-3.6-flash · {'formula': 'si te pasa', 'hablado': 'Si se te atraviesa cortar planchas de madera, mira esto.', 'pantalla': 'SI CORTAS PLANCHAS DE MADERA', 'nota': 10.0}
+hecho: flash-2026-12-23-B000C79HKU.mp4 Irwin -42 %
