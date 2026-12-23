@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Seccion } from "@/components/Seccion";
 
 const HERRAMIENTAS = [
   { ruta: "/me-vale-mi-bateria", icono: "🔋", titulo: "¿Me vale mi batería?", texto: "Con qué herramientas funciona la que ya tienes." },
@@ -8,8 +9,7 @@ const HERRAMIENTAS = [
 /** Las herramientas gratis de la web, a la vista en la portada. */
 export function HerramientasPortada() {
   return (
-    <nav aria-label="Herramientas gratis" className="flex flex-col gap-3">
-      <h2 className="text-xl font-semibold uppercase tracking-wide">Antes de comprar</h2>
+    <Seccion id="herramientas" icono="🧮" titulo="Antes de comprar" color="#4a4f57">
       <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-2">
         {HERRAMIENTAS.map((h) => (
           <li key={h.ruta}>
@@ -23,6 +23,6 @@ export function HerramientasPortada() {
           </li>
         ))}
       </ul>
-    </nav>
+    </Seccion>
   );
 }
