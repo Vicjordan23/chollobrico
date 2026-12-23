@@ -62,6 +62,11 @@ const CATEGORIA_DE_GRUPO = {
   Cortasetos: "jardin",
   Motosierra: "jardin",
   Soplador: "jardin",
+  Tacos: "accesorios",
+  "Brocas hormigón": "accesorios",
+  "Brocas metal": "accesorios",
+  "Brocas madera": "accesorios",
+  "Brocas azulejo": "accesorios",
 };
 
 /** Tipo de producto → comparativa del menú lateral (src/datos/comparativas.json). */
@@ -117,6 +122,7 @@ export function convertir(catalogo) {
       precioTienda: p.p,
       desde: false,
       fecha: p.f,
+      hora: p.h,
       tipo: COMPARATIVA_DE[categoria] ?? categoria,
       puntos: (p.puntos ?? []).map(limpio).filter(Boolean).slice(0, 5),
     };

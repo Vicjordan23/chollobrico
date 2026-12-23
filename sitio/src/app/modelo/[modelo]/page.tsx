@@ -8,7 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { ListaGuias } from "@/components/ListaGuias";
 import { Migas } from "@/components/Migas";
 import { TiraChollos } from "@/components/TiraChollos";
-import { CHOLLOS, chollosSoloDeModelo, formatoFecha, primeros, resumen, ULTIMA_REVISION } from "@/datos/chollos";
+import { CHOLLOS, chollosSoloDeModelo, primeros, resumen, TEXTO_REVISION } from "@/datos/chollos";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
 import { GUIAS, guiasMejores } from "@/lib/guias";
 import { acortar, metaPagina } from "@/lib/seo";
@@ -79,7 +79,7 @@ export default async function PaginaModelo({ params }: PageProps<"/modelo/[model
         {propios.length > 0 && (
           <p>
             Hoy hay <strong>{r.total}</strong> productos {hub.nombre}, desde <strong>{formatoEuros(r.minimo)}</strong> hasta{" "}
-            <strong>{formatoEuros(r.maximo)}</strong> en Amazon.es. Precios revisados el {formatoFecha(ULTIMA_REVISION)}.
+            <strong>{formatoEuros(r.maximo)}</strong> en Amazon.es. Precios revisados el {TEXTO_REVISION}.
           </p>
         )}
       </section>

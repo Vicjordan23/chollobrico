@@ -10,6 +10,8 @@ import { MasClicados } from "@/components/MasClicados";
 import { Comparativas } from "@/components/RejillaComparativas";
 import { COMPARATIVAS, comparados } from "@/lib/comparativas";
 import { popular } from "@/lib/populares";
+import { HerramientasPortada } from "@/components/HerramientasPortada";
+import { SelloPrecio } from "@/components/SelloPrecio";
 import { Faq } from "@/components/Faq";
 import { LoMasBuscado } from "@/components/LoMasBuscado";
 import { ListaGuias } from "@/components/ListaGuias";
@@ -63,7 +65,8 @@ export default function Inicio() {
       <Escaparate />
       <ChollosDelDia />
       <LoMasBuscado grande />
-      <MasClicados inicial={destacados()} />
+      <HerramientasPortada />
+      <MasClicados inicial={destacados()} sello={<SelloPrecio />} />
       <Comparativas />
       <p>
         <Link href="/buscar" className="font-medium text-verde-boton hover:underline">
