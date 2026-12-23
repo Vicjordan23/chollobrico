@@ -2,6 +2,7 @@ import { MODELOS } from "@/core";
 import { GUIAS } from "@/lib/guias";
 import { publicables } from "@/lib/ranking-motor";
 import { RANKINGS } from "@/lib/rankings";
+import { SECCIONES } from "@/lib/secciones";
 import { SITIO } from "@/lib/sitio";
 import { TELEGRAM } from "@/lib/telegram";
 
@@ -20,6 +21,7 @@ export function GET() {
 - [Chollos de esta semana](${SITIO}/chollos-esta-semana): accesorios con más descuento, con precio revisado en los últimos 7 días.
 - [Bajadas de precio](${SITIO}/bajadas-de-precio): productos rebajados en Amazon.es sobre el precio anterior o recomendado que muestra la tienda.
 - [Comparativas](${SITIO}/comparativas): taladros, amoladoras, baterías, kits y más, comparados por tipo.
+${SECCIONES.map((x) => `- [${x.h1}](${SITIO}/para/${x.slug}): ${x.descripcion}`).join("\n")}
 - [¿Me vale mi batería?](${SITIO}/me-vale-mi-bateria): con qué herramientas funciona la batería de cada marca y con cuáles no, con fuentes.
 - [¿Qué broca necesito?](${SITIO}/que-broca-necesito): diámetro de broca, profundidad y tornillo según la pared y el taco, y brocas para roscar.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.

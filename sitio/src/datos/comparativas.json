@@ -17,7 +17,7 @@
   },
   {
     "id": "amoladoras",
-    "grupo": "Corte",
+    "grupo": "Corte y lijado",
     "icono": "⚙️",
     "nombre": "Amoladoras",
     "intro": "Amoladoras angulares de 115 y 125 mm, con cable y de batería, para cortar y desbastar.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "sierras",
-    "grupo": "Corte",
+    "grupo": "Corte y lijado",
     "icono": "🪚",
     "nombre": "Sierras",
     "intro": "Sierras circulares, de calar y sable para cortar madera, metal y tubo.",
@@ -33,7 +33,7 @@
   },
   {
     "id": "lijadoras",
-    "grupo": "Acabado",
+    "grupo": "Corte y lijado",
     "icono": "🧽",
     "nombre": "Lijadoras",
     "intro": "Lijadoras orbitales y de banda para dejar la madera lista para pintar o barnizar.",
@@ -41,7 +41,7 @@
   },
   {
     "id": "multiherramientas",
-    "grupo": "Corte",
+    "grupo": "Corte y lijado",
     "icono": "🧰",
     "nombre": "Multiherramientas",
     "intro": "Multiherramientas oscilantes para cortes a ras, lijado y raspado en sitios estrechos.",
@@ -49,7 +49,7 @@
   },
   {
     "id": "baterias",
-    "grupo": "Baterías",
+    "grupo": "Baterías y kits",
     "icono": "🔋",
     "nombre": "Baterías",
     "intro": "Baterías de 18 V para Makita, Bosch, DeWalt, Einhell y más: la forma más barata de ampliar tu juego.",
@@ -57,7 +57,7 @@
   },
   {
     "id": "cargadores",
-    "grupo": "Baterías",
+    "grupo": "Baterías y kits",
     "icono": "🔌",
     "nombre": "Cargadores",
     "intro": "Cargadores rápidos y dobles para las plataformas de batería más comunes.",
@@ -65,7 +65,7 @@
   },
   {
     "id": "kits-herramientas",
-    "grupo": "Kits",
+    "grupo": "Baterías y kits",
     "icono": "📦",
     "nombre": "Kits y packs",
     "intro": "Combos de varias máquinas con baterías y cargador, normalmente más baratos que comprar cada pieza.",
@@ -73,7 +73,7 @@
   },
   {
     "id": "aspiradores-taller",
-    "grupo": "Taller",
+    "grupo": "Taller y jardín",
     "icono": "🌀",
     "nombre": "Aspiradores de taller",
     "intro": "Aspiradores de agua y polvo y de batería para el taller y el garaje.",
@@ -81,7 +81,7 @@
   },
   {
     "id": "linternas-trabajo",
-    "grupo": "Taller",
+    "grupo": "Taller y jardín",
     "icono": "🔦",
     "nombre": "Linternas y focos de trabajo",
     "intro": "Focos led de batería para trabajar de noche o en sitios sin luz.",
@@ -89,7 +89,7 @@
   },
   {
     "id": "cajas-herramientas",
-    "grupo": "Taller",
+    "grupo": "Taller y jardín",
     "icono": "🧳",
     "nombre": "Cajas y organizadores",
     "intro": "Cajas, maletines y cajoneras para tener las herramientas ordenadas.",
@@ -97,7 +97,7 @@
   },
   {
     "id": "brocas-discos",
-    "grupo": "Accesorios",
+    "grupo": "Accesorios y medición",
     "icono": "🗜️",
     "nombre": "Brocas, discos y accesorios",
     "intro": "Juegos de brocas, discos de corte y puntas para sacar partido a tus máquinas.",
@@ -105,7 +105,7 @@
   },
   {
     "id": "niveles-laser",
-    "grupo": "Medición",
+    "grupo": "Accesorios y medición",
     "icono": "📏",
     "nombre": "Niveles y medición",
     "intro": "Niveles láser y metros láser para colgar, alinear y medir con precisión.",
@@ -113,7 +113,7 @@
   },
   {
     "id": "compresores",
-    "grupo": "Taller",
+    "grupo": "Taller y jardín",
     "icono": "💨",
     "nombre": "Compresores y pistolas",
     "intro": "Compresores y pistolas de aire, de clavos y de calor.",
@@ -121,7 +121,7 @@
   },
   {
     "id": "jardin-limpieza",
-    "grupo": "Taller",
+    "grupo": "Taller y jardín",
     "icono": "🌿",
     "nombre": "Jardín y limpieza",
     "intro": "Hidrolimpiadoras, sopladores, cortasetos y podadoras para el exterior de la casa.",
@@ -129,7 +129,7 @@
   },
   {
     "id": "herramientas-manuales",
-    "grupo": "Accesorios",
+    "grupo": "Accesorios y medición",
     "icono": "🔧",
     "nombre": "Herramienta manual",
     "intro": "Llaves, vasos, alicates, destornilladores y formones para el día a día.",

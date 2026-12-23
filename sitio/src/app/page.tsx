@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { ChollosDelDia } from "@/components/ChollosDelDia";
+import { SeccionesPortada } from "@/components/SeccionesPortada";
+import { GuiasPortada } from "@/components/GuiasPortada";
 import { Escaparate } from "@/components/Escaparate";
 import { CHOLLOS } from "@/datos/chollos";
 import { MODELOS_WEB } from "@/core";
@@ -14,9 +16,9 @@ import { HerramientasPortada } from "@/components/HerramientasPortada";
 import { SelloPrecio } from "@/components/SelloPrecio";
 import { Faq } from "@/components/Faq";
 import { LoMasBuscado } from "@/components/LoMasBuscado";
-import { ListaGuias } from "@/components/ListaGuias";
 import { masRecientes } from "@/lib/calendario";
 import { GUIAS } from "@/lib/guias";
+import { portadaDe } from "@/lib/guias-fotos";
 import { metaPagina } from "@/lib/seo";
 
 export const metadata: Metadata = metaPagina({
@@ -65,8 +67,10 @@ export default function Inicio() {
       <Escaparate />
       <ChollosDelDia />
       <LoMasBuscado grande />
+      <SeccionesPortada />
       <HerramientasPortada />
       <MasClicados inicial={destacados()} sello={<SelloPrecio />} />
+      <GuiasPortada titulo="Guías para elegir" guias={masRecientes(GUIAS).filter((g) => portadaDe(g.slug).length > 0).slice(0, 4)} todas />
       <Comparativas />
       <p>
         <Link href="/buscar" className="font-medium text-verde-boton hover:underline">
@@ -74,7 +78,6 @@ export default function Inicio() {
         </Link>
       </p>
       <AvisoTelegram />
-      <ListaGuias titulo="Guías de compra" guias={masRecientes(GUIAS).slice(0, 6)} />
       <section className="flex max-w-3xl flex-col gap-3 text-texto-suave">
         <h2 className="text-2xl font-semibold text-texto">Herramientas y bricolaje, con su precio real</h2>
         <p>
