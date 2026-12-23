@@ -226,6 +226,7 @@ export const MENU_LATERAL: EntradaMenu[] = [
   { grupo: "Hoy", icono: "⚡", nombre: "Chollos de hoy", href: "/#chollos-hoy", soloAncho: true },
   { grupo: "Hoy", icono: "🔥", nombre: "Lo más mirado", href: "/#mas-visto", soloAncho: true },
   { grupo: "Hoy", icono: "📉", nombre: "Bajadas de precio", href: "/bajadas-de-precio", soloAncho: true },
+  { grupo: "Hoy", icono: "🧺", nombre: "Kits en un clic", href: "/kits" },
   { grupo: "Hoy", icono: "📢", nombre: "Canal de Telegram", href: TELEGRAM, soloAncho: true },
   ...SECCIONES.map((s) => ({ grupo: "¿Qué vas a hacer?", icono: s.icono, nombre: s.nombre, href: `/para/${s.slug}` })),
   ...COMPARATIVAS.map((c) => ({ grupo: c.grupo, icono: c.icono, nombre: c.nombre, href: `/comparativas/${c.id}` })),
