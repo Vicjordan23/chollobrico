@@ -6,6 +6,7 @@ const HERRAMIENTAS: Record<string, string> = {
   "calculadora-pintura": "Calculadora de pintura",
   "calculadora-tarima": "Calculadora de tarima",
   "calculadora-tacos": "Calculadora de tacos",
+  "amazon-business": "Amazon Business",
 };
 
 export function nombreDeClic(slug: string): string | undefined {

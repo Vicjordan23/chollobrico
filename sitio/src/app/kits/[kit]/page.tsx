@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { fotoConAncho, jsonLdColeccion } from "@/core";
+import { AvisoEmpresa } from "@/components/AvisoEmpresa";
 import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { CestaKit } from "@/components/CestaKit";
 import { JsonLd } from "@/components/JsonLd";
@@ -78,6 +79,7 @@ export default async function PaginaKit({ params }: PageProps<"/kits/[kit]">) {
           <Link key={u.ruta} href={u.ruta} className="w-fit font-medium text-verde-boton hover:underline">{u.texto} →</Link>
         ))}
       </section>
+      <AvisoEmpresa />
       <AvisoTelegram pos="kits" />
       <section className="flex flex-col gap-3">
         <h2 className="text-2xl font-semibold">Otros kits</h2>

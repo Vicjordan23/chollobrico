@@ -20,3 +20,6 @@ export function urlCestaAmazon(asins: string[], cantidad = 1): string {
 
 /** Búsqueda en Amazon.es con la etiqueta de la web, para lo que no está en el catálogo. */
 export const urlBusquedaAmazon = (que: string) => `https://www.amazon.es/s?${new URLSearchParams({ k: que, tag: TAG_AMAZON })}`;
+
+/** Alta en Amazon Business: la dirección que da Amazon Afiliados para España, con la etiqueta de la web. */
+export const urlAmazonBusiness = `https://www.amazon.es/descubreab?${new URLSearchParams({ tag: TAG_AMAZON })}`;
