@@ -50,7 +50,7 @@ MODELOS = {
 # tipos de herramienta que se buscan de cada plataforma, como mucho POR_CONSULTA productos de cada uno (variedad)
 CONSULTAS_MODELO = ["taladro percutor", "atornillador", "atornillador de impacto", "amoladora", "sierra circular",
                     "sierra de calar", "lijadora", "multiherramienta", "bateria", "cargador", "kit combo",
-                    "solo cuerpo", "aspirador", "linterna foco", "caja herramientas"]
+                    "solo cuerpo", "aspirador", "linterna foco", "caja herramientas", "soplador", "cortasetos"]
 POR_CONSULTA = 6
 
 
@@ -82,6 +82,12 @@ GENERALES = {
     "Accesorios": (r"broca|disco|hoja de sierra|puntas? de atornillar", "juego brocas"),
     "Nivel": (r"nivel|l[aá]ser|medidor", "nivel laser autonivelante"),
     "Compresor": (r"compresor|pistola.{0,15}(aire|clavos|calor|grapas)|clavadora", "compresor aire portatil"),
+    # 23/12/2026: jardin (la consulta es corta: Amazon devuelve de todo y la regla deja solo la maquina, no los recambios)
+    "Cortacésped": (r"^(?!.*(cuchillas? (de |para )|recambio|repuesto|cable (perimetral|delimitador)|garaje|cubierta)).*(cortac[eé]sped|robot.{0,20}c[eé]sped)", "robot cortacesped"),
+    "Desbrozadora": (r"^(?!.*(hilo (de |para )|cabezal (de |para )|recambio|repuesto|arn[eé]s)).*(desbrozadora|cortabordes)", "desbrozadora bateria"),
+    "Cortasetos": (r"^(?!.*(recambio|repuesto|funda|aceite)).*cortasetos", "cortasetos bateria"),
+    "Motosierra": (r"^(?!.*(cadenas? (de |para )|espada|afilador|recambio|repuesto|aceite)).*motosierra", "motosierra bateria"),
+    "Soplador": (r"^(?!.*(recambio|repuesto|bolsa (de |para ))).*soplador(a)?.{0,30}(hojas|bater[ií]a|jard[ií]n|aspirador)", "soplador hojas bateria"),
 }
 EXCLUIR = re.compile(r"juguete|ni[ñn]os|infantil|miniatura|lego|peluche|camiseta|replica|r[eé]plica|stickers?|pegatina|funda para|bolso|reloj", re.I)
 

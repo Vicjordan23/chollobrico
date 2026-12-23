@@ -20,6 +20,7 @@ export function GET() {
 - [Chollos de esta semana](${SITIO}/chollos-esta-semana): accesorios con más descuento, con precio revisado en los últimos 7 días.
 - [Bajadas de precio](${SITIO}/bajadas-de-precio): productos rebajados en Amazon.es sobre el precio anterior o recomendado que muestra la tienda.
 - [Comparativas](${SITIO}/comparativas): taladros, amoladoras, baterías, kits y más, comparados por tipo.
+- [¿Me vale mi batería?](${SITIO}/me-vale-mi-bateria): con qué herramientas funciona la batería de cada marca y con cuáles no, con fuentes.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.
 - [Los mejores](${SITIO}/mejores): artículos «Los mejores…» con los productos ordenados por lo que anuncia cada ficha y el precio de hoy.
 - [Cómo elegimos](${SITIO}/como-elegimos): de dónde salen los precios y qué es un chollo aquí.

@@ -20,7 +20,7 @@ const TIPOS = [
   ["multiherramientas", /multi-?herramientas?|herramientas? (multifuncion|oscilantes?|rotativas?)|multi.?tool|\brotary tool|\boscilante|\bmulti-?cutter/],
   ["amoladoras", /\b(mini ?)?amoladora|\bradial\b|\besmeril|\bamol\.|\bangle grinder|\bcordless grinder|\brectificadora/],
   ["lijadoras", /lijadora|\blija orbital|\bpulidora|\bsander\b/],
-  ["sierras", /\b(electro|moto)?sierra\b|\bserrucho|\bcaladora|\bingletadora|\btronzadora|\bcortadora de (metal|azulejo|ceramica)|\b(circular|jig|reciprocating|mitre) saw/],
+  ["sierras", /\b(electro)?sierra\b|\bserrucho|\bcaladora|\bingletadora|\btronzadora|\bcortadora de (metal|azulejo|ceramica)|\b(circular|jig|reciprocating|mitre) saw/],
   ["atornilladores", /atornillador(?! manual)|destornillador (electrico|de impacto|a bateria|inalambrico)|llave de (impacto|carraca (a|de) bateria)|\bimpact (driver|wrench)|\bimpulse driver|\bimpacto (conductor|hexagonal)|\bde impacto hexagonal|\bllave de pulsos/],
   ["taladros", /\btaladr|\bmartillo (perforador|percutor|demoledor|combinado|rotativo|cincelador|,? ?taladro)|\bperforador\b|\brotomartillo|\bhammer\b|\bpercussion drill|\bdrill\b|\bmartillo (compacto|electroneumatico|sds)/],
   ["aspiradores", /\baspirador(a|es|as)?\b|\bextractor de polvo/],

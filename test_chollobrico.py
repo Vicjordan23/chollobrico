@@ -35,6 +35,14 @@ class Filtros(unittest.TestCase):
         self.assertTrue(buscar.modelo_vale("Black+Decker 18V", "Black & Decker BCD001 atornillador"))
         self.assertIn("taladro percutor makita 18v", buscar.consultas_de_modelo("Makita 18V LXT"))
 
+    def test_jardin_deja_la_maquina_y_no_los_recambios(self):
+        self.assertTrue(buscar.general_vale("Cortacésped", "WORX Landroid robot cortacésped 500 m2"))
+        self.assertFalse(buscar.general_vale("Cortacésped", "30 cuchillas para robot cortacésped Husqvarna"))
+        self.assertTrue(buscar.general_vale("Desbrozadora", "Einhell Desbrozadora de batería GE-CT 18/28 Li"))
+        self.assertFalse(buscar.general_vale("Desbrozadora", "Hilo de nylon para desbrozadora 3 mm"))
+        self.assertFalse(buscar.general_vale("Motosierra", "Oregon cadena de motosierra 16 pulgadas"))
+        self.assertTrue(buscar.general_vale("Soplador", "Bosch soplador de hojas a batería 18V"))
+
     def test_sin_stock_no_entra(self):
         sin = item("B000000001", "Makita DHP453Z taladro 18V LXT", stock="OUT_OF_STOCK")
         self.assertIsNone(buscar.producto_de(sin, "Makita 18V LXT", False, HOY))

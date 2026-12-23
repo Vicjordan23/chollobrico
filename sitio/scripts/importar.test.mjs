@@ -29,6 +29,8 @@ test("el tipo sale del producto que se vende, no de sus complementos", () => {
     "RYOBI Taladro Atornillador 18V ONE+ con 2 baterías": "taladros",
     "Bosch 15 uds. Set de brocas Mini-X-Line (madera, mampostería y metal)": "accesorios",
     "Kärcher Hidrolimpiadora K 3, presión máx. 120 Bar": "jardin",
+    "Einhell Motosierra de batería GE-LC 18/25 Li-Solo Power X-Change": "jardin",
+    "WORX Landroid robot cortacésped 500 m2 con batería PowerShare": "jardin",
     "BAHCO Juego de llaves planas combinadas métricas de 8-19 mm": "manuales",
     "Ryobi - Batería 18V ONE+ 4.0 Ah compatible con más de 200 herramientas": "baterias",
   };

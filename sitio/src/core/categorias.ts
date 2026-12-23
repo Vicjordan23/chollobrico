@@ -64,6 +64,11 @@ export const CATEGORIA_DE_GRUPO: Record<string, IdCategoria> = {
   Accesorios: "accesorios",
   Nivel: "niveles",
   Compresor: "compresores",
+  Cortacésped: "jardin",
+  Desbrozadora: "jardin",
+  Cortasetos: "jardin",
+  Motosierra: "jardin",
+  Soplador: "jardin",
 };
 
 /** Tipo de producto a partir del título (y, si hace falta, la descripción). */

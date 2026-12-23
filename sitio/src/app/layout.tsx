@@ -47,6 +47,7 @@ const MENU = [
   { href: "/bajadas-de-precio", texto: "Bajadas" },
   { href: "/chollos-esta-semana", texto: "Esta semana" },
   { href: "/guias", texto: "Guías" },
+  { href: "/me-vale-mi-bateria", texto: "¿Me vale mi batería?" },
 ];
 
 const DESPLEGABLE =
@@ -120,7 +121,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </div>
           <nav aria-label="Menú principal" className="font-menu mx-auto flex max-w-[1250px] gap-5 overflow-x-auto px-4 pb-2 text-sm font-medium text-texto-suave max-sm:hidden">
             <LoMasBuscado />
-            {MENU.slice(0, 6).map((m) => (
+            {MENU.map((m) => (
               <Link key={m.href} href={m.href} className="shrink-0 hover:text-texto">
                 {m.texto}
               </Link>
