@@ -9,6 +9,8 @@ import { ayuda, responder } from "./respuestas.mjs";
 
 const RUTA = "/api/mevale";
 const DOMINIO = "https://chollobrico.es";
+/** @type {Record<string, string>} */
+const TEMAS = { freidora: "freidora", bateria: "bateria", coche: "coche electrico", tesla: "tesla" };
 const PIE = "Webs propias con enlaces de afiliado.";
 
 /** @param {string} t */
@@ -48,7 +50,8 @@ export function preguntaDe(m, idBot) {
   if (typeof t !== "string" || m.via_bot || m.from?.is_bot) return null;
   const orden = t.match(/^\/me_?vale(?:@\w+)?(?:\s+([\s\S]*))?$/i);
   if (orden) return orden[1] || m.reply_to_message?.text || "";
-  if (m.chat.type === "private") return /^\/(start|help|ayuda)\b/i.test(t) ? "" : t;
+  // El anuncio de cada canal abre el bot en su tema: t.me/me_vale_bot?start=freidora
+  if (m.chat.type === "private") return /^\/(start|help|ayuda)\b/i.test(t) ? (TEMAS[t.split(" ")[1]] ?? "") : t;
   if (m.chat.type !== "group" && m.chat.type !== "supergroup") return null;
   if (t.startsWith("/")) return null;
   const mencion = /@\w*me_?vale\w*/i;
