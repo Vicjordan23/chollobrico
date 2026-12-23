@@ -22,8 +22,13 @@ export function GET() {
 - [Bajadas de precio](${SITIO}/bajadas-de-precio): productos rebajados en Amazon.es sobre el precio anterior o recomendado que muestra la tienda.
 - [Comparativas](${SITIO}/comparativas): taladros, amoladoras, baterías, kits y más, comparados por tipo.
 ${SECCIONES.map((x) => `- [${x.h1}](${SITIO}/para/${x.slug}): ${x.descripcion}`).join("\n")}
+- [Kits en un clic](${SITIO}/kits): listas de productos que se compran juntos, con un botón que los añade todos a la cesta de Amazon.
 - [¿Me vale mi batería?](${SITIO}/me-vale-mi-bateria): con qué herramientas funciona la batería de cada marca y con cuáles no, con fuentes.
 - [¿Qué broca necesito?](${SITIO}/que-broca-necesito): diámetro de broca, profundidad y tornillo según la pared y el taco, y brocas para roscar.
+- [Mi taller](${SITIO}/mi-taller): herramientas que se venden sin batería para cada sistema de baterías.
+- [Calculadora de pintura](${SITIO}/calculadora-pintura): metros, litros y botes para una habitación.
+- [Calculadora de tarima](${SITIO}/calculadora-tarima): cajas de suelo, base aislante y rodapié.
+- [Calculadora de tacos](${SITIO}/calculadora-tacos): cuántos tacos, qué broca y qué largo de tornillo.
 - [Guías](${SITIO}/guias): qué comprar primero, kit de emergencia, regalos y guías por modelo.
 - [Los mejores](${SITIO}/mejores): artículos «Los mejores…» con los productos ordenados por lo que anuncia cada ficha y el precio de hoy.
 - [Cómo elegimos](${SITIO}/como-elegimos): de dónde salen los precios y qué es un chollo aquí.

@@ -9,6 +9,7 @@ import { COMPARATIVAS } from "@/lib/comparativas";
 import { GUIAS } from "@/lib/guias";
 import { publicables } from "@/lib/ranking-motor";
 import { RANKINGS } from "@/lib/rankings";
+import { KITS } from "@/lib/kits";
 import { SECCIONES } from "@/lib/secciones";
 import { SITIO } from "@/lib/sitio";
 
@@ -26,6 +27,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITIO}/comparativas`, lastModified: revision, changeFrequency: "daily", priority: 0.9 },
     ...COMPARATIVAS.map((c) => ({ url: `${SITIO}/comparativas/${c.id}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.9 })),
     ...SECCIONES.map((s) => ({ url: `${SITIO}/para/${s.slug}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.8 })),
+    { url: `${SITIO}/kits`, lastModified: revision, changeFrequency: "daily", priority: 0.8 },
+    ...KITS.map(({ kit }) => ({ url: `${SITIO}/kits/${kit.slug}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.8 })),
+    { url: `${SITIO}/mi-taller`, lastModified: revision, changeFrequency: "daily", priority: 0.9 },
+    ...["pintura", "tarima", "tacos"].map((c) => ({ url: `${SITIO}/calculadora-${c}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITIO}/que-broca-necesito`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITIO}/me-vale-mi-bateria`, lastModified: revision, changeFrequency: "weekly", priority: 0.9 },
     ...COMPATIBLES.map((c) => ({ url: `${SITIO}/me-vale-mi-bateria/${c.id}`, lastModified: revision, changeFrequency: "daily" as const, priority: 0.8 })),

@@ -10,6 +10,15 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Hasta el lanzamiento la web NO se indexa (`NEXT_PUBLIC_INDEXAR=si` en Cloudflare para activarlo).
 - Pendiente: textos de guías y comparativas propios (ahora solo hay rankings generados y los artículos automáticos de Gemini), fotos de plataformas, hubs escritos a mano.
 
+## 23/12/2026 - Kits en un clic, «Mi taller» y calculadoras de obra (pedido de Vic)
+
+- `/kits` y `/kits/<slug>`: todo lo necesario para un caso, marcado, y un botón que lo mete junto en la cesta de Amazon con nuestra etiqueta (`CestaKit.tsx`, formulario «Add to Cart» con `ASIN.1`, `ASIN.2`…). Salen en portada, menú, sitemap y llms.txt.
+- Kit nuevo o cambio de piezas: `lib/kits-datos.ts` (ASIN elegido a mano y, si falta en el catálogo, búsqueda por título). La lógica, `lib/kits.ts`, es igual en Chollesla, Voltio y Chollobrico: un cambio va en las tres.
+- Los clics se guardan como `kit-<slug>`.
+- `/mi-taller` (`lib/taller.ts`): marcas tus baterías y salen las herramientas sin batería que valen, y lo que cuesta un juego de batería y cargador.
+- `/calculadora-pintura`, `/calculadora-tarima` y `/calculadora-tacos`: cuentas en `lib/obra.mjs` (con prueba) y lista de la compra.
+- Deshacer: revertir el PR.
+
 ## 23/12/2026 - Canal de Telegram más visible (pedido de Vic, las 4 webs)
 
 - `lib/telegram.ts`: frase y regalo del canal (un PDF en el mensaje fijado). `AvisoTelegram` y `BotonTelegram` salen en fichas, guías, categorías y portada; `pos` dice desde dónde se pulsa.

@@ -21,6 +21,10 @@ function indice() {
   ];
   const titulos = new Map(piezas.map((p) => [p.ruta, p.titulo]));
   titulos.set("/me-vale-mi-bateria", "¿Me vale mi batería? Compatibilidad por marca");
+  titulos.set("/mi-taller", "Mi taller: herramientas sin batería para la tuya");
+  titulos.set("/calculadora-pintura", "Calculadora de pintura: cuántos litros necesitas");
+  titulos.set("/calculadora-tarima", "Calculadora de tarima: cuántas cajas comprar");
+  titulos.set("/calculadora-tacos", "Calculadora de tacos y tornillos");
   titulos.set("/que-broca-necesito", "¿Qué broca necesito? Taco, tornillo y material");
   const piden = new Map<string, string[]>();
   for (const p of piezas) for (const destino of p.lecturas) piden.set(destino, [...(piden.get(destino) ?? []), p.ruta]);
