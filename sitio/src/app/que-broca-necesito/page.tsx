@@ -136,7 +136,7 @@ export default function PaginaBroca() {
         <Link href="/comparativas/brocas-discos" className="font-medium text-verde-boton hover:underline">Ver todas las brocas y accesorios comparados →</Link>
       </p>
       <Faq preguntas={PREGUNTAS} />
-      <AvisoTelegram />
+      <AvisoTelegram pos="que-broca-necesito" />
     </main>
   );
 }

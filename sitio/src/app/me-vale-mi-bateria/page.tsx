@@ -90,7 +90,7 @@ export default function PaginaMeVale() {
         </div>
         <p className="text-sm text-texto-suave">Cada marca enlaza su fuente. Antes de pagar, comprueba que la ficha nombre tu sistema.</p>
       </section>
-      <AvisoTelegram />
+      <AvisoTelegram pos="me-vale-mi-bateria" />
       <Faq preguntas={PREGUNTAS} />
     </main>
   );

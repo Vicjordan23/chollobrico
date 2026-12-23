@@ -86,7 +86,7 @@ export default async function PaginaPlataforma({ params }: PageProps<"/me-vale-m
           </Link>
         ))}
       </nav>
-      <AvisoTelegram />
+      <AvisoTelegram pos="me-vale-mi-bateria" />
     </main>
   );
 }
