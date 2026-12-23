@@ -2,6 +2,7 @@
 // el navegador podía enseñar tras un despliegue un HTML antiguo que pide archivos que ya no existen (página en blanco).
 // El HTML y los datos de navegación se revalidan siempre; los archivos de /_next/static siguen cacheados (nombre con hash).
 import opennext from "./.open-next/worker.js";
+import { atenderBot } from "./bot/bot.mjs";
 
 // En el recuento propio, la red de la que llega la visita (para apartar centros de datos). Nunca la que mande el navegador.
 function conRed(peticion) {
@@ -28,6 +29,8 @@ const sinCacheVieja = {
   async fetch(original, env, ctx) {
     const unica = direccionUnica(original);
     if (unica) return unica;
+    const delBot = await atenderBot(original, env, ctx);
+    if (delBot) return delBot;
     const peticion = conRed(original);
     const res = await opennext.fetch(peticion, env, ctx);
     if (!/s-maxage|stale-while-revalidate/.test(res.headers.get("cache-control") ?? "")) return res;
