@@ -5,6 +5,7 @@ import { AvisoTelegram } from "@/components/AvisoTelegram";
 import { Migas } from "@/components/Migas";
 import { TiraChollos } from "@/components/TiraChollos";
 import { primeros, TEXTO_REVISION } from "@/datos/chollos";
+import { AVERIAS, rutaAveria } from "@/lib/averias";
 import { COMPATIBLE_POR_ID, COMPATIBLES } from "@/lib/compatibles";
 import { acortar, metaPagina } from "@/lib/seo";
 
@@ -47,6 +48,7 @@ export default async function PaginaPlataforma({ params }: PageProps<"/me-vale-m
   const { plataforma } = await params;
   const c = COMPATIBLE_POR_ID.get(plataforma);
   if (!c) notFound();
+  const averia = AVERIAS.find((a) => a.productos.plataforma === c.id);
   return (
     <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "¿Me vale mi batería?", ruta: RUTA }, { nombre: c.nombre, ruta: `${RUTA}/${c.id}` }]} />
@@ -76,6 +78,11 @@ export default async function PaginaPlataforma({ params }: PageProps<"/me-vale-m
       )}
       <TiraChollos titulo={`Baterías y cargadores ${c.nombre}`} etiqueta={`Baterías y cargadores ${c.nombre}`} lista={primeros(c.energia, 12)} />
 
+      {averia && (
+        <Link href={rutaAveria(averia.slug)} className="w-fit font-medium text-verde-boton hover:underline">
+          ¿No carga? Qué significan las luces del cargador →
+        </Link>
+      )}
       <Link href={`/modelo/${c.id}`} className="w-fit font-medium text-verde-boton hover:underline">
         Ver todos los productos {c.nombre}, también los kits con batería →
       </Link>

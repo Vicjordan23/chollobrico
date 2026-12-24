@@ -94,6 +94,8 @@ GENERALES = {
     "Brocas madera": (r"broca.{0,60}madera|madera.{0,40}broca", "juego brocas madera"),
     "Brocas azulejo": (r"(broca|corona).{0,60}(azulejo|vidrio|cristal|porcel[aá]nico|gres|cer[aá]mica)", "brocas azulejo porcelanico"),
     "Tacos": (r"\btacos?\b.{0,60}(pared|tornillo|nylon|nailon|pladur|yeso|fischer|expansi)|fischer.{0,40}\btacos?\b", "tacos pared tornillos fischer"),
+    # 24/12/2026: consumibles de /que-lija-necesito
+    "Lijas": (r"^(?!.*(lijadora|amoladora)).*(papel(es)? de lija|hojas? de lija|discos? de lija|\blijas\b)", "papel de lija surtido granos"),
 }
 EXCLUIR = re.compile(r"juguete|ni[ñn]os|infantil|miniatura|lego|peluche|camiseta|replica|r[eé]plica|stickers?|pegatina|funda para|bolso|reloj", re.I)
 

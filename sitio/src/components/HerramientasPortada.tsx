@@ -5,6 +5,8 @@ const HERRAMIENTAS = [
   { ruta: "/mi-taller", icono: "🧰", titulo: "Mi taller", texto: "Marca tus baterías y mira qué comprar sin batería." },
   { ruta: "/me-vale-mi-bateria", icono: "🔋", titulo: "¿Me vale mi batería?", texto: "Con qué herramientas funciona la que ya tienes." },
   { ruta: "/que-broca-necesito", icono: "🔩", titulo: "¿Qué broca necesito?", texto: "La broca y el tornillo para tu pared y tu taco." },
+  { ruta: "/que-lija-necesito", icono: "🪚", titulo: "¿Qué lija necesito?", texto: "Con qué grano empezar y con cuál terminar." },
+  { ruta: "/averias", icono: "🚑", titulo: "¿No carga o no arranca?", texto: "Qué significan las luces y qué probar antes de comprar." },
   { ruta: "/calculadora-pintura", icono: "🎨", titulo: "¿Cuánta pintura necesito?", texto: "Litros, botes y lista de la compra." },
   { ruta: "/calculadora-tarima", icono: "🪵", titulo: "¿Cuántas cajas de suelo?", texto: "Cajas, base aislante y rodapié." },
   { ruta: "/calculadora-tacos", icono: "🔨", titulo: "¿Cuántos tacos y qué tornillo?", texto: "Y qué largo tiene que tener." },

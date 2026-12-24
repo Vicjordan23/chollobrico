@@ -63,6 +63,7 @@ const CATEGORIA_DE_GRUPO = {
   Motosierra: "jardin",
   Soplador: "jardin",
   Tacos: "accesorios",
+  Lijas: "accesorios",
   "Brocas hormigón": "accesorios",
   "Brocas metal": "accesorios",
   "Brocas madera": "accesorios",

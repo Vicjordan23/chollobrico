@@ -83,3 +83,9 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - `indexnow.py` (igual en Chollesla, Chollo Voltio y Chollobrico) y el flujo «Avisar a los buscadores»: una vez al día manda a IndexNow las páginas nuevas y retiradas del sitemap. La primera vez las manda todas. Google no usa IndexNow.
 - La clave es pública: el archivo `.txt` con nombre de 32 letras y números en la carpeta `public`. No borrarlo.
 - Deshacer: borrar el flujo.
+
+## 24/12/2026 - Averías y «¿Qué lija necesito?»
+- `/averias` y 9 páginas (`lib/averias.ts`): batería que no carga (Parkside, Makita, DeWalt, Bosch, Einhell), hidrolimpiadora sin presión (Kärcher, Parkside) y dudas del taladro. Cada luz sale del manual enlazado y vale para ese cargador: no añadir una marca sin su manual.
+- `/que-lija-necesito` (`lib/lijas.ts`) y grupo «Lijas» en `buscar.py` (categoría accesorios).
+- Bot «¿me vale?»: Volkswagen ID.4 Pure, 58 kWh útiles (ponía 52), igual que en chollovoltio.
+- Deshacer: revertir el PR.
