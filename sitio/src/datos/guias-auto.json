@@ -312,5 +312,89 @@
       }
     ],
     "publicar": "2026-12-21"
+  },
+  {
+    "slug": "atornillador-electrico-bosch-professional-18v-guia",
+    "titulo": "Atornillador eléctrico Bosch Professional 18V: guía de compra",
+    "h1": "Atornillador eléctrico Bosch Professional 18V: GSB 18V-65 y GDX 18V-285",
+    "descripcion": "Guía para elegir atornillador eléctrico Bosch Professional 18V entre el GSB 18V-65 y la llave de impacto GDX 18V-285 según sus fichas.",
+    "resumen": "Diferencias entre el atornillador GSB 18V-65 y la llave de impacto GDX 18V-285 de Bosch Professional 18V para saber cuál encaja contigo.",
+    "intro": [
+      "Si buscas un atornillador eléctrico Bosch dentro de la plataforma Bosch Professional 18V, estos modelos cubren tareas distintas de atornillado. Mientras uno combina perforado y atornillado con portabrocas metálico, el otro funciona como llave de impacto para atornillado y fijación de pernos.",
+      "En corto: si necesitas perforar y atornillar con motor sin escobillas, portabrocas metálico y 31/55 Nm de par de salida, encaja el GSB 18V-65; si buscas un portaherramientas 2 en 1 y 285 Nm de torque para atornillar y fijar pernos, te conviene el GDX 18V-285."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 25 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "bosch-professional-18v-system-atornillador-a-bateria-gsb-18v",
+        "bosch-professional-18v-system-llave-de-impacto-a-bateria"
+      ],
+      "nombres": [
+        "Bosch GSB 18V-65",
+        "Bosch GDX 18V-285"
+      ],
+      "filas": [
+        [
+          "Par de apriete",
+          "31/55 Nm de par de salida",
+          "285 Nm de torque"
+        ],
+        [
+          "Portaherramientas",
+          "Portabrocas metálico",
+          "Portaherramientas 2 en 1 GDX"
+        ],
+        [
+          "Tipo de motor",
+          "Motor Brushless sin escobillas",
+          "No consta"
+        ],
+        [
+          "Velocidad",
+          "500/2000 rpm en vacío",
+          "Selector de 2 velocidades (alta y media)"
+        ],
+        [
+          "Baterías y equipamiento",
+          "2 baterías GBA 18V 5.0Ah, cargador GAL 18V-40 y L-BOXX",
+          "2 baterías GBA 4.0Ah, cargador GAL 18V-20 y L-BOXX"
+        ],
+        [
+          "Para quién",
+          "Quien busca perforar y atornillar con motor sin escobillas, portabrocas metálico y luces de trabajo dobles",
+          "Quien necesita fijar pernos y atornillar con 285 Nm de torque, portaherramientas 2 en 1 y diseño delgado"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Elige según el trabajo: opta por el portabrocas metálico del GSB 18V-65 si también vas a perforar, o por el portaherramientas 2 en 1 GDX para atornillado y fijación de pernos.",
+      "Valora la fuerza necesaria: el GSB 18V-65 ofrece 31/55 Nm de par de salida, frente a los 285 Nm de torque del GDX 18V-285.",
+      "Fíjate en las baterías y el cargador del kit: ambos incluyen L-BOXX y 2 baterías, pero de 5.0Ah con cargador GAL 18V-40 en el GSB 18V-65 frente a 4.0Ah con GAL 18V-20 en el GDX 18V-285.",
+      "Revisa la ergonomía y la luz de trabajo: el GSB 18V-65 suma luces de trabajo dobles y longitud del cabezal 175, mientras el GDX 18V-285 apuesta por mango ergonómico con agarre suave y diseño delgado."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más atornilladores e impacto para Bosch Professional 18V",
+        "version": "bosch-professional-18v",
+        "categoria": "atornilladores"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué diferencia hay entre este atornillador Bosch 18V y la llave de impacto?",
+        "respuesta": "El GSB 18V-65 está pensado para perforado y atornillado con portabrocas metálico y 31/55 Nm de par, mientras que el GDX 18V-285 es una llave de impacto con portaherramientas 2 en 1 y 285 Nm de torque para atornillado y fijación de pernos."
+      },
+      {
+        "pregunta": "¿Son compatibles las baterías con otras herramientas Bosch Professional 18V?",
+        "respuesta": "Según la ficha del GDX 18V-285, las baterías y cargadores son totalmente compatibles con el sistema Bosch Professional 18V y con herramientas de la alianza de baterías AMPShare."
+      },
+      {
+        "pregunta": "¿Qué incluye cada maletín al comprarlo?",
+        "respuesta": "Ambos modelos incluyen 2 baterías, cargador y maletín L-BOXX: el GSB 18V-65 viene con baterías GBA 18V 5.0Ah y cargador GAL 18V-40, y el GDX 18V-285 incluye baterías GBA 4.0Ah y cargador GAL 18V-20."
+      }
+    ],
+    "version": "bosch-professional-18v",
+    "busqueda": "atornillador electrico bosch",
+    "publicar": "2026-12-25"
   }
 ]
