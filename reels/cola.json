@@ -108,5 +108,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-navidad-brico",
+    "desde": "2026-12-25 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-navidad-brico.mp4",
+    "facebook": "El último regalo de la noche traía letra pequeña: pilas no incluidas 🎁🔋\n\nSi hoy no va el mando de la tele, ya sabes quién ha sido.\n\n🌐 Pilas y taladros en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-navidad-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien siempre quita las pilas del mando.\n\nAnimación 3D con voces creadas con IA.\n#Navidad #regalos #pilasnoincluidas #bricolaje #herramientas #humor",
+    "instagram": "El último regalo de la noche traía letra pequeña: pilas no incluidas 🎁🔋\n\nSi hoy no va el mando de la tele, ya sabes quién ha sido.\n\n🌐 Pilas y taladros en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien siempre quita las pilas del mando.\n\nAnimación 3D con voces creadas con IA.\n#Navidad #regalos #pilasnoincluidas #bricolaje #herramientas #humor",
+    "tiktok": "El último regalo de la noche traía letra pequeña: pilas no incluidas 🎁🔋\n\nSi hoy no va el mando de la tele, ya sabes quién ha sido.\n\n🌐 Pilas y taladros en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien siempre quita las pilas del mando.\n\nAnimación 3D con voces creadas con IA.\n#Navidad #regalos #pilasnoincluidas #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🔋 Pilas no incluidas\n\nSi hoy no va el mando de la tele, ya sabes quién ha sido.\n\nMándaselo a quien siempre quita las pilas del mando.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%94%8B%20Pilas%20no%20incluidas"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-navidad-brico"
+        ]
+      ]
+    }
   }
 ]
