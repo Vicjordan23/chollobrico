@@ -34,7 +34,7 @@ const PREGUNTAS = [
 
 export default function PaginaTaller() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "Mi taller", ruta: RUTA }]} />
       <JsonLd
         datos={{
@@ -48,7 +48,7 @@ export default function PaginaTaller() {
           offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
         }}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">Mi taller</h1>
         <p className="text-texto-suave">Marca las baterías que ya tienes y verás qué herramientas puedes comprar sin pagar otra batería. Elige las que quieras y van juntas a tu cesta de Amazon.</p>
         <SelloPrecio />

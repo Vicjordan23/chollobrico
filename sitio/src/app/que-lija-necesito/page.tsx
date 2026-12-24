@@ -29,7 +29,7 @@ export default function PaginaLija() {
   const maquinas = primeros(chollosDeCategoria("lijadoras"), 6);
   const lijas = primeros(CHOLLOS.filter((c) => /^(?!.*(lijadora|amoladora)).*(papel(es)? de lija|hojas? de lija|discos? de lija|lijas\b)/i.test(c.titulo)), 6);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "¿Qué lija necesito?", ruta: RUTA }]} />
       <JsonLd
         datos={{
@@ -43,7 +43,7 @@ export default function PaginaLija() {
           offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
         }}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">¿Qué lija necesito?</h1>
         <p className="text-texto-suave">Elige el trabajo y verás con qué grano empezar, con cuál terminar y para qué sirve cada pasada.</p>
       </section>

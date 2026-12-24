@@ -50,14 +50,14 @@ export default async function PaginaPlataforma({ params }: PageProps<"/me-vale-m
   if (!c) notFound();
   const averia = AVERIAS.find((a) => a.productos.plataforma === c.id);
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "¿Me vale mi batería?", ruta: RUTA }, { nombre: c.nombre, ruta: `${RUTA}/${c.id}` }]} />
       <h1 className="text-2xl font-semibold sm:text-3xl">¿Con qué herramientas funciona una batería {c.nombre}?</h1>
-      <section aria-label="Compatibilidad" className="grid max-w-4xl gap-3 sm:grid-cols-2">
+      <section aria-label="Compatibilidad" className="grid ancho-texto gap-3 sm:grid-cols-2">
         <Lista titulo="Vale para" puntos={c.si} signo="✅" />
         <Lista titulo="No vale para" puntos={c.no} signo="❌" />
       </section>
-      {c.duda && <p className="max-w-4xl rounded-xl border border-borde bg-superficie p-4">⚠️ {c.duda}</p>}
+      {c.duda && <p className="ancho-texto rounded-xl border border-borde bg-superficie p-4">⚠️ {c.duda}</p>}
       <p className="text-sm text-texto-suave">
         Fuente:{" "}
         <a href={c.fuente.url} target="_blank" rel="noopener" className="text-verde-boton hover:underline">{c.fuente.texto}</a>.
@@ -65,7 +65,7 @@ export default async function PaginaPlataforma({ params }: PageProps<"/me-vale-m
 
       {c.total > 0 && (
         <section className="flex flex-col gap-5">
-          <div className="flex max-w-3xl flex-col gap-2">
+          <div className="flex ancho-texto flex-col gap-2">
             <h2 className="text-2xl font-semibold">Herramientas sin batería para aprovechar la tuya</h2>
             <p className="text-texto-suave">
               Son {c.total}, de la más barata a la más cara. Solo salen las que indican tu sistema en el título y que van sin batería. Precios revisados el {TEXTO_REVISION}.
