@@ -150,5 +150,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-diez-brico",
+    "desde": "2026-12-27 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-diez-brico.mp4",
+    "facebook": "La del ocho, la del nueve, la del once… ¿y la del diez? 🔧\n\nPor fin sabemos dónde acaban todas.\n\n🌐 Herramientas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-diez-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien siempre pierde la llave del 10.\n\nAnimación 3D con voces creadas con IA.\n#llavedel10 #taller #mecanica #bricolaje #herramientas #humor",
+    "instagram": "La del ocho, la del nueve, la del once… ¿y la del diez? 🔧\n\nPor fin sabemos dónde acaban todas.\n\n🌐 Herramientas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien siempre pierde la llave del 10.\n\nAnimación 3D con voces creadas con IA.\n#llavedel10 #taller #mecanica #bricolaje #herramientas #humor",
+    "tiktok": "La del ocho, la del nueve, la del once… ¿y la del diez? 🔧\n\nPor fin sabemos dónde acaban todas.\n\n🌐 Herramientas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien siempre pierde la llave del 10.\n\nAnimación 3D con voces creadas con IA.\n#llavedel10 #taller #mecanica #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🔧 La llave del 10 siempre se pierde\n\nPor fin sabemos dónde acaban todas.\n\nMándaselo a quien siempre pierde la llave del 10.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%94%A7%20La%20llave%20del%2010%20siempre%20se%20pierde"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-diez-brico"
+        ]
+      ]
+    }
   }
 ]
