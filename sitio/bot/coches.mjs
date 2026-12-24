@@ -36,7 +36,7 @@ export const COCHES = [
   ["skoda-elroq", "Skoda Elroq 85 (77 kWh)", 77, 11, 3],
   ["toyota-c-hr", "Toyota C-HR+ (54 kWh)", 54, 11, 3],
   ["toyota-c-hr", "Toyota C-HR+ (72 kWh)", 72, 11, 3],
-  ["volkswagen-id-4", "Volkswagen ID.4 Pure (52 kWh)", 52, 11, 3],
+  ["volkswagen-id-4", "Volkswagen ID.4 Pure (58 kWh)", 58, 11, 3],
   ["volkswagen-id-4", "Volkswagen ID.4 Pro (77 kWh)", 77, 11, 3],
   ["volvo-ex30", "Volvo EX30 (49 kWh)", 49, 11, 3],
   ["volvo-ex30", "Volvo EX30 Long Range (65 kWh)", 65, 11, 3],

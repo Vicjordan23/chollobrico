@@ -234,6 +234,8 @@ export const MENU_LATERAL: EntradaMenu[] = [
   { grupo: "Ayuda", icono: "🧺", nombre: "Kits en un clic", href: "/kits" },
   { grupo: "Ayuda", icono: "🔋", nombre: "¿Me vale mi batería?", href: "/me-vale-mi-bateria" },
   { grupo: "Ayuda", icono: "🔩", nombre: "¿Qué broca necesito?", href: "/que-broca-necesito" },
+  { grupo: "Ayuda", icono: "🪚", nombre: "¿Qué lija necesito?", href: "/que-lija-necesito" },
+  { grupo: "Ayuda", icono: "🚑", nombre: "Averías y dudas", href: "/averias" },
   { grupo: "Ayuda", icono: "🧰", nombre: "Mi taller", href: "/mi-taller" },
   { grupo: "Ayuda", icono: "🎨", nombre: "¿Cuánta pintura?", href: "/calculadora-pintura" },
   { grupo: "Ayuda", icono: "🪵", nombre: "¿Cuántas cajas de suelo?", href: "/calculadora-tarima" },

@@ -65,6 +65,7 @@ export const CATEGORIA_DE_GRUPO: Record<string, IdCategoria> = {
   Nivel: "niveles",
   Compresor: "compresores",
   Tacos: "accesorios",
+  Lijas: "accesorios",
   "Brocas hormigón": "accesorios",
   "Brocas metal": "accesorios",
   "Brocas madera": "accesorios",

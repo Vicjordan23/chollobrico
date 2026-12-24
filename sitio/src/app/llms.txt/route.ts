@@ -1,4 +1,5 @@
 import { MODELOS } from "@/core";
+import { AVERIAS, rutaAveria } from "@/lib/averias";
 import { GUIAS } from "@/lib/guias";
 import { publicables } from "@/lib/ranking-motor";
 import { RANKINGS } from "@/lib/rankings";
@@ -25,6 +26,8 @@ ${SECCIONES.map((x) => `- [${x.h1}](${SITIO}/para/${x.slug}): ${x.descripcion}`)
 - [Kits en un clic](${SITIO}/kits): listas de productos que se compran juntos, con un botón que los añade todos a la cesta de Amazon.
 - [¿Me vale mi batería?](${SITIO}/me-vale-mi-bateria): con qué herramientas funciona la batería de cada marca y con cuáles no, con fuentes.
 - [¿Qué broca necesito?](${SITIO}/que-broca-necesito): diámetro de broca, profundidad y tornillo según la pared y el taco, y brocas para roscar.
+- [¿Qué lija necesito?](${SITIO}/que-lija-necesito): grano de lija según el trabajo, de la primera pasada a la última.
+${AVERIAS.map((a) => `- [${a.h1}](${SITIO}${rutaAveria(a.slug)}): ${a.descripcion}`).join("\n")}
 - [Mi taller](${SITIO}/mi-taller): herramientas que se venden sin batería para cada sistema de baterías.
 - [Calculadora de pintura](${SITIO}/calculadora-pintura): metros, litros y botes para una habitación.
 - [Calculadora de tarima](${SITIO}/calculadora-tarima): cajas de suelo, base aislante y rodapié.
