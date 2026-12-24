@@ -36,7 +36,7 @@ const PREGUNTAS = [
 
 export default function PaginaMeVale() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "¿Me vale mi batería?", ruta: RUTA }]} />
       <JsonLd
         datos={{
@@ -46,14 +46,14 @@ export default function PaginaMeVale() {
           itemListElement: COMPATIBLES.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.nombre, url: `${SITIO}${RUTA}/${c.id}` })),
         }}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">¿Me vale mi batería?</h1>
         <p className="text-texto-suave">
           Si ya tienes una batería, la siguiente herramienta te sale más barata comprando solo el cuerpo. Elige la tuya y verás con qué funciona, con qué no y qué hay hoy en Amazon.es sin batería.
         </p>
       </section>
       <nav aria-label="Elige tu batería">
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-3 rejilla-ancha sm:grid-cols-2 lg:grid-cols-3">
           {COMPATIBLES.map((c) => (
             <li key={c.id}>
               <Link href={`${RUTA}/${c.id}`} className="tarjeta-viva flex h-full flex-col gap-1 rounded-xl border border-tarjeta-borde bg-tarjeta p-4 hover:border-verde-boton">

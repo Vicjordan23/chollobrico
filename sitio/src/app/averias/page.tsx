@@ -16,10 +16,10 @@ export const metadata: Metadata = metaPagina({ titulo: "Averías de herramientas
 
 export default function PaginaAverias() {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: "Averías y dudas", ruta: RUTA }]} />
       <JsonLd datos={jsonLdColeccion({ url: `${SITIO}${RUTA}`, nombre: "Averías de herramientas", descripcion: DESCRIPCION, elementos: AVERIAS.map((a) => ({ nombre: a.h1, url: `${SITIO}${rutaAveria(a.slug)}` })) })} />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">¿Tu herramienta falla? Prueba esto antes de comprar otra</h1>
         <p className="text-texto-suave">Qué significa cada luz del cargador, por qué no hay presión y para qué es cada símbolo. Sale de los manuales de cada marca, enlazados al final de cada página.</p>
       </section>

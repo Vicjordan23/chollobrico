@@ -26,7 +26,7 @@ interface Datos {
 /** Lo que comparten las calculadoras de obra: cabecera, fuentes, enlaces entre ellas y preguntas. */
 export function PaginaCalculadora({ ruta, h1, intro, fuentes, preguntas, children }: Datos) {
   return (
-    <main className="mx-auto flex w-full max-w-[1250px] flex-1 flex-col gap-6 px-4 py-6">
+    <main className="mx-auto flex w-full ancho-web flex-1 flex-col gap-6 px-4 py-6">
       <Migas migas={[{ nombre: h1, ruta }]} />
       <JsonLd
         datos={{
@@ -40,7 +40,7 @@ export function PaginaCalculadora({ ruta, h1, intro, fuentes, preguntas, childre
           offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
         }}
       />
-      <section className="flex max-w-3xl flex-col gap-3">
+      <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">{h1}</h1>
         <p className="text-texto-suave">{intro}</p>
       </section>
