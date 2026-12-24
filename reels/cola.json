@@ -129,5 +129,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-taladro-brico",
+    "desde": "2026-12-26 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-taladro-brico.mp4",
+    "facebook": "«Este cuadro lo cuelgo yo en cinco minutos». Y luego, media ciudad a oscuras 🦌🔌\n\nAntes de taladrar, comprueba si pasa un cable.\n\n🌐 Un taladro con detector en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-taladro-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo al cuñado del taladro.\n\nAnimación 3D con voces creadas con IA.\n#taladro #cuñado #chapuzas #bricolaje #herramientas #humor",
+    "instagram": "«Este cuadro lo cuelgo yo en cinco minutos». Y luego, media ciudad a oscuras 🦌🔌\n\nAntes de taladrar, comprueba si pasa un cable.\n\n🌐 Un taladro con detector en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo al cuñado del taladro.\n\nAnimación 3D con voces creadas con IA.\n#taladro #cuñado #chapuzas #bricolaje #herramientas #humor",
+    "tiktok": "«Este cuadro lo cuelgo yo en cinco minutos». Y luego, media ciudad a oscuras 🦌🔌\n\nAntes de taladrar, comprueba si pasa un cable.\n\n🌐 Un taladro con detector en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo al cuñado del taladro.\n\nAnimación 3D con voces creadas con IA.\n#taladro #cuñado #chapuzas #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🔌 «Por aquí no pasa nada»\n\nAntes de taladrar, comprueba si pasa un cable. Tu cuñado no lo hizo.\n\nMándaselo al cuñado del taladro.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%94%8C%20%C2%ABPor%20aqu%C3%AD%20no%20pasa%20nada%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-taladro-brico"
+        ]
+      ]
+    }
   }
 ]
