@@ -91,5 +91,22 @@
       "hablado": "Si tienes una hidrolimpiadora K2 a K7, esto es para ti.",
       "pantalla": "PARA HIDROLIMPIADORAS K2 A K7"
     }
+  },
+  {
+    "id": "video-reyes-brico",
+    "desde": "2026-12-24 15:15",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-reyes-brico.mp4",
+    "facebook": "Cuatro de la mañana, 487 pasos y un cubo de tornillos que sobran. ¿A quién le suena? 👑🔧\n\n🌐 Más en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=reyes-2027\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien esta noche le toca montar.\n\nAnimación 3D con voces creadas con IA.\n#ReyesMagos #NocheDeReyes #bricolaje #herramientas #humor",
+    "instagram": "Cuatro de la mañana, 487 pasos y un cubo de tornillos que sobran. ¿A quién le suena? 👑🔧\n\n🌐 Más en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien esta noche le toca montar.\n\nAnimación 3D con voces creadas con IA.\n#ReyesMagos #NocheDeReyes #bricolaje #herramientas #humor",
+    "tiktok": "Cuatro de la mañana, 487 pasos y un cubo de tornillos que sobran. ¿A quién le suena? 👑🔧\n\n🌐 Más en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien esta noche le toca montar.\n\nAnimación 3D con voces creadas con IA.\n#ReyesMagos #NocheDeReyes #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "👑 Si esta noche te toca montar algo, esto va por ti\n\nCuatro de la mañana, 487 pasos y un cubo de tornillos que sobran.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=reyes-2027"
+        ]
+      ]
+    }
   }
 ]
