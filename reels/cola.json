@@ -276,5 +276,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-trastero-brico",
+    "desde": "2027-01-01 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-trastero-brico.mp4",
+    "facebook": "«Hoy ordeno el trastero» 📦\n\nEl año que viene.\n\n🌐 Todo para empezar en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-trastero-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien tiene un trastero así.\n\nAnimación 3D con voces creadas con IA.\n#añonuevo #trastero #orden #bricolaje #herramientas #humor",
+    "instagram": "«Hoy ordeno el trastero» 📦\n\nEl año que viene.\n\n🌐 Todo para empezar en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien tiene un trastero así.\n\nAnimación 3D con voces creadas con IA.\n#añonuevo #trastero #orden #bricolaje #herramientas #humor",
+    "tiktok": "«Hoy ordeno el trastero» 📦\n\nEl año que viene.\n\n🌐 Todo para empezar en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien tiene un trastero así.\n\nAnimación 3D con voces creadas con IA.\n#añonuevo #trastero #orden #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "📦 «Hoy ordeno el trastero»\n\nHa abierto la puerta. Mejor el año que viene.\n\nMándaselo a quien tiene un trastero así.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%93%A6%20%C2%ABHoy%20ordeno%20el%20trastero%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-trastero-brico"
+        ]
+      ]
+    }
   }
 ]
