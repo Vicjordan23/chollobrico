@@ -166,7 +166,7 @@ const TIPOS: Tipo[] = [
 
 function general(t: Tipo): Ranking {
   return {
-    slug: `mejores-${t.plural.split(" ")[0]!.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()}`,
+    slug: `mejores-${t.plural.split(" ")[0]!.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zA-Z]/g, "").toLowerCase()}`,
     titulo: `Los mejores ${t.plural}`,
     h1: `Los mejores ${t.plural}`,
     descripcion: `Comparamos ${t.plural} de Amazon.es con el precio de hoy, lo que anuncia cada ficha y cuál elegir según tu caso.`,

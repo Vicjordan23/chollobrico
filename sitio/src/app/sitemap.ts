@@ -4,6 +4,7 @@ import { CHOLLOS, chollosDeCategoria, chollosSoloDeModelo, ULTIMA_REVISION } fro
 import { RETIRADOS } from "@/datos/retirados";
 import { fichaIndexable } from "@/datos/textos";
 import { A_MEDIDA, HUBS } from "@/lib/contenido";
+import { FECHA_MARCAS_ISO, MARCAS_HERRAMIENTA, rutaMarca } from "@/lib/marcas-herramientas";
 import { AVERIAS, FECHA_AVERIAS_ISO, rutaAveria } from "@/lib/averias";
 import { COMPATIBLES } from "@/lib/compatibles";
 import { COMPARATIVAS } from "@/lib/comparativas";
@@ -34,6 +35,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...["pintura", "tarima", "tacos"].map((c) => ({ url: `${SITIO}/calculadora-${c}`, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITIO}/que-broca-necesito`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITIO}/que-lija-necesito`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITIO}/marcas`, lastModified: FECHA_MARCAS_ISO, changeFrequency: "monthly", priority: 0.9 },
+    ...MARCAS_HERRAMIENTA.map((m) => ({ url: `${SITIO}${rutaMarca(m.id)}`, lastModified: FECHA_MARCAS_ISO, changeFrequency: "monthly" as const, priority: 0.9 })),
     { url: `${SITIO}/averias`, lastModified: FECHA_AVERIAS_ISO, changeFrequency: "monthly", priority: 0.9 },
     ...AVERIAS.map((a) => ({ url: `${SITIO}${rutaAveria(a.slug)}`, lastModified: FECHA_AVERIAS_ISO, changeFrequency: "monthly" as const, priority: 0.8 })),
     { url: `${SITIO}/me-vale-mi-bateria`, lastModified: revision, changeFrequency: "weekly", priority: 0.9 },
