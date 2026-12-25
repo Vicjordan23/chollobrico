@@ -213,5 +213,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-ojo-brico",
+    "desde": "2026-12-30 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-ojo-brico.mp4",
+    "facebook": "«Yo no mido. Yo, a ojo» 📐\n\nY si la balda sale torcida, es que está torcida la casa.\n\n🌐 Niveles y herramientas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-ojo-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien lo hace todo a ojo.\n\nAnimación 3D con voces creadas con IA.\n#aojo #nivel #chapuzas #bricolaje #herramientas #humor",
+    "instagram": "«Yo no mido. Yo, a ojo» 📐\n\nY si la balda sale torcida, es que está torcida la casa.\n\n🌐 Niveles y herramientas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien lo hace todo a ojo.\n\nAnimación 3D con voces creadas con IA.\n#aojo #nivel #chapuzas #bricolaje #herramientas #humor",
+    "tiktok": "«Yo no mido. Yo, a ojo» 📐\n\nY si la balda sale torcida, es que está torcida la casa.\n\n🌐 Niveles y herramientas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien lo hace todo a ojo.\n\nAnimación 3D con voces creadas con IA.\n#aojo #nivel #chapuzas #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "📐 «Yo no mido. Yo, a ojo»\n\nLa balda está recta. Lo que está torcido es la casa.\n\nMándaselo a quien lo hace todo a ojo.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%93%90%20%C2%ABYo%20no%20mido.%20Yo%2C%20a%20ojo%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-ojo-brico"
+        ]
+      ]
+    }
   }
 ]
