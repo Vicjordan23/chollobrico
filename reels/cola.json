@@ -171,5 +171,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-mueble-brico",
+    "desde": "2026-12-28 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-mueble-brico.mp4",
+    "facebook": "«Se monta en cinco minutos» 🪛\n\nLas 3 de la mañana y sobra una balda. La respuesta estaba por detrás de la hoja.\n\n🌐 Herramientas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-mueble-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien nunca lee las instrucciones.\n\nAnimación 3D con voces creadas con IA.\n#SantosInocentes #28dediciembre #montarmuebles #bricolaje #herramientas #humor",
+    "instagram": "«Se monta en cinco minutos» 🪛\n\nLas 3 de la mañana y sobra una balda. La respuesta estaba por detrás de la hoja.\n\n🌐 Herramientas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien nunca lee las instrucciones.\n\nAnimación 3D con voces creadas con IA.\n#SantosInocentes #28dediciembre #montarmuebles #bricolaje #herramientas #humor",
+    "tiktok": "«Se monta en cinco minutos» 🪛\n\nLas 3 de la mañana y sobra una balda. La respuesta estaba por detrás de la hoja.\n\n🌐 Herramientas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien nunca lee las instrucciones.\n\nAnimación 3D con voces creadas con IA.\n#SantosInocentes #28dediciembre #montarmuebles #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🪛 «Se monta en cinco minutos»\n\nSon las 3 de la mañana y sobra una balda. Feliz Día de los Inocentes.\n\nMándaselo a quien nunca lee las instrucciones.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%AA%9B%20%C2%ABSe%20monta%20en%20cinco%20minutos%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-mueble-brico"
+        ]
+      ]
+    }
   }
 ]
