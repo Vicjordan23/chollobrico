@@ -98,3 +98,9 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 ## 24/12/2026 - Tope de 1900 px en monitores grandes (pedido de Vic)
 - A todo el ancho se quedaba demasiado abierto en su pantalla de 2560 px. Desde 1950 px, menú y contenido se centran en 1900 px, los lados van en gris azulado y los párrafos no pasan de 56rem (`app/ancho.css`, igual en las tres webs). Por debajo de 1950 px no cambia nada.
 - Deshacer: revertir el PR.
+
+## 25/12/2026 - Marcas y garantías
+- `/marcas` (tabla de garantía de 10 marcas) y `/marcas/<marca>` (`lib/marcas-herramientas.ts`): «¿X es buena marca?», quién la fabrica, plazo para registrarla y para quién es. Cada dato sale de la web de la marca o de su manual. Worx y Stanley FatMax no están porque no hemos encontrado su garantía oficial en España.
+- Enlazadas desde la portada, el menú, el sitemap y llms.txt. Repasar las garantías cada pocos meses.
+- `/mejores/mejores-brocas,` llevaba una coma en la dirección y daba 404; ahora es `/mejores/mejores-brocas`.
+- Deshacer: revertir el PR.

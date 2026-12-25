@@ -1,4 +1,5 @@
 import { MODELOS } from "@/core";
+import { MARCAS_HERRAMIENTA, rutaMarca } from "@/lib/marcas-herramientas";
 import { AVERIAS, rutaAveria } from "@/lib/averias";
 import { GUIAS } from "@/lib/guias";
 import { publicables } from "@/lib/ranking-motor";
@@ -27,6 +28,8 @@ ${SECCIONES.map((x) => `- [${x.h1}](${SITIO}/para/${x.slug}): ${x.descripcion}`)
 - [¿Me vale mi batería?](${SITIO}/me-vale-mi-bateria): con qué herramientas funciona la batería de cada marca y con cuáles no, con fuentes.
 - [¿Qué broca necesito?](${SITIO}/que-broca-necesito): diámetro de broca, profundidad y tornillo según la pared y el taco, y brocas para roscar.
 - [¿Qué lija necesito?](${SITIO}/que-lija-necesito): grano de lija según el trabajo, de la primera pasada a la última.
+- [Garantía de herramientas por marca](${SITIO}/marcas): años, plazo para registrarla y si cubre la batería.
+${MARCAS_HERRAMIENTA.map((m) => `- [¿${m.nombre} es buena marca?](${SITIO}${rutaMarca(m.id)}): ${m.descripcion}`).join("\n")}
 ${AVERIAS.map((a) => `- [${a.h1}](${SITIO}${rutaAveria(a.slug)}): ${a.descripcion}`).join("\n")}
 - [Mi taller](${SITIO}/mi-taller): herramientas que se venden sin batería para cada sistema de baterías.
 - [Calculadora de pintura](${SITIO}/calculadora-pintura): metros, litros y botes para una habitación.

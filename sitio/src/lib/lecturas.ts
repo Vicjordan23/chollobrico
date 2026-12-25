@@ -27,6 +27,7 @@ function indice() {
   titulos.set("/calculadora-tacos", "Calculadora de tacos y tornillos");
   titulos.set("/que-broca-necesito", "¿Qué broca necesito? Taco, tornillo y material");
   titulos.set("/que-lija-necesito", "¿Qué lija necesito? Granos para cada trabajo");
+  titulos.set("/marcas", "Garantía de herramientas por marca");
   titulos.set("/averias", "Averías de herramientas: qué probar primero");
   const piden = new Map<string, string[]>();
   for (const p of piezas) for (const destino of p.lecturas) piden.set(destino, [...(piden.get(destino) ?? []), p.ruta]);
