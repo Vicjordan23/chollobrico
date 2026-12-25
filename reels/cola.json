@@ -192,5 +192,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-pegamento-brico",
+    "desde": "2026-12-29 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-pegamento-brico.mp4",
+    "facebook": "«Tranquilo. Esto lo pega todo» 🧴\n\nEl jarrón, las manos, el duende y el reno.\n\n🌐 Todo para tus chapuzas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-pegamento-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien arregla las cosas con pegamento.\n\nAnimación 3D con voces creadas con IA.\n#pegamento #chapuzas #manualidades #bricolaje #herramientas #humor",
+    "instagram": "«Tranquilo. Esto lo pega todo» 🧴\n\nEl jarrón, las manos, el duende y el reno.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien arregla las cosas con pegamento.\n\nAnimación 3D con voces creadas con IA.\n#pegamento #chapuzas #manualidades #bricolaje #herramientas #humor",
+    "tiktok": "«Tranquilo. Esto lo pega todo» 🧴\n\nEl jarrón, las manos, el duende y el reno.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien arregla las cosas con pegamento.\n\nAnimación 3D con voces creadas con IA.\n#pegamento #chapuzas #manualidades #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🧴 «Esto lo pega todo»\n\nY es verdad: el jarrón, las manos, el duende y el reno.\n\nMándaselo a quien arregla las cosas con pegamento.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%A7%B4%20%C2%ABEsto%20lo%20pega%20todo%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-pegamento-brico"
+        ]
+      ]
+    }
   }
 ]
