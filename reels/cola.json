@@ -255,5 +255,26 @@
       "hablado": "Si el patio siempre se te llena de hojas secas, mira esto.",
       "pantalla": "PATIO LLENO DE HOJAS SECAS"
     }
+  },
+  {
+    "id": "video-lista-brico",
+    "desde": "2026-12-31 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-lista-brico.mp4",
+    "facebook": "«Este año lo arreglo todo» 📝\n\nEs la misma lista del año pasado. Y del anterior.\n\n🌐 Todo para empezar en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-lista-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien lleva años con esa lista.\n\nAnimación 3D con voces creadas con IA.\n#nochevieja #propositos #bricolaje #bricolaje #herramientas #humor",
+    "instagram": "«Este año lo arreglo todo» 📝\n\nEs la misma lista del año pasado. Y del anterior.\n\n🌐 Todo para empezar en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien lleva años con esa lista.\n\nAnimación 3D con voces creadas con IA.\n#nochevieja #propositos #bricolaje #bricolaje #herramientas #humor",
+    "tiktok": "«Este año lo arreglo todo» 📝\n\nEs la misma lista del año pasado. Y del anterior.\n\n🌐 Todo para empezar en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien lleva años con esa lista.\n\nAnimación 3D con voces creadas con IA.\n#nochevieja #propositos #bricolaje #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "📝 «Este año lo arreglo todo»\n\nEs la misma lista del año pasado. Y del anterior.\n\nMándaselo a quien lleva años con esa lista.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%93%9D%20%C2%ABEste%20a%C3%B1o%20lo%20arreglo%20todo%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-lista-brico"
+        ]
+      ]
+    }
   }
 ]
