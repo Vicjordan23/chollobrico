@@ -318,5 +318,26 @@
       "hablado": "¿Por qué mi fregona eléctrica deja pelusas al limpiar?",
       "pantalla": "¿TU FREGONA ELÉCTRICA DEJA PELUSAS?"
     }
+  },
+  {
+    "id": "video-mesa-brico",
+    "desde": "2027-01-02 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-mesa-brico.mp4",
+    "facebook": "«Cojea. Un poquito de aquí» 🪚\n\nY otro poquito. Y otro. Esta noche hay cena japonesa.\n\n🌐 Todo para tus chapuzas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-mesa-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien siempre corta un poquito más.\n\nAnimación 3D con voces creadas con IA.\n#chapuzas #muebles #bricolaje #bricolaje #herramientas #humor",
+    "instagram": "«Cojea. Un poquito de aquí» 🪚\n\nY otro poquito. Y otro. Esta noche hay cena japonesa.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien siempre corta un poquito más.\n\nAnimación 3D con voces creadas con IA.\n#chapuzas #muebles #bricolaje #bricolaje #herramientas #humor",
+    "tiktok": "«Cojea. Un poquito de aquí» 🪚\n\nY otro poquito. Y otro. Esta noche hay cena japonesa.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien siempre corta un poquito más.\n\nAnimación 3D con voces creadas con IA.\n#chapuzas #muebles #bricolaje #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🪚 La mesa cojeaba. Un poquito de aquí, otro de allá…\n\nEsta noche, cena japonesa.\n\nMándaselo a quien siempre corta un poquito más.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%AA%9A%20La%20mesa%20cojeaba.%20Un%20poquito%20de%20aqu%C3%AD%2C%20otro%20de%20all%C3%A1%E2%80%A6"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-mesa-brico"
+        ]
+      ]
+    }
   }
 ]
