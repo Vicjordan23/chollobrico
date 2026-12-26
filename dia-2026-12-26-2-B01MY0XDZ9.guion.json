@@ -1,0 +1,212 @@
+{
+ "titulo": "Kärcher Kit de rodillos universal amarillo | 16,62 €",
+ "estilo": "viral",
+ "marca": "brico",
+ "fecha": "2026-12-26",
+ "sin_telegram": true,
+ "producto": {
+  "asin": "B01MY0XDZ9",
+  "nombre": "Kärcher Kit de rodillos universal amarillo",
+  "corto": "Kärcher Kit de rodillos universal amarillo",
+  "precio": "16,62 €",
+  "fecha_precio": "26/12/2026",
+  "ficha_web": "https://chollobrico.es/chollo/karcher-kit-de-rodillos-universal-amarillo-de-dos-piezas",
+  "campana": "brico-flash-karcher-kit-de-rodillos-universal-amaril",
+  "cierre_titulo": "Lo tienes en",
+  "etiqueta_extra": "#Karcher",
+  "frase": "¿Por qué mi fregona eléctrica deja pelusas al limpiar?"
+ },
+ "resumen": "¿Por qué mi fregona eléctrica deja pelusas al limpiar?\n👉 Kärcher Kit de rodillos universal amarillo: 16,62 € (-38 %)",
+ "fotos_origen": "Fotos de la ficha de Amazon.es B01MY0XDZ9.",
+ "datos": [
+  {
+   "dato": "Precio 16,62 € en Amazon.es",
+   "fuentes": [
+    "https://www.amazon.es/dp/B01MY0XDZ9 (26/12/2026)"
+   ]
+  }
+ ],
+ "voces": {
+  "narra": {
+   "gemini": "Fenrir",
+   "ritmo": 1.0,
+   "rate": "+12%",
+   "edge": "es-ES-AlvaroNeural",
+   "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"
+  }
+ },
+ "musica": [
+  {
+   "estilo": "electronica"
+  },
+  {
+   "linea": "precio",
+   "desde": "Hoy",
+   "estilo": "epica"
+  }
+ ],
+ "cola": 0.5,
+ "lineas": [
+  {
+   "id": "gancho",
+   "voz": "narra",
+   "pausa": 0.1,
+   "texto": "¿Por qué mi fregona eléctrica deja pelusas al limpiar?",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "¿TU FREGONA ELÉCTRICA\nDEJA PELUSAS?",
+      "estilo": "gancho",
+      "chip": "-38 % HOY",
+      "fijo": true,
+      "y": 0.235
+     }
+    }
+   ]
+  },
+  {
+   "id": "l0",
+   "voz": "narra",
+   "texto": "Son dos rodillos de microfibra que absorben sin dejar pelusas.",
+   "planos": [
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "izq",
+     "efecto": "destello",
+     "sonido": "golpe",
+     "rotulo": {
+      "txt": "Absorción sin pelusas",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a04",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "desde": "que#1"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "voz": "narra",
+   "texto": "Lávalos a máquina hasta sesenta grados porque resisten mucho.",
+   "planos": [
+    {
+     "foto": "a03",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "rotulo": {
+      "txt": "Lavado a máquina",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a05",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "sube",
+     "desde": "sesenta#1"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "voz": "narra",
+   "texto": "Hoy, un {38 %|treinta y ocho por ciento} más barato: {16,62 €|dieciséis euros con sesenta y dos}.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "aleja",
+     "rotulo": {
+      "txt": "16,62 €",
+      "estilo": "rebaja",
+      "antes": "26,82 €",
+      "pct": "-38 %",
+      "y": 0.24
+     },
+     "sonido": "caja_registradora"
+    },
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "16,62 €",
+      "estilo": "rebaja",
+      "antes": "26,82 €",
+      "pct": "-38 %",
+      "y": 0.24,
+      "fijo": true
+     },
+     "desde": "barato#1"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "voz": "narra",
+   "texto": "Lo tienes en {chollobrico.es|chollo brico punto es}. Mándaselo a quien tenga Karcher.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "modo": "cierre"
+    }
+   ]
+  }
+ ]
+}
