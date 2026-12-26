@@ -85,7 +85,7 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Deshacer: borrar el flujo.
 
 ## 24/12/2026 - Averías y «¿Qué lija necesito?»
-- `/averias` y 9 páginas (`lib/averias.ts`): batería que no carga (Parkside, Makita, DeWalt, Bosch, Einhell), hidrolimpiadora sin presión (Kärcher, Parkside) y dudas del taladro. Cada luz sale del manual enlazado y vale para ese cargador: no añadir una marca sin su manual.
+- `/averias` y 14 páginas (`lib/averias.ts`): batería que no carga (Parkside, Makita, DeWalt, Bosch, Einhell; desde el 26/12, Milwaukee, Ryobi, Worx, Black+Decker y Metabo), hidrolimpiadora sin presión (Kärcher, Parkside) y dudas del taladro. Cada luz sale del manual enlazado y vale para ese cargador: no añadir una marca sin su manual.
 - `/que-lija-necesito` (`lib/lijas.ts`) y grupo «Lijas» en `buscar.py` (categoría accesorios).
 - Bot «¿me vale?»: Volkswagen ID.4 Pure, 58 kWh útiles (ponía 52), igual que en chollovoltio.
 - Deshacer: revertir el PR.
