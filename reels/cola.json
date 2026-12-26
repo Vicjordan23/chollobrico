@@ -339,5 +339,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-cuadro-brico",
+    "desde": "2027-01-03 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-cuadro-brico.mp4",
+    "facebook": "«Un clavito, y ya está» 🔨\n\nAl final ha quedado un retrato precioso del vecino.\n\n🌐 Todo para tus chapuzas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-cuadro-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien tiene un vecino así de paciente.\n\nAnimación 3D con voces creadas con IA.\n#vecinos #chapuzas #bricolaje #bricolaje #herramientas #humor",
+    "instagram": "«Un clavito, y ya está» 🔨\n\nAl final ha quedado un retrato precioso del vecino.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien tiene un vecino así de paciente.\n\nAnimación 3D con voces creadas con IA.\n#vecinos #chapuzas #bricolaje #bricolaje #herramientas #humor",
+    "tiktok": "«Un clavito, y ya está» 🔨\n\nAl final ha quedado un retrato precioso del vecino.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien tiene un vecino así de paciente.\n\nAnimación 3D con voces creadas con IA.\n#vecinos #chapuzas #bricolaje #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🔨 «Un clavito, y ya está»\n\nEl cuadro no se ha colgado. Pero el vecino queda precioso.\n\nMándaselo a quien tiene un vecino así de paciente.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%94%A8%20%C2%ABUn%20clavito%2C%20y%20ya%20est%C3%A1%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-cuadro-brico"
+        ]
+      ]
+    }
   }
 ]
