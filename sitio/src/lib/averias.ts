@@ -18,6 +18,8 @@ export interface TablaAveria {
 
 export interface Averia {
   slug: string;
+  /** Cuándo se consultaron sus fuentes, si no fue en FECHA_AVERIAS: [para leer, ISO]. */
+  fecha?: [string, string];
   grupo: GrupoAveria;
   icono: string;
   nombre: string;
@@ -181,6 +183,171 @@ export const AVERIAS: Averia[] = [
     ],
     productos: { titulo: "Baterías y cargadores Einhell Power X-Change", plataforma: "einhell-power-x-change" },
     enlaces: [meVale("einhell-power-x-change", "Einhell")],
+  },
+  {
+    slug: "bateria-milwaukee-no-carga",
+    fecha: ["26/12/2026", "2026-12-26"],
+    grupo: "baterias",
+    icono: "🔋",
+    nombre: "Batería Milwaukee",
+    titulo: "Batería Milwaukee no carga: luces del cargador",
+    h1: "La batería Milwaukee no carga: qué dicen las luces del cargador",
+    descripcion: "Rojo fijo, rojo parpadeante rápido o rojo y verde a la vez en los cargadores Milwaukee M12-18 FC, M12-18 C y M12 C4: qué significa cada luz y qué probar.",
+    respuesta: [
+      "Rojo parpadeante rápido: la batería está demasiado caliente o fría. Empezará a cargar sola cuando se temple.",
+      "Rojo y verde alternando: fallo o mal encaje. Comprueba el encaje, reinserta y prueba otra batería.",
+    ],
+    tablas: [
+      { titulo: "Luces del cargador Milwaukee M12-18 FC", nota: "Del manual oficial conjunto del M12-18 FC y el M12-18 AC. Carga con ambiente de 4,4 °C a 40,5 °C.", cabeceras: LUCES, filas: [["Rojo fijo", "Cargando", "Espera"], ["Rojo con parpadeo lento", "En espera de turno", "Espera a que termine la primera batería"], ["Rojo parpadeante rápido", "Batería demasiado caliente o fría", "Déjala a temperatura ambiente; carga al templarse"], ["Verde fijo", "Carga completa", "Sácala"], ["Rojo y verde parpadeando", "Batería dañada, mal encaje o batería mojada", "Comprueba el encaje, saca y reinserta"], ["Ninguna luz", "No está cargando", "Revisa el encaje y reinicia desenchufando 2 minutos"]] },
+      { titulo: "Luces del cargador Milwaukee M12-18 C", nota: "Del manual oficial del M12-18 C. Ambiente de +5 °C a +40 °C y batería de 0 °C a 65 °C.", cabeceras: LUCES, filas: [["Rojo fijo", "Cargando", "Espera"], ["Rojo con parpadeo lento en la segunda batería", "En espera de turno", "Espera a que termine la primera"], ["Rojo parpadeante", "Batería caliente o fría", "Déjala a temperatura ambiente; carga al templarse"], ["Verde fijo", "Carga completa", "Sácala"], ["Rojo y verde alternando", "Mal encaje o fallo", "Saca y reinserta; si sigue, reinicia 2 minutos y, si persiste, servicio Milwaukee"]] },
+      { titulo: "Luces del cargador Milwaukee M12 C4", nota: "Del manual oficial del M12 C4. Ambiente de +5 °C a +40 °C y batería de 0 °C a 60 °C.", cabeceras: LUCES, filas: [["Rojo fijo", "Cargando", "Espera"], ["Rojo con parpadeo lento", "En espera de turno", "Espera o usa el botón de salto"], ["Rojo parpadeante al insertarla", "Batería caliente o fría", "Déjala a temperatura ambiente; carga al templarse"], ["Verde fijo", "Batería cargada", "Sácala"], ["Rojo y verde alternando", "Mal encaje o fallo", "Deja de usarlos y ve a servicio Milwaukee"]] },
+    ],
+    pasos: { titulo: "Qué probar, por orden", lista: ["Compara modelo y luz con su tabla. Si la batería está hinchada, dañada, mojada o con fuga, no la cargues.", "Sácala y vuelve a insertarla hasta el fondo.", "Déjala a temperatura ambiente, en sitio seco y ventilado, y reintenta.", "Revisa que los contactos visibles estén limpios y secos.", OTRO_CARGADOR, "Si persiste el rojo y verde, contacta con un servicio Milwaukee."] },
+    aviso: AVISO_BATERIA,
+    secciones: [{ titulo: "¿Está en garantía?", parrafos: ["La garantía voluntaria de Milwaukee para baterías es de 1 año, ampliable a 2 años (1+1) en las REDLITHIUM idóneas registrándolas en 30 días tras comprarlas a un distribuidor autorizado, para defectos de material o fabricación como usuario final. La reparación o sustitución es gratuita y no reinicia el plazo."] }],
+    preguntas: [
+      { pregunta: "Parpadea el rojo rápido, ¿está muerta?", respuesta: "No: es espera por temperatura y la carga arranca sola cuando la batería se templa." },
+      { pregunta: "¿Y el rojo con parpadeo lento?", respuesta: "Esa batería espera su turno porque otra carga antes; en el M12 C4 el botón de salto cambia el orden." },
+      { pregunta: "Parpadean rojo y verde, ¿qué hago?", respuesta: "Revisa el encaje, reinserta y prueba otra batería compatible. Si se repite, servicio Milwaukee." },
+    ],
+    fuentes: [
+      { texto: "Milwaukee, manual oficial conjunto M12-18 FC/AC", url: "https://dev.milwaukeetool.com.au/on/demandware.static/-/Sites/en_AU/ProductResources/Powertools/Battery%20&%20Chargers/M12-18AC_FC_Product_Manual.pdf" },
+      { texto: "Milwaukee, manual oficial del M12-18 C", url: "http://webservice.ttigroup.eu/local/uploaded/catalog/4100414677-M1218C-EN.pdf" },
+      { texto: "Milwaukee, manual oficial del M12 C4", url: "http://webservice.ttigroup.eu/local/uploaded/catalog/4931414608-M12C4-IN.pdf" },
+      { texto: "Milwaukee, condiciones de garantía en España", url: "https://contact.milwaukeetool.eu/es-es/warranty-conditions" },
+    ],
+    productos: { titulo: "Herramientas Milwaukee", buscar: /milwaukee/i },
+    enlaces: [meVale("milwaukee-m18", "Milwaukee M18")],
+  },
+  {
+    slug: "bateria-ryobi-no-carga",
+    fecha: ["26/12/2026", "2026-12-26"],
+    grupo: "baterias",
+    icono: "🔋",
+    nombre: "Batería Ryobi",
+    titulo: "Batería Ryobi no carga: luces del cargador RC18120",
+    h1: "La batería Ryobi no carga: qué dicen las luces del RC18120",
+    descripcion: "Rojo parpadeante, rojo y verde a la vez o verde fijo en el cargador Ryobi ONE+ RC18120: qué significa cada combinación y qué probar.",
+    respuesta: [
+      "Rojo parpadeante con verde apagado: la batería está caliente, fría o muy descargada. El cargador espera y la carga rápida empieza sola.",
+      "Rojo y verde parpadeando a la vez: batería o cargador defectuoso. Saca la batería, vuelve a insertarla y prueba otra compatible.",
+    ],
+    tablas: [
+      { titulo: "Luces del cargador Ryobi RC18120", nota: "Del manual oficial europeo del RC18120. No apliques esta tabla a otro modelo, ni siquiera al RC18120A.", cabeceras: LUCES, filas: [["Rojo fijo, verde apagado, sin batería", "Cargador enchufado y listo", "Mete la batería"], ["Rojo parpadeante, verde apagado", "Espera: batería caliente, fría o muy descargada", "Déjala templarse; la carga empieza sola"], ["Rojo fijo, verde parpadeante", "Carga rápida en curso", "Espera"], ["Rojo apagado, verde fijo", "Carga completa", "Sácala"], ["Rojo y verde parpadeantes", "Batería o cargador defectuoso", "Reinserta una segunda vez y prueba otra batería"]] },
+    ],
+    pasos: { titulo: "Qué probar, por orden", lista: ["Si la batería está dañada, mojada o con fuga, no la cargues. Si es NiCd, no la cargues en este cargador.", "Comprueba que batería y cargador sean ONE+ 18V; los sistemas 36V y 4V no son intercambiables.", "Déjala templarse en una habitación seca, entre 10 °C y 38 °C, y reintenta. Si viene caliente de trabajar, espera unos 30 minutos.", "Desenchufa, limpia los contactos con un paño limpio y vuelve a encajar la batería hasta que enganche.", "Si marca defectuoso, saca la batería y vuelve a insertarla una segunda vez.", OTRO_CARGADOR, "Si en condiciones normales sigue sin cargar, lleva batería y cargador a un servicio autorizado Ryobi."] },
+    aviso: AVISO_BATERIA,
+    secciones: [{ titulo: "¿Está en garantía?", parrafos: ["Comprando en la tienda oficial española, baterías y cargadores Ryobi tienen 3 años de garantía sin registro. La garantía voluntaria europea estándar es de 24 meses para consumidores, ampliable registrándote en línea en 30 días si el producto es elegible. Aparte, la garantía legal de conformidad en España es de 3 años desde la entrega para productos comprados desde el 1 de enero de 2022, sin registro y reclamando al vendedor, y cubre defectos de material o fabricación existentes en la compra. Guarda la factura para reclamar."] }],
+    preguntas: [
+      { pregunta: "Parpadea el rojo y no carga, ¿está rota?", respuesta: "No necesariamente: es espera por batería caliente, fría o muy descargada. Déjala templarse y la carga rápida empezará sola." },
+      { pregunta: "Parpadean rojo y verde a la vez, ¿qué hago?", respuesta: "Saca la batería y vuelve a insertarla una segunda vez. Si se repite, prueba otra batería compatible para saber si falla la batería o el cargador." },
+      { pregunta: "¿Puedo usar la tabla del RC18120 para mi RC18120A?", respuesta: "No. Son modelos distintos y cada cargador tiene su tabla; busca el manual de tu modelo exacto por su referencia." },
+    ],
+    fuentes: [
+      { texto: "Ryobi, manual oficial europeo del RC18120", url: "https://webservice.ttigroup.eu/catalog/961152722-05-RC18120-UM-EN-v5-print.pdf" },
+      { texto: "Ryobi España, baterías y cargadores ONE+ y garantía de la tienda oficial", url: "https://es.ryobitools.eu/baterias-y-cargadores/baterias-de-18v-y-cargadores-one/" },
+      { texto: "Ryobi, condiciones oficiales europeas de garantía", url: "https://contact.ryobitools.eu/es-es/warranty-conditions" },
+    ],
+    productos: { titulo: "Baterías y cargadores Ryobi ONE+", plataforma: "ryobi-one" },
+    enlaces: [meVale("ryobi-one", "Ryobi ONE+")],
+  },
+  {
+    slug: "bateria-worx-no-carga",
+    fecha: ["26/12/2026", "2026-12-26"],
+    grupo: "baterias",
+    icono: "🔋",
+    nombre: "Batería Worx",
+    titulo: "Batería Worx no carga: luces del cargador WA3880",
+    h1: "La batería Worx no carga: qué dicen las luces del WA3880",
+    descripcion: "Verde parpadeante, rojo parpadeante o rojo fijo en el cargador Worx PowerShare WA3880: qué significa cada luz y qué probar antes de cambiar la batería.",
+    respuesta: [
+      "Verde parpadeante: cargando. Verde fijo: carga completa.",
+      "Rojo parpadeante: protección por temperatura. La carga está en pausa y se reanuda sola cuando la batería se templa.",
+      "Rojo fijo: batería defectuosa. Prueba otra batería para confirmar si el fallo está en la batería o en el cargador.",
+    ],
+    tablas: [
+      { titulo: "Luces del cargador Worx WA3880", nota: "Del manual oficial del WA3880. Carga mejor con el aire entre 18 °C y 24 °C.", cabeceras: LUCES, filas: [["Verde parpadeante", "Cargando, o intento de reparación de unos 30 minutos", "Espera; si pasa a rojo fijo, la batería está muerta"], ["Verde fijo", "Carga completa, con corriente de mantenimiento", "Sácala"], ["Rojo parpadeante", "Protección por temperatura: batería a menos de 0 °C o a más de 45 °C", "Espera a que se temple; se reanuda sola"], ["Rojo fijo", "Batería defectuosa", "Prueba otra batería y lleva la defectuosa a reciclar"]] },
+    ],
+    pasos: { titulo: "Qué probar, por orden", lista: ["Compara la luz con la tabla de tu modelo. Si la batería está dañada, mojada o con fuga, no la cargues.", "Comprueba el enchufe probando otro aparato en la misma toma.", "Desenchufa y vuelve a enchufar el cargador.", "Revisa el encaje: la batería solo entra en una dirección y debe quedar bien asentada.", "Mira los contactos sin meter objetos metálicos; desenchufa antes de limpiar y usa solo un paño seco.", "Si está en rojo parpadeante, lleva batería y cargador a un sitio templado y espera a que pase solo a verde parpadeante.", OTRO_CARGADOR, "Si sigue igual, lleva herramienta, batería y cargador a un servicio técnico autorizado."] },
+    aviso: AVISO_BATERIA,
+    secciones: [{ titulo: "¿Está en garantía?", parrafos: ["La batería PowerShare tiene 3 años de garantía en España. La PowerShare Pro y el cargador también, y suben a 5 si los registras en internet en los 30 días siguientes a la compra. Cubre defectos de materiales o fabricación del comprador original, sin cubrir mal uso, desgaste natural ni uso comercial o en alquiler. Guarda el justificante de compra y el registro para reclamar en el servicio técnico de tu zona."] }],
+    preguntas: [
+      { pregunta: "El verde parpadea mucho rato, ¿está cargando o está mal?", respuesta: "Puede ser las dos cosas: carga en curso o el intento de reparación de unos 30 minutos. Si después pasa a rojo fijo, la batería está muerta." },
+      { pregunta: "Está en rojo parpadeante, ¿desenchufo?", respuesta: "No hace falta: la carga está en pausa por temperatura y arranca sola cuando la batería se templa." },
+      { pregunta: "Rojo fijo nada más ponerla, ¿es la batería?", respuesta: "El manual lo marca como batería defectuosa. Confírmalo con otra batería: si la otra carga, era la batería; si no, revisa el cargador en un servicio autorizado." },
+    ],
+    fuentes: [
+      { texto: "Worx, manual oficial del cargador WA3880", url: "https://storage.onpage.it/49a69da0b45a76ad5b07951a8e39cb8981a3ee01/WA3880_INSTRUCTIONMANUAL.pdf?download=1" },
+      { texto: "Worx España, sistema PowerShare", url: "https://eu.worx.com/es-es/sistema-powershare/" },
+      { texto: "Worx España, declaración de garantía", url: "https://eu.worx.com/es-es/declaracion-de-garantia/" },
+    ],
+    productos: { titulo: "Herramientas Worx", buscar: /worx/i },
+    enlaces: [meVale("worx-20v", "Worx")],
+  },
+  {
+    slug: "bateria-black-decker-no-carga",
+    fecha: ["26/12/2026", "2026-12-26"],
+    grupo: "baterias",
+    icono: "🔋",
+    nombre: "Batería Black+Decker",
+    titulo: "Batería Black+Decker no carga: luces del cargador",
+    h1: "La batería Black+Decker no carga: qué dicen las luces",
+    descripcion: "Indicador parpadeante, fijo o rojo rápido en cargadores Black+Decker de 18V y 36V: qué significa cada luz y qué probar antes de cambiar la batería.",
+    respuesta: [
+      "En el BDC1A de 18V, parpadeante es cargando y fijo es carga completa; si no se enciende, comprueba enchufe, encaje y temperatura.",
+      "En los de 36V con diagnóstico, rojo rápido es batería débil o dañada y rojo alterno es espera por temperatura.",
+    ],
+    tablas: [
+      { titulo: "Luces del cargador Black+Decker BDC1A 18V", nota: "Del manual del BDC1A. No cargar por debajo de 10 °C ni por encima de 40 °C.", cabeceras: LUCES, filas: [["Parpadeante", "Cargando", "Espera"], ["Fija", "Carga completa", "Puedes sacarla o dejarla puesta"], ["Apagada con la batería puesta", "Comprobación, no señal del manual: revisa corriente y encaje", "Comprueba enchufe y encaje y deja que se temple"]] },
+      { titulo: "Luces de cargadores Black+Decker 36V con diagnóstico", nota: "Del manual del GLC3630L. Temperatura recomendada de carga: unos 24 °C.", cabeceras: LUCES, filas: [["Verde parpadeante lento", "Cargando", "Espera"], ["Verde fijo", "Carga completa", "Puedes dejarla puesta"], ["Rojo rápido", "Batería débil o dañada", "Reinsértala y prueba otra batería"], ["Rojo rápido y lento alternando", "Batería demasiado fría o caliente", "Espera a que se temple; arranca sola"]] },
+    ],
+    pasos: { titulo: "Qué probar, por orden", lista: ["Compara la luz con la tabla de tu modelo. Si la batería está dañada, mojada o con fuga, no la cargues.", "Comprueba el enchufe probando otro aparato en la misma toma.", "Revisa el encaje: la batería solo entra en una dirección y debe quedar bien asentada, sin forzar.", "Lleva batería y cargador a un sitio templado, entre 10 °C y 40 °C, y espera a que arranque solo.", "Desenchufa antes de limpiar las rejillas con cepillo suave o paño seco.", OTRO_CARGADOR, "Si sigue igual, lleva herramienta, batería y cargador a un centro de servicio autorizado Black+Decker."] },
+    aviso: AVISO_BATERIA,
+    secciones: [{ titulo: "¿Está en garantía?", parrafos: ["La garantía del fabricante Black+Decker en España cubre herramientas, baterías y cargadores durante 24 meses desde la compra por defectos de materiales o fabricación, con reparación o sustitución sin coste y sin que el plazo se extienda al reparar. Aparte, como consumidor tienes la garantía legal de conformidad mínima de tres años frente al vendedor. Para las herramientas eléctricas listadas hay además extensión de garantía de fabricación a 5 años registrándolas en las 4 semanas tras la compra; esa extensión es de herramientas, no de baterías ni cargadores. Guarda la prueba de compra para reclamar al distribuidor o a un agente de reparación autorizado."] }],
+    preguntas: [
+      { pregunta: "El indicador del BDC1A no se enciende, ¿está roto?", respuesta: "Comprueba primero la toma y el encaje, y deja la batería puesta en un sitio templado: fuera de 10-40 °C el cargador espera y no carga." },
+      { pregunta: "Rojo rápido en el de 36V, ¿es la batería o el cargador?", respuesta: "Vuelve a insertarla y prueba otra batería: si la otra carga, era la batería; si repite la señal, revisa el cargador en un servicio autorizado." },
+      { pregunta: "¿Puedo dejar la batería puesta en el cargador?", respuesta: "Sí: al terminar puede quedar conectada y el cargador completa la carga de vez en cuando. Lo que no conviene es guardarla descargada." },
+    ],
+    fuentes: [
+      { texto: "Black+Decker, manual del cargador BDC1A", url: "https://www.manualslib.es/manual/822686/Black-And-Decker-Bdc1A.html?page=7" },
+      { texto: "Black+Decker, manual GLC3630L, diagnóstico del cargador", url: "https://www.manualslib.es/manual/491081/Blackplusdecker-Glc3630L.html?page=48" },
+      { texto: "Black+Decker España, baterías y cargadores", url: "https://www.blackanddecker.es/productos/accesorios/baterias-cargadores" },
+      { texto: "Black+Decker España, garantía", url: "https://www.blackanddecker.es/soporte/garantia" },
+    ],
+    productos: { titulo: "Baterías y cargadores Black+Decker", plataforma: "black-decker-18v" },
+    enlaces: [meVale("black-decker-18v", "Black+Decker de 18 V")],
+  },
+  {
+    slug: "bateria-metabo-no-carga",
+    fecha: ["26/12/2026", "2026-12-26"],
+    grupo: "baterias",
+    icono: "🔋",
+    nombre: "Batería Metabo",
+    titulo: "Batería Metabo no carga: indicadores del ASC 55",
+    h1: "La batería Metabo no carga: qué dicen los indicadores del ASC 55",
+    descripcion: "Indicador de aviso fijo o parpadeante en el cargador Metabo ASC 55: espera por temperatura, batería defectuosa o mal colocada, y qué probar por orden.",
+    respuesta: [
+      "Aviso fijo: no carga por temperatura. Entre 0 °C y 50 °C de batería la carga empieza sola.",
+      "Aviso parpadeante: batería defectuosa o mal empujada en el asiento. Sácala, empújala hasta el tope y, si repite, retírala.",
+    ],
+    tablas: [
+      { titulo: "Indicadores del cargador Metabo ASC 55", nota: "Del manual del ASC 55. Temperatura ambiente recomendada al cargar: 0 °C a 40 °C.", cabeceras: LUCES, filas: [["Funcionamiento parpadeante", "Cargando", "Espera"], ["Funcionamiento fijo", "Carga terminada, en conservación", "Puedes dejarla puesta"], ["Aviso fijo", "No carga: temperatura excesiva o insuficiente", "Espera a que se temple; arranca sola"], ["Aviso parpadeante", "Batería defectuosa o mal empujada", "Reempújala hasta el tope y, si repite, retírala"]] },
+    ],
+    pasos: { titulo: "Qué probar, por orden", lista: ["Compara los indicadores con la tabla. Como consejo general de seguridad, si la batería está dañada, mojada o con fuga, no la cargues.", "Comprueba que la tensión de red coincide con la placa del cargador y prueba la toma con otro aparato.", "Saca la batería y empújala hasta el tope en el asiento deslizante.", "Deja las rejillas libres, con al menos 5 cm hasta otros objetos, y lleva el conjunto a un sitio entre 0 °C y 40 °C.", "Si el aviso está fijo, espera a que la batería se temple y la carga arranque sola.", OTRO_CARGADOR, "Si el aviso parpadea con la batería bien colocada, retírala de inmediato y lleva batería y cargador al servicio Metabo."] },
+    aviso: AVISO_BATERIA,
+    secciones: [{ titulo: "ASC 290: dos señales más", parrafos: ["En el ASC 290, aviso fijo con el indicador de estado parpadeando es cargador caliente y carga con potencia reducida, y aviso fijo con el estado apagado es cargador demasiado caliente y batería sin cargar. Déjalo enfriar con las rejillas libres."] }, { titulo: "¿Está en garantía?", parrafos: ["Desde enero de 2022, las baterías y cargadores Metabo tienen garantía del fabricante de 3 años desde la venta al usuario final, sin limitación de ciclos de carga, y para reclamar basta presentar la factura de compra. Es independiente de la garantía XXL de las máquinas, que se registra en línea en las cuatro semanas tras la compra. Para reclamar adjunta el recibo de venta original con la fecha; en la garantía XXL, además, el certificado XXL y el aparato identificable por su número de serie. Tus derechos legales como consumidor quedan intactos."] }],
+    preguntas: [
+      { pregunta: "El aviso está fijo y no carga, ¿está roto?", respuesta: "Normalmente es temperatura: entre 0 °C y 50 °C de batería la carga empieza sola. Llévalo a un sitio templado y espera." },
+      { pregunta: "El aviso parpadea, ¿qué hago?", respuesta: "Saca la batería y empújala hasta el tope. Si repite con la batería bien colocada, el manual la marca defectuosa: retírala y acude al servicio Metabo." },
+      { pregunta: "¿Puedo dejar la batería en el cargador?", respuesta: "Sí: al terminar pasa a carga de conservación con el indicador fijo y la batería queda lista para usar." },
+    ],
+    fuentes: [
+      { texto: "Metabo, manual del cargador ASC 55", url: "https://www.manualslib.mx/manual/793304/Metabo-Asc-55-Se.html?page=8" },
+      { texto: "Metabo, condiciones generales de garantía", url: "https://portal.metabo-service.com/fileadmin/user_upload/bedingungen/ES-es_Metabo_Condiciones_generales_de_garant%C3%ADa_2022.pdf" },
+    ],
+    productos: { titulo: "Herramientas Metabo", buscar: /metabo/i },
+    enlaces: [meVale("metabo-18v", "Metabo de 18 V")],
   },
   {
     slug: "hidrolimpiadora-karcher-sin-presion",

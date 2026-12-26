@@ -42,8 +42,8 @@ export default async function PaginaAveria({ params }: PageProps<"/averias/[slug
           description: a.descripcion,
           inLanguage: "es-ES",
           image: `${SITIO}/og.jpg`,
-          datePublished: FECHA_AVERIAS_ISO,
-          dateModified: FECHA_AVERIAS_ISO,
+          datePublished: a.fecha?.[1] ?? FECHA_AVERIAS_ISO,
+          dateModified: a.fecha?.[1] ?? FECHA_AVERIAS_ISO,
           mainEntityOfPage: url,
           author: { "@type": "Organization", name: "Chollobrico", url: SITIO },
           publisher: { "@type": "Organization", name: "Chollobrico", url: SITIO },
@@ -113,7 +113,7 @@ export default async function PaginaAveria({ params }: PageProps<"/averias/[slug
       <AvisoTelegram pos="averias-detalle" />
 
       <p className="ancho-texto text-sm text-texto-suave">
-        Fuentes, consultadas el {FECHA_AVERIAS}:{" "}
+        Fuentes, consultadas el {a.fecha?.[0] ?? FECHA_AVERIAS}:{" "}
         {a.fuentes.map((f, i) => (
           <span key={f.url}>
             {i > 0 && " · "}
