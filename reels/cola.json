@@ -360,5 +360,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-prestar-brico",
+    "desde": "2027-01-04 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-prestar-brico.mp4",
+    "facebook": "«¿Me dejas el taladro? Mañana te lo devuelvo» 🛠️\n\nMañana. Ya. Y el sofá, ¿qué?\n\n🌐 Todo para tus chapuzas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-prestar-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien te debe un taladro.\n\nAnimación 3D con voces creadas con IA.\n#vecinos #taladro #bricolaje #bricolaje #herramientas #humor",
+    "instagram": "«¿Me dejas el taladro? Mañana te lo devuelvo» 🛠️\n\nMañana. Ya. Y el sofá, ¿qué?\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien te debe un taladro.\n\nAnimación 3D con voces creadas con IA.\n#vecinos #taladro #bricolaje #bricolaje #herramientas #humor",
+    "tiktok": "«¿Me dejas el taladro? Mañana te lo devuelvo» 🛠️\n\nMañana. Ya. Y el sofá, ¿qué?\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien te debe un taladro.\n\nAnimación 3D con voces creadas con IA.\n#vecinos #taladro #bricolaje #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🛠️ «¿Me dejas el taladro? Mañana te lo devuelvo»\n\nEmpezó por el taladro. Mira cómo acabó el salón.\n\nMándaselo a quien te debe un taladro.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%9B%A0%EF%B8%8F%20%C2%AB%C2%BFMe%20dejas%20el%20taladro%3F%20Ma%C3%B1ana%20te%20lo%20devuelvo%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-prestar-brico"
+        ]
+      ]
+    }
   }
 ]
