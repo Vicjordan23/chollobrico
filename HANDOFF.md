@@ -110,3 +110,7 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Tres páginas nuevas en `/averias` (`sitio/src/lib/averias.ts`), preparadas por los agentes de Muse de Vic y revisadas aquí.
 - Contrastado en su fuente: manual del cargador Kärcher BC DUAL 18 V, garantía de Festool España y temperaturas del manual Skil 3281. El manual del Festool SCA 8 no abre desde aquí: lo comprobaron los agentes.
 - Deshacer: revertir el PR.
+
+## 27/12/2026 - Copia de las páginas en Cloudflare para no agotar la CPU
+- El plan gratis corta a los 10 ms de CPU y algunas visitas recibían el error 1102 (503), también en páginas fijas. `cache-paginas.mjs` guarda un día cada página ya generada en el centro de datos de Cloudflare, atada a la versión desplegada (`VERSION` en `wrangler.jsonc`): con cada despliegue se empieza de cero. No entran panel, api ni navegación interna. Una respuesta que sale de la copia lleva `x-copia: si`.
+- Deshacer: revertir el PR.
