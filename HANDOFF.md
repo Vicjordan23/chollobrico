@@ -104,3 +104,9 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Enlazadas desde la portada, el menú, el sitemap y llms.txt. Repasar las garantías cada pocos meses.
 - `/mejores/mejores-brocas,` llevaba una coma en la dirección y daba 404; ahora es `/mejores/mejores-brocas`.
 - Deshacer: revertir el PR.
+
+## 27/12/2026 - Baterías Festool, Kärcher y Skil que no cargan
+
+- Tres páginas nuevas en `/averias` (`sitio/src/lib/averias.ts`), preparadas por los agentes de Muse de Vic y revisadas aquí.
+- Contrastado en su fuente: manual del cargador Kärcher BC DUAL 18 V, garantía de Festool España y temperaturas del manual Skil 3281. El manual del Festool SCA 8 no abre desde aquí: lo comprobaron los agentes.
+- Deshacer: revertir el PR.

@@ -553,6 +553,356 @@ export const AVERIAS: Averia[] = [
     productos: { titulo: "Juegos de brocas", buscar: /(juego|set|estuche).{0,25}brocas/i },
     enlaces: [{ ruta: "/que-broca-necesito", texto: "¿Qué broca necesito?" }, { ruta: "/guias/mejor-juego-de-brocas", texto: "Qué juego de brocas comprar" }],
   },
+  {
+    descripcion: "LED rojo fijo o parpadeando en un cargador Festool SCA 8: temperatura fuera de límite o error general, qué probar y garantía de batería de 36 meses.",
+    fecha: [
+      "26/12/2026",
+      "2026-12-26"
+    ],
+    fuentes: [
+      {
+        texto: "Manual Festool SCA 8, indicador de estado de carga",
+        url: "https://www.libble.eu/festool-sca-8/online-manual-996798/?page=0016"
+      },
+      {
+        texto: "Festool España, condiciones garantía all-inclusive 2026",
+        url: "https://www.festool.es/-/media/tts/fcp/festool/legal/wai/2026/festool_wai_es-es_20260101.pdf"
+      }
+    ],
+    grupo: "baterias",
+    h1: "Batería Festool no carga: qué dice el LED del SCA 8",
+    icono: "🔋",
+    nombre: "Batería Festool no carga",
+    preguntas: [
+      {
+        pregunta: "¿Qué significa el LED rojo fijo en el SCA 8?",
+        respuesta: "Temperatura de la batería fuera del valor límite permitido. Al alcanzar la temperatura permitida, el cargador conmuta automáticamente al modo de carga."
+      },
+      {
+        pregunta: "¿Y el LED rojo parpadeando?",
+        respuesta: "Error general, por ejemplo sin contacto, cortocircuito o batería defectuosa. Revisa contacto y conexiones limpias y, si persiste, pide servicio."
+      },
+      {
+        pregunta: "¿Verde fijo significa carga completa en el SCA 8?",
+        respuesta: "Significa READY, carga mayor del 80 % y lista para usar, pero la batería sigue cargándose hasta el 100 %."
+      },
+      {
+        pregunta: "¿La batería Festool tiene 36 meses de garantía?",
+        respuesta: "Las condiciones all-inclusive de Festool España incluyen baterías de iones de litio y cargadores, con 36 meses desde el tique original y sin registro por separado, adjuntando prueba de compra."
+      }
+    ],
+    productos: {
+      buscar: /festool bateria 18v/i,
+      titulo: "Baterías Festool 18 V"
+    },
+    respuesta: [
+      "Si tu batería Festool no carga en un SCA 8, mira el LED: rojo fijo es temperatura fuera del valor límite permitido y, al alcanzar la temperatura permitida, el cargador conmuta automáticamente al modo de carga. Rojo parpadeando es error general, por ejemplo sin contacto, cortocircuito o batería defectuosa.",
+      "Esta tabla es solo del SCA 8. No la mezcles con otros cargadores Festool, porque los umbrales y luces pueden variar por modelo."
+    ],
+    secciones: [
+      {
+        parrafos: [
+          "Con rojo fijo no hay que forzar nada: la temperatura de la batería está fuera del valor límite permitido. Déjala en un sitio templado y, en cuanto alcance la temperatura permitida, el SCA 8 conmuta automáticamente al modo de carga.",
+          "El SCA 8 tiene ventilador para refrigerar la batería BP 18 Li-AS. Mantén descubiertas sus ranuras de ventilación y limpios los puntos de conexión del cargador, como pide su manual.",
+          "Que el cargador se caliente en ciclos de carga continuos o consecutivos no indica por sí solo un fallo técnico, según ese manual."
+        ],
+        titulo: "Rojo fijo: espera a que temple"
+      },
+      {
+        parrafos: [
+          "El parpadeo rojo es indicador de error general: el manual pone como ejemplos que no exista contacto, cortocircuito o batería defectuosa. Saca la batería, revisa que entra bien y que los puntos de conexión están limpios, y vuelve a introducirla.",
+          "Si otra batería compatible carga bien en el mismo SCA 8, la sospechosa es la primera. Si ninguna carga y el rojo parpadea, lleva cargador y batería a servicio. No uses baterías no originales ni cargadores de otros fabricantes para salir del paso."
+        ],
+        titulo: "Rojo parpadeando: contacto o batería"
+      },
+      {
+        parrafos: [
+          "Las condiciones all-inclusive de Festool España se aplican también a paquetes de baterías de iones de litio y cargadores. El periodo de garantía es de 36 meses desde la fecha del tique de compra original.",
+          "Baterías y cargadores no requieren registro por separado: hay que adjuntar la prueba de compra original para hacer valer las condiciones. Guarda la factura."
+        ],
+        titulo: "Garantía de la batería en España"
+      }
+    ],
+    slug: "bateria-festool-no-carga",
+    tablas: [
+      {
+        cabeceras: [
+          "LED",
+          "Significado en el SCA 8",
+          "Qué hacer"
+        ],
+        filas: [
+          [
+            "Amarillo fijo",
+            "Cargador listo para su uso",
+            "Introduce la batería"
+          ],
+          [
+            "Verde parpadeando",
+            "La batería se está cargando",
+            "Espera"
+          ],
+          [
+            "Verde fijo READY",
+            "Carga mayor del 80 % y sigue hasta el 100 %",
+            "Puedes usarla o esperar al completo"
+          ],
+          [
+            "Rojo parpadeando",
+            "Error general: sin contacto, cortocircuito, batería defectuosa, etc.",
+            "Revisa contacto y conexiones; si persiste, servicio"
+          ],
+          [
+            "Rojo fijo",
+            "Temperatura fuera del valor límite permitido",
+            "Templa la batería; conmuta solo a carga"
+          ]
+        ],
+        titulo: "LED del cargador Festool SCA 8"
+      }
+    ],
+    titulo: "Batería Festool no carga: LED del SCA 8"
+  },
+  {
+    descripcion: "Pantalla apagada, símbolo de temperatura o piloto apagado en una Kärcher Battery Power 18 V: qué esperar, qué templar y cuándo dejar de usarla.",
+    fecha: [
+      "26/12/2026",
+      "2026-12-26"
+    ],
+    fuentes: [
+      {
+        texto: "Manual oficial Kärcher BC DUAL 18 V 2,5 A",
+        url: "https://s1.kaercher-media.com/documents/manuals/html/BTA-5896010-000-01/ES.html"
+      },
+      {
+        texto: "Kärcher España, plataforma Battery Power",
+        url: "https://www.kaercher.com/es/plataforma-baterias-home-garden.html"
+      },
+      {
+        texto: "Kärcher, modo de almacenamiento Battery Power",
+        url: "https://www.kaercher.com/co/inside-kaercher/sustainability/que-hace-que-nuestros-productos-sean-sostenibles.html"
+      },
+      {
+        texto: "Kärcher España, preguntas frecuentes y garantía",
+        url: "https://www.kaercher.com/es/servicios/faqs.html"
+      }
+    ],
+    grupo: "baterias",
+    h1: "Batería Kärcher no carga: qué dicen la pantalla y el piloto",
+    icono: "🔋",
+    nombre: "Batería Kärcher no carga",
+    preguntas: [
+      {
+        pregunta: "¿Cuánto espero si la pantalla está apagada?",
+        respuesta: "2 minutos desde que empieza la carga. Si entonces muestra el tiempo restante, puede usarse con normalidad; si sigue apagada, el manual la da por defectuosa."
+      },
+      {
+        pregunta: "¿Qué significa el símbolo de temperatura?",
+        respuesta: "Que la temperatura de la batería es demasiado baja o elevada. Llévala a un sitio templado y espera: la carga comienza automáticamente al volver al rango normal."
+      },
+      {
+        pregunta: "¿Y si el piloto del cargador está apagado?",
+        respuesta: "En el manual BC DUAL 18 V, no cargar con el indicador apagado señala el cargador como defectuoso. Si los pilotos se apagan durante la carga, puede ser sobrecalentamiento con fallo del ventilador interno: déjalo enfriar y, si persiste, sustitúyelo."
+      },
+      {
+        pregunta: "¿Por qué se queda en el 70 % guardada?",
+        respuesta: "Por el modo de almacenamiento automático: por encima del 70 % y más de 21 días sin uso, baja parcialmente al 70 %. Al cargarla debería volver a subir."
+      }
+    ],
+    productos: {
+      buscar: /karcher bateria/i,
+      titulo: "Baterías Kärcher Battery Power"
+    },
+    respuesta: [
+      "Si tu batería Kärcher Battery Power no carga, mira la pantalla de la batería y el piloto del cargador. Con símbolo de temperatura, llévala a un sitio templado y espera: la carga arranca sola al volver a su rango normal.",
+      "Si la pantalla sigue apagada tras 2 minutos en el cargador, el manual del cargador BC DUAL 18 V dice que la batería está defectuosa: desconéctala, no la uses más y deséchala según la normativa. Si el piloto del cargador está apagado y no carga, ese manual señala el cargador como defectuoso."
+    ],
+    secciones: [
+      {
+        parrafos: [
+          "Comprueba que batería y cargador son del mismo voltaje: el manual advierte de cargar solo baterías del sistema Battery Power o Battery Power+ y con el mismo tipo de voltaje, 18 V o 36 V. La información de voltaje está en el equipo, en la batería y en la placa de características.",
+          "Revisa contactos de carga: el manual pide comprobar su suciedad en intervalos regulares y limpiarlos si están sucios, además de limpiar la rejilla de ventilación si hace falta. No metas en el cargador una batería mojada o sucia, ni uses un cargador mojado o sucio.",
+          "Una batería muy descargada puede tardar en mostrar algo: la pantalla enseña el tiempo restante en cuanto se ha cargado lo suficiente. Por eso la espera de 2 minutos importa antes de decidir."
+        ],
+        titulo: "Antes de darla por muerta"
+      },
+      {
+        parrafos: [
+          "Con el símbolo de temperatura no fuerces nada: lleva la batería a un entorno con temperaturas moderadas y espera a que vuelva al rango normal; el proceso de carga comienza automáticamente.",
+          "Si marca alrededor del 70 % tras semanas guardada, puede ser el modo de almacenamiento automático de las Battery Power: Kärcher explica que si se guarda por encima del 70 % y no se usa durante más de 21 días, se descarga parcialmente hasta el 70 % para cuidar las celdas. Eso no es que no cargue: al ponerla a cargar debería subir.",
+          "La pantalla LCD muestra en el cargador cuánto tiempo queda para cargarse, hasta el minuto exacto, según Kärcher. Si ese tiempo no aparece tras la espera, vuelve a la tabla."
+        ],
+        titulo: "Temperatura y almacenamiento"
+      },
+      {
+        parrafos: [
+          "El manual del cargador dice que en cada país se aplican las condiciones de garantía de la compañía distribuidora autorizada, que los fallos de fabricación o material se subsanan gratis dentro del plazo de garantía y que hay que contactar con el distribuidor o el servicio posventa autorizado presentando la factura de compra.",
+          "Kärcher España indica en sus preguntas frecuentes una garantía de dos años contra fallos de fabricación o del material para sus equipos, con contacto con un servicio técnico oficial y justificante de compra. No lo tomes como un plazo específico distinto para la batería sola: confirma tu caso con el servicio oficial y tu factura."
+        ],
+        titulo: "Garantía: qué se puede afirmar"
+      }
+    ],
+    slug: "bateria-karcher-no-carga",
+    tablas: [
+      {
+        cabeceras: [
+          "Lo que ves",
+          "Qué pasa",
+          "Qué hacer"
+        ],
+        filas: [
+          [
+            "Piloto verde parpadeando",
+            "Está cargando; la pantalla indica el tiempo restante",
+            "Espera"
+          ],
+          [
+            "Pantalla al 100 % y piloto verde fijo",
+            "Carga completa",
+            "Retírala; desenchufa el cargador"
+          ],
+          [
+            "Pantalla sin nada al empezar",
+            "Capacidad agotada o muy baja",
+            "Espera 2 minutos a que muestre el tiempo restante"
+          ],
+          [
+            "Pantalla apagada tras 2 minutos",
+            "Batería defectuosa según el manual",
+            "Desconéctala, no la uses y deséchala según la normativa"
+          ],
+          [
+            "Símbolo de temperatura",
+            "Temperatura demasiado baja o elevada",
+            "Sitio templado; la carga comienza automáticamente"
+          ],
+          [
+            "Piloto del cargador apagado y no carga",
+            "Cargador defectuoso según el manual",
+            "Sustituye el cargador o pide servicio"
+          ],
+          [
+            "Pilotos se apagan durante la carga",
+            "Cargador sobrecalentado y ventilador interno fallado",
+            "Déjalo enfriar; si persiste, sustitúyelo"
+          ]
+        ],
+        titulo: "Pantalla y piloto según el manual oficial BC DUAL 18 V"
+      }
+    ],
+    titulo: "Batería Kärcher no carga: pantalla y piloto"
+  },
+  {
+    descripcion: "Batería Skil PWRCORE 20 europea que no carga: cargador y batería correctos, temperatura de carga de 4 a 40 °C y garantía fuera de EE. UU. y Canadá.",
+    fecha: [
+      "26/12/2026",
+      "2026-12-26"
+    ],
+    fuentes: [
+      {
+        texto: "Manual Skil 3281 PWRCORE 20 europeo, accesorios y temperaturas",
+        url: "https://www.manualslib.mx/manual/847525/Skil-3281.html?page=37"
+      },
+      {
+        texto: "Skil, garantía limitada EE. UU. y Canadá y otros países",
+        url: "https://www.skil.com/es/pages/garantia"
+      }
+    ],
+    grupo: "baterias",
+    h1: "Batería Skil no carga: comprobaciones PWRCORE 20",
+    icono: "🔋",
+    nombre: "Batería Skil no carga",
+    preguntas: [
+      {
+        pregunta: "¿A qué temperatura puede cargar una Skil PWRCORE 20 europea?",
+        respuesta: "En el manual europeo de la 3281, la temperatura ambiente permitida durante la carga es de 4 a 40 °C. Mira tu manual concreto si tu modelo es otro."
+      },
+      {
+        pregunta: "¿Sirven las luces de un manual Skil antiguo?",
+        respuesta: "No para diagnosticar una PWRCORE 20 europea si el manual es de otro modelo. Usa el manual de tu cargador y tu herramienta."
+      },
+      {
+        pregunta: "¿La garantía de batería es de 2 años en España?",
+        respuesta: "Los 2 años de baterías y cargadores de la página de Skil son para Estados Unidos y Canadá. Para otros países, Skil remite al distribuidor local o importador."
+      },
+      {
+        pregunta: "¿Cómo sé si falla la batería o el cargador?",
+        respuesta: "Prueba otra batería compatible en el mismo cargador, o tu batería en otro cargador compatible especificado. Lo que falle en ambas pruebas es lo que hay que llevar a servicio."
+      }
+    ],
+    productos: {
+      buscar: /skil pwrcore 20 bateria/i,
+      titulo: "Baterías Skil PWRCORE 20"
+    },
+    respuesta: [
+      "Si tu batería Skil PWRCORE 20 europea no carga, comprueba primero que batería y cargador son los de esa herramienta y que estás cargando entre 4 y 40 °C. El manual europeo de una herramienta PWRCORE 20, la 3281, indica batería SKIL BR1*31 y cargador SKIL CR1*31, y temperatura ambiente permitida durante la carga de 4 a 40 °C.",
+      "No te guíes por las luces de manuales antiguos de otros modelos: pueden no corresponder a tu cargador. Si con el cargador correcto y a temperatura templada sigue sin cargar, separa batería y cargador probando con otro conjunto compatible si lo tienes, y si no, pide servicio con el justificante de compra."
+    ],
+    secciones: [
+      {
+        parrafos: [
+          "Recarga solo con el cargador especificado por el fabricante: un cargador adecuado para un tipo de batería puede crear riesgo de incendio con otro. Esa advertencia aparece en los manuales PWRCORE 20 y es la primera criba cuando una batería no acepta carga.",
+          "Mira los códigos de tu batería y tu cargador y compáralos con el manual de tu herramienta concreta, no con el de un modelo antiguo. En la 3281 europea son BR1*31 y CR1*31; en otra herramienta PWRCORE 20 pueden variar, así que manda tu manual.",
+          "Si tienes otra batería compatible que sí carga en ese cargador, el problema está en la primera batería. Si ninguna carga, sospecha del cargador o de la toma. Esa separación evita cambiar la pieza equivocada."
+        ],
+        titulo: "Cargador y batería correctos"
+      },
+      {
+        parrafos: [
+          "El rango de carga del manual europeo citado es de 4 a 40 °C. No lo confundas con rangos de manuales antiguos ni con el rango de uso o almacenamiento, que en ese manual es de -20 a +50 °C.",
+          "Si la batería viene de un garaje frío o de trabajar al sol, déjala templarse en interior y vuelve a intentarlo dentro del rango de carga. Sigue las instrucciones de carga y no cargues fuera del rango especificado en tu manual.",
+          "Guarda herramienta, cargador y batería donde no se superen los 50 °C, como indica ese manual."
+        ],
+        titulo: "Temperatura: el rango correcto"
+      },
+      {
+        parrafos: [
+          "La página de garantía de Skil que da 2 años para baterías y cargadores es la garantía limitada para Estados Unidos y Canadá, para el comprador original allí. Ese plazo no vale para España.",
+          "Esa misma página dice que para cobertura en otros países hay que contactar al distribuidor local o importador de Skil. En España, pregunta a tu distribuidor o importador con el justificante de compra y los códigos de batería y cargador."
+        ],
+        titulo: "Garantía en España"
+      }
+    ],
+    slug: "bateria-skil-no-carga",
+    tablas: [
+      {
+        cabeceras: [
+          "Comprobación",
+          "Qué debe cumplirse",
+          "Si no se cumple"
+        ],
+        filas: [
+          [
+            "Batería",
+            "SKIL BR1*31 para la herramienta 3281",
+            "No la fuerces en otro cargador"
+          ],
+          [
+            "Cargador",
+            "SKIL CR1*31 para la herramienta 3281",
+            "Usa el cargador especificado"
+          ],
+          [
+            "Temperatura al cargar",
+            "4 a 40 °C",
+            "Templa batería y cargador y reintenta"
+          ],
+          [
+            "Temperatura de uso",
+            "-20 a +50 °C según ese manual",
+            "Deja de usarla fuera de rango"
+          ],
+          [
+            "Almacenamiento",
+            "-20 a +50 °C según ese manual",
+            "Guárdala en sitio templado y seco"
+          ]
+        ],
+        titulo: "Comprobaciones según el manual europeo PWRCORE 20"
+      }
+    ],
+    titulo: "Batería Skil no carga: PWRCORE 20 europeo"
+  },
 ];
 
 export const AVERIA_POR_SLUG = new Map(AVERIAS.map((a) => [a.slug, a]));
