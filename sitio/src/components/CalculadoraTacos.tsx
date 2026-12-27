@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { useState } from "react";
 import { formatoEuros } from "@/core";
 import { CAJA, Campo, numero, Opciones, Resultado } from "@/components/CamposObra";

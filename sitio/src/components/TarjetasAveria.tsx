@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { rutaAveria, type Averia } from "@/lib/averias";
 
 export function TarjetasAveria({ lista }: { lista: Averia[] }) {

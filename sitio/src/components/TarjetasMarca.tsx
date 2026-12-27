@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Enlace";
 import { rutaMarca, type MarcaHerramienta } from "@/lib/marcas-herramientas";
 
 export function TarjetasMarca({ lista }: { lista: MarcaHerramienta[] }) {
