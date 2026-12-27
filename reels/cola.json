@@ -423,5 +423,26 @@
       "hablado": "Deja de raspar el parabrisas helado, retira la nieve soplando aire.",
       "pantalla": "DEJA DE RASPAR PARABRISAS HELADOS"
     }
+  },
+  {
+    "id": "video-gota-brico",
+    "desde": "2027-01-06 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-gota-brico.mp4",
+    "facebook": "—Jefe, el grifo gotea.\n—Eso es una tuerca 🔧\n\nYa no gotea.\n\n🌐 Todo para tus chapuzas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-gota-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien arregla los grifos en casa.\n\nAnimación 3D con voces creadas con IA.\n#fontaneria #grifo #bricolaje #bricolaje #herramientas #humor",
+    "instagram": "—Jefe, el grifo gotea.\n—Eso es una tuerca 🔧\n\nYa no gotea.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien arregla los grifos en casa.\n\nAnimación 3D con voces creadas con IA.\n#fontaneria #grifo #bricolaje #bricolaje #herramientas #humor",
+    "tiktok": "—Jefe, el grifo gotea.\n—Eso es una tuerca 🔧\n\nYa no gotea.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien arregla los grifos en casa.\n\nAnimación 3D con voces creadas con IA.\n#fontaneria #grifo #bricolaje #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🔧 «Eso es una tuerca»\n\nUn cuarto de vuelta después, el grifo ya no gotea. El pavo pasa en una olla.\n\nMándaselo a quien arregla los grifos en casa.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%94%A7%20%C2%ABEso%20es%20una%20tuerca%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-gota-brico"
+        ]
+      ]
+    }
   }
 ]
