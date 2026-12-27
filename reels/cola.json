@@ -381,5 +381,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-celo-brico",
+    "desde": "2027-01-05 10:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-celo-brico.mp4",
+    "facebook": "«¿Dónde empieza el celo?» 🎁\n\nLo difícil no era envolver. Era encontrar la punta. Y saber parar.\n\n🌐 Todo para tus chapuzas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-celo-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien envuelve regalos así.\n\nAnimación 3D con voces creadas con IA.\n#envolverregalos #celo #manualidades #bricolaje #herramientas #humor",
+    "instagram": "«¿Dónde empieza el celo?» 🎁\n\nLo difícil no era envolver. Era encontrar la punta. Y saber parar.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien envuelve regalos así.\n\nAnimación 3D con voces creadas con IA.\n#envolverregalos #celo #manualidades #bricolaje #herramientas #humor",
+    "tiktok": "«¿Dónde empieza el celo?» 🎁\n\nLo difícil no era envolver. Era encontrar la punta. Y saber parar.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien envuelve regalos así.\n\nAnimación 3D con voces creadas con IA.\n#envolverregalos #celo #manualidades #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🎁 «¿Dónde empieza el celo?»\n\nCuando por fin lo ha encontrado, no ha sabido parar.\n\nMándaselo a quien envuelve regalos así.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%8E%81%20%C2%AB%C2%BFD%C3%B3nde%20empieza%20el%20celo%3F%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-celo-brico"
+        ]
+      ]
+    }
   }
 ]
