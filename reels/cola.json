@@ -507,5 +507,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-muse-chollobrico-2026-12-28",
+    "desde": "2026-12-28 12:33",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-muse-chollobrico-2026-12-28.mp4",
+    "facebook": "Montar un mueble en cinco minutos. Con gato, en cinco horas.\n\nFalta un tornillo. Mira quién lo tiene.\n\n🌐 Herramientas rebajadas y averías explicadas: https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-muse-chollobrico-2026-12-28\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien tiene un gato así.\n\nAnimación 3D y voces creadas con IA.\n#gato #muebles #bricolaje #humor",
+    "instagram": "Montar un mueble en cinco minutos. Con gato, en cinco horas.\n\nFalta un tornillo. Mira quién lo tiene.\n\n🌐 Herramientas rebajadas y averías explicadas: chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien tiene un gato así.\n\nAnimación 3D y voces creadas con IA.\n#gato #muebles #bricolaje #humor",
+    "tiktok": "Montar un mueble en cinco minutos. Con gato, en cinco horas.\n\nFalta un tornillo. Mira quién lo tiene.\n\n🌐 Herramientas rebajadas y averías explicadas: chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien tiene un gato así.\n\nAnimación 3D y voces creadas con IA.\n#gato #muebles #bricolaje #humor",
+    "telegram": {
+      "texto": "Montar un mueble en cinco minutos. Con gato, en cinco horas.\n\nFalta un tornillo. Mira quién lo tiene.\n\nMándaselo a quien tiene un gato así.\n\nAnimación 3D y voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=Montar%20un%20mueble%20en%20cinco%20minutos.%20Con%20gato%2C%20en%20cinco%20horas."
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-muse-chollobrico-2026-12-28"
+        ]
+      ]
+    }
   }
 ]
