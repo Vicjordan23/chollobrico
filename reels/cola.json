@@ -528,5 +528,26 @@
         ]
       ]
     }
+  },
+  {
+    "id": "video-muse-chollobrico-2026-12-29",
+    "desde": "2026-12-29 20:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-muse-chollobrico-2026-12-29.mp4",
+    "facebook": "El taladro nunca falla. La batería, siempre.\n\nMenos mal que en esta casa el que manda sabe dónde está.\n\n🌐 Herramientas rebajadas y averías explicadas: https://chollobrico.es/averias?utm_source=facebook&utm_medium=reel&utm_campaign=video-muse-chollobrico-2026-12-29\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien nunca encuentra la batería.\n\nAnimación 3D y voces creadas con IA.\n#gato #taladro #bricolaje #humor",
+    "instagram": "El taladro nunca falla. La batería, siempre.\n\nMenos mal que en esta casa el que manda sabe dónde está.\n\n🌐 Herramientas rebajadas y averías explicadas: chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien nunca encuentra la batería.\n\nAnimación 3D y voces creadas con IA.\n#gato #taladro #bricolaje #humor",
+    "tiktok": "El taladro nunca falla. La batería, siempre.\n\nMenos mal que en esta casa el que manda sabe dónde está.\n\n🌐 Herramientas rebajadas y averías explicadas: chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien nunca encuentra la batería.\n\nAnimación 3D y voces creadas con IA.\n#gato #taladro #bricolaje #humor",
+    "telegram": {
+      "texto": "El taladro nunca falla. La batería, siempre.\n\nMenos mal que en esta casa el que manda sabe dónde está.\n\nMándaselo a quien nunca encuentra la batería.\n\nAnimación 3D y voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=El%20taladro%20nunca%20falla.%20La%20bater%C3%ADa%2C%20siempre."
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/averias?utm_source=telegram&utm_medium=reel&utm_campaign=video-muse-chollobrico-2026-12-29"
+        ]
+      ]
+    }
   }
 ]
