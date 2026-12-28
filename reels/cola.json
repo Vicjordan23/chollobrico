@@ -465,5 +465,47 @@
       "hablado": "Si montas los muebles a mano, mira esto.",
       "pantalla": "¿MONTAS MUEBLES A MANO?"
     }
+  },
+  {
+    "id": "video-tornillo-brico",
+    "desde": "2026-12-29 18:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-tornillo-brico.mp4",
+    "facebook": "«Voy a por un tornillo. Cinco minutos» 🔩\n\nHa vuelto con nueve cajas. ¿Y el tornillo?\n\n🌐 Todo para tus chapuzas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-tornillo-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien solo iba a por un tornillo.\n\nAnimación 3D con voces creadas con IA.\n#ferreteria #tornillo #bricolaje #bricolaje #herramientas #humor",
+    "instagram": "«Voy a por un tornillo. Cinco minutos» 🔩\n\nHa vuelto con nueve cajas. ¿Y el tornillo?\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien solo iba a por un tornillo.\n\nAnimación 3D con voces creadas con IA.\n#ferreteria #tornillo #bricolaje #bricolaje #herramientas #humor",
+    "tiktok": "«Voy a por un tornillo. Cinco minutos» 🔩\n\nHa vuelto con nueve cajas. ¿Y el tornillo?\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien solo iba a por un tornillo.\n\nAnimación 3D con voces creadas con IA.\n#ferreteria #tornillo #bricolaje #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🔩 «Voy a por un tornillo. Cinco minutos»\n\nHa vuelto cinco horas después, con la tienda entera. Menos el tornillo.\n\nMándaselo a quien solo iba a por un tornillo.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%94%A9%20%C2%ABVoy%20a%20por%20un%20tornillo.%20Cinco%20minutos%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-tornillo-brico"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "video-corta-brico",
+    "desde": "2026-12-30 18:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-corta-brico.mp4",
+    "facebook": "«La he cortado otra vez, y sigue corta» 🪚\n\nAl final ha encontrado la solución.\n\n🌐 Todo para tus chapuzas en https://chollobrico.es/?utm_source=facebook&utm_medium=reel&utm_campaign=video-corta-brico\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien mide a ojo.\n\nAnimación 3D con voces creadas con IA.\n#carpinteria #sierra #bricolaje #bricolaje #herramientas #humor",
+    "instagram": "«La he cortado otra vez, y sigue corta» 🪚\n\nAl final ha encontrado la solución.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien mide a ojo.\n\nAnimación 3D con voces creadas con IA.\n#carpinteria #sierra #bricolaje #bricolaje #herramientas #humor",
+    "tiktok": "«La he cortado otra vez, y sigue corta» 🪚\n\nAl final ha encontrado la solución.\n\n🌐 Todo para tus chapuzas en chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien mide a ojo.\n\nAnimación 3D con voces creadas con IA.\n#carpinteria #sierra #bricolaje #bricolaje #herramientas #humor",
+    "telegram": {
+      "texto": "🪚 «La he cortado otra vez, y sigue corta»\n\nMide dos veces y corta una, decía. La balda no ha llegado, pero la estantería se ha adaptado.\n\nMándaselo a quien mide a ojo.\n\nAnimación 3D con voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=%F0%9F%AA%9A%20%C2%ABLa%20he%20cortado%20otra%20vez%2C%20y%20sigue%20corta%C2%BB"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/?utm_source=telegram&utm_medium=reel&utm_campaign=video-corta-brico"
+        ]
+      ]
+    }
   }
 ]
