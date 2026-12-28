@@ -396,5 +396,89 @@
     "version": "bosch-professional-18v",
     "busqueda": "atornillador electrico bosch",
     "publicar": "2026-12-25"
+  },
+  {
+    "slug": "atornillador-de-impacto-parkside-x20v-guia",
+    "titulo": "Atornillador de impacto Parkside X20V: guía de compra",
+    "h1": "Atornillador de impacto Parkside X20V: PABSP 20 Li y PASSP 20-Li C4",
+    "descripcion": "Guía de compra de atornillador de impacto Parkside X20V: compara el PABSP 20 Li y el paquete PASSP 20-Li C4 Performance según sus fichas.",
+    "resumen": "Diferencias entre el destornillador inalámbrico PABSP 20 Li y el atornillador de impacto PASSP 20-Li C4 de Parkside Performance X20V.",
+    "intro": [
+      "Si buscas un atornillador de impacto Parkside o un atornillador eléctrico dentro de la gama Parkside X20V Performance, conviene distinguir qué ofrece cada modelo. Aquí comparamos el destornillador inalámbrico PABSP 20 Li y el paquete con atornillador de impacto PASSP 20-Li C4.",
+      "En corto: si buscas perforar y atornillar con 60 Nm, 21 niveles de par y ya tienes baterías, encaja el PABSP 20 Li; si necesitas un atornillador de impacto con giro y percusión en un kit con batería inteligente de 4Ah y cargador de 4,5 A, te conviene el paquete PASSP 20-Li C4."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 29 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "destornillador-inalambrico-parkside-performance-pabsp-20-li-x20v",
+        "headnmore-paquete-parkside-performance-atornillador-de-impacto-con"
+      ],
+      "nombres": [
+        "Parkside PABSP 20 Li",
+        "Parkside PASSP 20-Li C4"
+      ],
+      "filas": [
+        [
+          "Función y par",
+          "Perforación y atornillado; 60 Nm y 21 niveles de par seleccionables",
+          "Atornillador de impacto; 3 niveles de par con indicador LED (par en Nm no consta)"
+        ],
+        [
+          "Velocidad y control",
+          "Transmisión de 2 velocidades, velocidad regulable y parada rápida",
+          "Velocidad de giro/percusión controlable por botón y marcha derecha/izquierda"
+        ],
+        [
+          "Motor",
+          "Motor sin escobillas",
+          "Motor sin escobillas (Brushless Motor)"
+        ],
+        [
+          "Batería y cargador",
+          "Sin batería ni cargador (solo maletín de transporte)",
+          "Batería inteligente de 4Ah, cargador de 4,5 A con apagado automático y maletín"
+        ],
+        [
+          "Equipamiento extra",
+          "Luz LED y cambio rápido sin herramientas entre perforar y atornillar",
+          "Softgrip, clip para cinturón, llavero abrebotellas y control por app PARKSIDE"
+        ],
+        [
+          "Para quién",
+          "Quien ya usa baterías Parkside X20V y quiere cambiar rápido entre perforación y atornillado con 60 Nm",
+          "Quien busca un paquete listo para usar con batería de 4Ah, cargador y función de percusión"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Revisa si ya tienes baterías Parkside X20V: el PABSP 20 Li viene sin batería ni cargador, mientras que el paquete PASSP 20-Li C4 incluye batería inteligente de 4Ah y cargador de 4,5 A.",
+      "Elige según la tarea: el PABSP 20 Li añade ajuste de perforación y cambio rápido sin herramientas, y el PASSP 20-Li C4 ofrece giro y percusión como atornillador de impacto.",
+      "Valora el ajuste de fuerza: el PABSP 20 Li detalla 60 Nm y 21 niveles de par, frente a los 3 niveles de par con indicador LED del PASSP 20-Li C4.",
+      "Ten en cuenta el control inteligente: con baterías PARKSIDE-Smart X 20 V PAPS, el PASSP 20-Li C4 permite configuración individual y monitoreo de datos desde la aplicación PARKSIDE."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más atornilladores e impacto para Parkside X20V",
+        "version": "parkside-x20v",
+        "categoria": "atornilladores"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué diferencia hay entre el atornillador de impacto PASSP 20-Li C4 y el PABSP 20 Li?",
+        "respuesta": "El PABSP 20 Li es un destornillador inalámbrico con ajuste de perforación adicional, 2 velocidades, parada rápida, 60 Nm y 21 niveles de par. El PASSP 20-Li C4 es un atornillador de impacto con velocidad de giro/percusión controlable y 3 niveles de par con indicador LED."
+      },
+      {
+        "pregunta": "¿Son compatibles estos modelos con otras baterías Parkside X20V?",
+        "respuesta": "Sí, ambos pertenecen a la plataforma Parkside X20V. La ficha del PASSP 20-Li C4 indica además que es compatible con todas las baterías de la serie PARKSIDE X 20 V Team."
+      },
+      {
+        "pregunta": "¿Qué incluye el paquete del atornillador eléctrico Parkside PASSP 20-Li C4?",
+        "respuesta": "Incluye el atornillador de impacto PASSP 20-Li C4, una batería inteligente de 4Ah, un cargador de 4,5 A con apagado automático e indicador LED, maletín de almacenamiento, clip para cinturón y un llavero abrebotellas HEADNMORE."
+      }
+    ],
+    "version": "parkside-x20v",
+    "busqueda": "atornillador de impacto parkside",
+    "publicar": "2026-12-29"
   }
 ]
