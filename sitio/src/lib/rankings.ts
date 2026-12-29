@@ -164,16 +164,23 @@ const TIPOS: Tipo[] = [
   },
 ];
 
+/** «amoladoras» y «sierras» son femeninas: «Las mejores…», «una amoladora», «todas». */
+const FEMENINOS = new Set<IdCategoria>(["amoladoras", "sierras", "lijadoras", "multiherramientas", "baterias", "cajas"]);
+const esFem = (t: Tipo) => FEMENINOS.has(t.id);
+/** «brocas, discos y accesorios» concuerda con la primera palabra. */
+const pluralFem = (t: Tipo) => esFem(t) || t.id === "accesorios";
+const losMejores = (t: Tipo) => (pluralFem(t) ? "Las mejores" : "Los mejores");
+
 function general(t: Tipo): Ranking {
   return {
     slug: `mejores-${t.plural.split(" ")[0]!.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zA-Z]/g, "").toLowerCase()}`,
-    titulo: `Los mejores ${t.plural}`,
-    h1: `Los mejores ${t.plural}`,
+    titulo: `${losMejores(t)} ${t.plural}`,
+    h1: `${losMejores(t)} ${t.plural}`,
     descripcion: `Comparamos ${t.plural} de Amazon.es con el precio de hoy, lo que anuncia cada ficha y cuál elegir según tu caso.`,
-    resumen: `Los ${t.plural} con mejor precio hoy.`,
+    resumen: `${pluralFem(t) ? "Las" : "Los"} ${t.plural} con mejor precio hoy.`,
     grupo: t.grupo,
     filtro: { categoria: t.id },
-    respuesta: `Antes de comprar ${t.singular === "kit" ? "un" : "un"} ${t.singular}, mira la plataforma de batería y qué incluye: suele ser mejor comprar «solo cuerpo» si ya tienes baterías.`,
+    respuesta: `Antes de comprar ${esFem(t) ? "una" : "un"} ${t.singular}, mira la plataforma de batería y qué incluye: suele ser mejor comprar «solo cuerpo» si ya tienes baterías.`,
     intro: [t.intro],
     datos: t.datos,
     pros: t.pros,
@@ -187,14 +194,14 @@ function porPlataforma(t: Tipo, m: { id: IdModelo; nombre: string }): Ranking {
   return {
     slug: `mejores-${t.id}-${m.id}`,
     publicar: "2026-12-30",
-    titulo: `Los mejores ${t.plural} ${m.nombre}`,
-    h1: `Los mejores ${t.plural} ${m.nombre}`,
+    titulo: `${losMejores(t)} ${t.plural} ${m.nombre}`,
+    h1: `${losMejores(t)} ${t.plural} ${m.nombre}`,
     descripcion: `${t.plural[0]!.toUpperCase()}${t.plural.slice(1)} ${m.nombre} en Amazon.es con el precio de hoy y qué mirar antes de comprar.`,
     resumen: `${t.plural[0]!.toUpperCase()}${t.plural.slice(1)} de ${m.nombre}.`,
     grupo: "Por plataforma",
     filtro: { categoria: t.id, modelo: m.id, soloModelo: true },
     respuesta: `Si ya tienes baterías ${m.nombre}, busca la versión «solo cuerpo»: la misma máquina sale bastante más barata sin batería ni cargador.`,
-    intro: [t.intro, `Aquí solo entran ${t.plural} de la plataforma ${m.nombre}, así que todas funcionan con tus baterías.`],
+    intro: [t.intro, `Aquí solo entran ${t.plural} de la plataforma ${m.nombre}, así que ${esFem(t) ? "todas" : "todos"} funcionan con tus baterías.`],
     datos: t.datos,
     pros: t.pros,
     queMirar: t.mirar,

@@ -8,7 +8,7 @@ import { Migas } from "@/components/Migas";
 import { Rejilla } from "@/components/Rejilla";
 import { chollosSoloDeModelo, formatoFecha, primeros, resumen, TEXTO_REVISION, ULTIMA_REVISION } from "@/datos/chollos";
 import { A_MEDIDA, CONSEJOS_CATEGORIA, HUBS } from "@/lib/contenido";
-import { acortar, metaPagina } from "@/lib/seo";
+import { metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
 
 export const dynamicParams = false;
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: PageProps<"/modelo/[modelo]/[
   const { hub, cat, lista } = r;
   return metaPagina({
     titulo: `${cat.nombre} ${hub.nombre}: ${lista.length} opciones y precios`,
-    descripcion: acortar(`${cat.nombre} ${hub.nombre} desde ${formatoEuros(resumen(lista).minimo)}: ${lista.length} opciones con el precio de Amazon.es revisado cada día. ${CONSEJOS_CATEGORIA[cat.id]}`, 158),
+    descripcion: `${cat.nombre} ${hub.nombre} desde ${formatoEuros(resumen(lista).minimo)}: ${lista.length} opciones con el precio de Amazon.es revisado cada día. ${CONSEJOS_CATEGORIA[cat.id]}`,
     ruta: `/modelo/${hub.modelo}/${cat.id}`,
   });
 }

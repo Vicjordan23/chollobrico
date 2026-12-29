@@ -1,3 +1,4 @@
+import { AVERIAS, rutaAveria } from "@/lib/averias";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CATEGORIAS, jsonLdColeccion, nombreCategoria, type IdCategoria } from "@/core";
@@ -68,8 +69,29 @@ const TEXTOS_SEO: Partial<Record<IdCategoria, [titulo: string, descripcion: stri
   niveles: ["Niveles láser en oferta: autonivelantes y 360 grados", "niveles láser autonivelantes de línea cruzada y de 360 grados"],
   compresores: ["Compresores de aire en oferta: portátiles y de taller", "compresores portátiles para ruedas, compresores con depósito y clavadoras"],
   jardin: ["Hidrolimpiadoras, sopladores y jardín en oferta", "hidrolimpiadoras Kärcher, sopladores, cortasetos y podadoras de batería"],
+  otros: ["Más herramientas y accesorios de taller en oferta", "útiles, recambios y máquinas que no entran en otra sección"],
   manuales: ["Herramientas de mano en oferta: llaves, alicates y más", "llaves, vasos, alicates, destornilladores y formones"],
 };
+
+/** Dudas y averías que tocan a cada categoría, para que esas páginas reciban enlaces. */
+const AVERIAS_DE: Partial<Record<IdCategoria, RegExp>> = {
+  taladros: /taladr|broca|martillo|pladur/,
+  atornilladores: /tornillo|apriete/,
+  amoladoras: /amoladora/,
+  sierras: /sierra/,
+  multiherramientas: /starlock/,
+  baterias: /bateria/,
+  cargadores: /no-carga|cargador/,
+  aspiradores: /aspirador/,
+  compresores: /compresor/,
+  jardin: /hidrolimpiadora/,
+};
+
+function dudasDe(id: IdCategoria): { ruta: string; texto: string }[] {
+  const lijas = id === "lijadoras" ? [{ ruta: "/que-lija-necesito", texto: "¿Qué lija necesito?" }] : [];
+  const re = AVERIAS_DE[id];
+  return [...lijas, ...(re ? AVERIAS.filter((a) => re.test(a.slug)).map((a) => ({ ruta: rutaAveria(a.slug), texto: a.nombre })) : [])];
+}
 
 // Solo existen las rutas generadas en el build; el resto da 404.
 export const dynamicParams = false;
@@ -95,6 +117,7 @@ export default async function PaginaCategoria({ params }: PageProps<"/categoria/
   const id = valida((await params).categoria);
   if (!id) notFound();
   const lista = chollosDeCategoria(id);
+  const dudas = dudasDe(id);
   const guias = guiasDeCategoria(id);
   const comparativas = comparativasDeCategoria(id);
   return (
@@ -144,6 +167,19 @@ export default async function PaginaCategoria({ params }: PageProps<"/categoria/
                 {" · "}
                 <Link href={r.ruta} className="font-medium text-verde-boton hover:underline">
                   {r.titulo}
+                </Link>
+              </span>
+            ))}
+          </p>
+        )}
+        {dudas.length > 0 && (
+          <p className="ancho-texto text-texto-suave">
+            Si algo falla o tienes dudas:{" "}
+            {dudas.map((d, i) => (
+              <span key={d.ruta}>
+                {i > 0 && " · "}
+                <Link href={d.ruta} className="font-medium text-verde-boton hover:underline">
+                  {d.texto}
                 </Link>
               </span>
             ))}

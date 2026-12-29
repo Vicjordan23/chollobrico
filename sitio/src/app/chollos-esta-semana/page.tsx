@@ -26,7 +26,7 @@ const MAX_DTO = MAS_DESCUENTO[0] ? ahorroDe(MAS_DESCUENTO[0]) : 0;
 
 export const metadata: Metadata = metaPagina({
   titulo: `Chollos de herramientas esta semana: con más descuento (${formatoFecha(ULTIMA_REVISION)})`,
-  descripcion: `Las herramientas con más descuento esta semana y los de menos de 20 €, con el precio de Amazon.es. Precios revisados el ${formatoFecha(ULTIMA_REVISION)}.`,
+  descripcion: `Las herramientas con más descuento esta semana y las de menos de 20 €, con el precio de Amazon.es. Precios revisados el ${formatoFecha(ULTIMA_REVISION)}.`,
   ruta: "/chollos-esta-semana",
 });
 

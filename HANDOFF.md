@@ -10,6 +10,15 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Hasta el lanzamiento la web NO se indexa (`NEXT_PUBLIC_INDEXAR=si` en Cloudflare para activarlo).
 - Pendiente: textos de guías y comparativas propios (ahora solo hay rankings generados y los artículos automáticos de Gemini), fotos de plataformas, hubs escritos a mano.
 
+## 29/12/2026 - Títulos y descripciones para Google (pedido de Vic)
+
+- Fichas: el título es el nombre del producto entero, sin precio (`lib/titulo-ficha.ts`). El precio sigue en la descripción.
+- `metaPagina` ya no deja títulos de más de 60 caracteres ni descripciones cortadas con «…». Títulos cortos a mano: `lib/titulos-seo.ts` (el H1 no cambia).
+- `datos/rutas-con-datos.json`: páginas que Google ya enseñaba el 29/12. Conservan su título de antes.
+- Cada ficha enlaza la página de su accesorio y modelo (`/modelo/<modelo>/<categoría>`).
+- «Las mejores amoladoras», no «Los mejores» (`FEMENINOS` en `lib/rankings.ts`). Las categorías enlazan sus averías y dudas.
+- Medir hacia el 26/1/2027 en Search Console. Deshacer: revertir el PR.
+
 ## 23/12/2026 - Recuadro de Amazon Business (pedido de Vic)
 
 - `AvisoEmpresa.tsx`, en los kits y las calculadoras de obra: enlace `amazon.es/descubreab` con nuestra etiqueta, rótulo «Publicidad» y aviso de afiliado. No poner el importe del bonus ni ofrecer nada a cambio de registrarse. Los clics se guardan como `amazon-business`.
