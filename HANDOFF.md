@@ -119,3 +119,9 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Cada página vista hacía entre 50 y 75 peticiones: Next pedía por adelantado los datos de todos los enlaces visibles. Los enlaces usan ahora `components/Enlace.tsx`, que solo los pide al pulsar. No importar `next/link` directamente.
 - El registro de Cloudflare guarda una de cada 20 visitas (`head_sampling_rate` en `wrangler.jsonc`): con todas se agotaba el cupo gratis del día. No afecta a las visitas ni a las estadísticas del panel.
 - Deshacer: revertir el PR.
+
+## 29/12/2026 - Todas las fichas abiertas a Google y /favicon.ico
+
+- Decisión de vic: las fichas de producto dejan de llevar `noindex` y entran todas en el sitemap (`TODAS_ABIERTAS` en `datos/textos.ts`). La puerta de calidad de antes se llama ahora `fichaConTexto` y solo ordena las fotos de las guías.
+- `/favicon.ico` daba 404: ahora está en `public/`.
+- Medir hacia el 26/1: páginas indexadas y «Rastreada, actualmente sin indexar». Si bajan las guías, poner `TODAS_ABIERTAS` en `false`.
