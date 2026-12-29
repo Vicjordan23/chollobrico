@@ -1,7 +1,7 @@
 """Lectura puntual (no se fusiona): vistas de cada reel de la página de Facebook y de su Instagram. Solo peticiones GET."""
 import json, os, urllib.parse, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
-T = os.environ["FB_PAGE_TOKEN"]; A = "https://graph.facebook.com/v21.0/"
+T = os.environ["FB_PAGE_TOKEN"].strip(); A = "https://graph.facebook.com/v21.0/"
 def g(url):
     try:
         return json.load(urllib.request.urlopen(url, timeout=40))
@@ -20,6 +20,7 @@ def v(i, m, r):
     d = g(u(f"{i}/{r}", metric=m))
     return {x["name"]: x["values"][0]["value"] for x in d.get("data", []) if x.get("values")} or d.get("error")
 me = g(u("me", fields="id,name,instagram_business_account"))
+if "id" not in me: print("ERR", me)
 fb = todas(u(f"{me['id']}/video_reels", fields="id,created_time,description,length", limit=50))
 ig = todas(u(f"{me['instagram_business_account']['id']}/media", fields="id,timestamp,caption,media_product_type,permalink,like_count", limit=50)) if me.get("instagram_business_account") else []
 ig = [x for x in ig if x.get("media_product_type") == "REELS"]
