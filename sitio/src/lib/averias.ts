@@ -1,5 +1,6 @@
 import type { PreguntaFrecuente } from "@/core";
 import { CHOLLOS, primeros, type CholloOficial } from "@/datos/chollos";
+import { AVERIAS_NUEVAS } from "@/lib/averias-nuevas";
 import { COMPATIBLE_POR_ID } from "@/lib/compatibles";
 
 /**
@@ -7,7 +8,7 @@ import { COMPATIBLE_POR_ID } from "@/lib/compatibles";
  * enlazado en `fuentes`, del modelo que se dice en la página: otro cargador de la misma marca puede usar otras luces.
  * Lo que no está en un manual no se afirma. No se explica cómo abrir una batería ni un cargador: es peligroso.
  */
-export type GrupoAveria = "baterias" | "agua" | "taladros";
+export type GrupoAveria = "baterias" | "agua" | "taladros" | "maquinas" | "como";
 
 export interface TablaAveria {
   titulo: string;
@@ -903,15 +904,18 @@ export const AVERIAS: Averia[] = [
     ],
     titulo: "Batería Skil no carga: PWRCORE 20 europeo"
   },
+  ...AVERIAS_NUEVAS,
 ];
 
 export const AVERIA_POR_SLUG = new Map(AVERIAS.map((a) => [a.slug, a]));
 export const rutaAveria = (slug: string) => `/averias/${slug}`;
 
 export const GRUPOS_AVERIA: { id: GrupoAveria; icono: string; titulo: string; color: string }[] = [
-  { id: "baterias", icono: "🔋", titulo: "La batería no carga", color: "#1f4e79" },
+  { id: "baterias", icono: "🔋", titulo: "Baterías y cargadores", color: "#1f4e79" },
   { id: "agua", icono: "💦", titulo: "La hidrolimpiadora falla", color: "#0f6b63" },
-  { id: "taladros", icono: "🔨", titulo: "Dudas del taladro", color: "#8a4b08" },
+  { id: "taladros", icono: "🔨", titulo: "El taladro y sus brocas", color: "#8a4b08" },
+  { id: "maquinas", icono: "🛠️", titulo: "Otras máquinas que fallan", color: "#7a2e2e" },
+  { id: "como", icono: "📐", titulo: "Cómo se hace", color: "#4a3f7a" },
 ];
 
 export function productosDe(a: Averia, cuantos = 6): CholloOficial[] {

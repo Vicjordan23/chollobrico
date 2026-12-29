@@ -10,7 +10,7 @@ import { metaPagina } from "@/lib/seo";
 import { SITIO } from "@/lib/sitio";
 
 const RUTA = "/averias";
-const DESCRIPCION = "La batería no carga, la hidrolimpiadora no tiene presión o no sabes qué es ese símbolo: qué significa y qué probar antes de comprar otra.";
+const DESCRIPCION = "La batería no carga, el taladro no gira, el compresor no coge aire o el tornillo no sale: qué significa y qué probar antes de comprar otra.";
 
 export const metadata: Metadata = metaPagina({ titulo: "Averías de herramientas: qué probar primero", descripcion: DESCRIPCION, ruta: RUTA });
 
@@ -21,7 +21,7 @@ export default function PaginaAverias() {
       <JsonLd datos={jsonLdColeccion({ url: `${SITIO}${RUTA}`, nombre: "Averías de herramientas", descripcion: DESCRIPCION, elementos: AVERIAS.map((a) => ({ nombre: a.h1, url: `${SITIO}${rutaAveria(a.slug)}` })) })} />
       <section className="flex ancho-texto flex-col gap-3">
         <h1 className="text-2xl font-semibold sm:text-3xl">¿Tu herramienta falla? Prueba esto antes de comprar otra</h1>
-        <p className="text-texto-suave">Qué significa cada luz del cargador, por qué no hay presión y para qué es cada símbolo. Sale de los manuales de cada marca, enlazados al final de cada página.</p>
+        <p className="text-texto-suave">Qué significa cada luz, por qué se para la máquina y cómo hacer los trabajos que más se atascan. Sale de manuales y fichas técnicas, enlazados al final de cada página.</p>
       </section>
       {GRUPOS_AVERIA.map((g) => (
         <Seccion key={g.id} id={g.id} icono={g.icono} titulo={g.titulo} color={g.color}>
