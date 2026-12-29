@@ -480,5 +480,89 @@
     "version": "parkside-x20v",
     "busqueda": "atornillador de impacto parkside",
     "publicar": "2026-12-29"
+  },
+  {
+    "slug": "atornillador-de-impacto-einhell-power-x-change-guia",
+    "titulo": "Atornillador de impacto Einhell Power X-Change: guía de compra",
+    "h1": "Atornillador de impacto Einhell Power X-Change: TE-CI 18/1 Li y IMPAXXO 18/450",
+    "descripcion": "Guía de compra de atornillador de impacto Einhell Power X-Change: compara el TE-CI 18/1 Li-Solo y el IMPAXXO 18/450 según sus fichas.",
+    "resumen": "Diferencias entre el atornillador de impacto Einhell TE-CI 18/1 Li-Solo y el Einhell Professional IMPAXXO 18/450 de la familia Power X-Change.",
+    "intro": [
+      "Si buscas un atornillador de impacto Einhell o una llave de impacto de 18 V dentro del sistema Einhell Power X-Change, conviene fijarse en el tipo de acoplamiento y el par que declara cada modelo. Aquí comparamos el atornillador de impulsos TE-CI 18/1 Li-Solo y el atornillador de impacto Professional IMPAXXO 18/450.",
+      "En corto: si buscas un atornillador eléctrico con acoplamiento hexagonal, 140 Nm de par, luz LED y clip para el cinturón, encaja el TE-CI 18/1 Li-Solo; si necesitas motor sin escobillas, 450 Nm de par con cuadradillo exterior y juego de llaves de vaso para tareas como el cambio de neumático, te conviene el IMPAXXO 18/450."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 30 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "einhell-atornillador-de-impacto-con-bateria-te-ci-18",
+        "einhell-professional-atornillador-de-impacto-con-bateria-impaxxo-18"
+      ],
+      "nombres": [
+        "Einhell TE-CI 18/1 Li-Solo",
+        "Einhell IMPAXXO 18/450"
+      ],
+      "filas": [
+        [
+          "Par y niveles",
+          "140 Nm de momento de torsión; niveles de potencia no constan",
+          "450 Nm de par (800 Nm par de ruptura); 3 niveles de velocidad y par"
+        ],
+        [
+          "Acoplamiento y accesorios",
+          "Acoplamiento hexagonal",
+          "Cuadradillo exterior, adaptador de bits y juego de llaves de vaso"
+        ],
+        [
+          "Motor y velocidad",
+          "0 – 2300 min de revoluciones; tipo de motor no consta",
+          "Motor sin escobillas (Brushless); velocidad en rpm no consta"
+        ],
+        [
+          "Funciones y extras",
+          "Luz LED y clip para el cinturón",
+          "Función de parada rápida y giro a derecha e izquierda"
+        ],
+        [
+          "Batería y plataforma",
+          "Einhell Power X-Change (18 V, ión de litio); sin batería ni cargador",
+          "Einhell Power X-Change (18 V); sin batería (cargador no consta)"
+        ],
+        [
+          "Para quién",
+          "Quien ya usa baterías Power X-Change 18 V y busca un atornillador de impulsos hexagonal de 140 Nm",
+          "Quien necesita hasta 450 Nm con motor sin escobillas, 3 niveles de potencia y cuadradillo exterior para cambio de neumático"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Revisa el acoplamiento que necesitas: el TE-CI 18/1 Li-Solo lleva acoplamiento hexagonal, mientras que el IMPAXXO 18/450 monta cuadradillo exterior e incluye adaptador de bits y juego de llaves de vaso.",
+      "Ajusta la fuerza a la tarea: el TE-CI 18/1 Li-Solo ofrece 140 Nm de momento de torsión, frente a los 450 Nm (y 800 Nm de par de ruptura) del IMPAXXO 18/450.",
+      "Ten en cuenta el control de potencia: el IMPAXXO 18/450 permite elegir entre 3 niveles (desde el nivel 1 sensible hasta el nivel 3 para cambio de neumático), dato que no consta en el TE-CI 18/1 Li-Solo.",
+      "Comprueba las baterías antes de comprar: ambos pertenecen a Einhell Power X-Change de 18 V y se venden sin batería (el TE-CI 18/1 Li-Solo especifica además sin cargador)."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más atornilladores e impacto para Einhell Power X-Change",
+        "version": "einhell-power-x-change",
+        "categoria": "atornilladores"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué diferencia hay entre el atornillador de impacto Einhell TE-CI 18/1 Li-Solo y el IMPAXXO 18/450?",
+        "respuesta": "El TE-CI 18/1 Li-Solo es un atornillador de impulsos de 140 Nm con acoplamiento hexagonal, luz LED, clip para el cinturón y de 0 – 2300 min de revoluciones. El IMPAXXO 18/450 es un modelo sin escobillas de 450 Nm (800 Nm de par de ruptura), 3 niveles de potencia, parada rápida, giro a derecha e izquierda, cuadradillo exterior, adaptador de bits y juego de llaves de vaso."
+      },
+      {
+        "pregunta": "¿Cuál sirve como llave de impacto Einhell para cambio de neumático?",
+        "respuesta": "Según su ficha, el Einhell Professional IMPAXXO 18/450 incluye cuadradillo exterior, juego de llaves de vaso y 3 niveles de potencia en los que el nivel 3 aporta la fuerza necesaria para el cambio de neumático."
+      },
+      {
+        "pregunta": "¿Estos modelos de atornillador de impacto Einhell 18V incluyen batería Power X-Change?",
+        "respuesta": "No. Ambos funcionan con baterías de 18 V de la plataforma Einhell Power X-Change y se indican sin batería; además, la ficha del TE-CI 18/1 Li-Solo señala expresamente que viene sin batería ni cargador."
+      }
+    ],
+    "version": "einhell-power-x-change",
+    "busqueda": "atornillador de impacto einhell",
+    "publicar": "2026-12-30"
   }
 ]
