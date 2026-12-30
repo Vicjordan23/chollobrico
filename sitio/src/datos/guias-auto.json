@@ -564,5 +564,198 @@
     "version": "einhell-power-x-change",
     "busqueda": "atornillador de impacto einhell",
     "publicar": "2026-12-30"
+  },
+  {
+    "slug": "mejores-taladros-percutores-makita-18v-lxt",
+    "titulo": "Los 4 mejores taladros percutores Makita 18V LXT",
+    "h1": "Taladro percutor Makita 18V LXT: comparativa de 4 modelos",
+    "descripcion": "Compara 4 taladros percutores y martillos para batería Makita 18V LXT: modos, mandril SDS o estándar y capacidades según sus fichas técnicas.",
+    "resumen": "Comparativa de 4 taladros y martillos compatibles con la plataforma de batería Makita 18V LXT.",
+    "intro": [
+      "Si buscas un taladro percutor Makita o un martillo a batería dentro del ecosistema Makita 18V LXT, conviene revisar con detalle el anclaje del portabrocas, los modos de perforación y las capacidades que declara cada fabricante. En esta comparativa analizamos cuatro opciones compatibles con baterías de 18 V de esta gama para ayudarte a elegir.",
+      "En corto: para perforar en obra y mampostería con sistema SDS Plus tienes el martillo rotativo Makita DHR202ZKX6 con 3 modos y maletín con brocas, o la alternativa Liropau con 2,2 julios y motor sin escobillas. Si buscas un taladro percutor más compacto para taller, el modelo percutor de 198 mm rinde hasta 38 mm en madera, mientras que el Makita DDF489Z destaca en perforación y atornillado con motor sin escobillas y 21 ajustes de torsión."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 31 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "liropau-martillo-perforador-a-bateria-compatible-con-makita-18v",
+        "makita-taladro-percutor-18v-li-ion-diametro-38-madera",
+        "makita-dhr202zkx6-lxt-taladro-de-martillo-rotativo-sds-de",
+        "makita-ddf489z-18v-li-ion-lxt"
+      ],
+      "nombres": [
+        "Martillo Liropau 18V",
+        "Taladro percutor Makita 18V",
+        "Makita DHR202ZKX6 LXT",
+        "Makita DDF489Z LXT"
+      ],
+      "filas": [
+        [
+          "Tipo y mandril",
+          "Martillo rotativo con mandril SDS Plus",
+          "Taladro percutor; tipo de mandril no consta",
+          "Taladro de martillo rotativo con mandril SDS+ de 20 mm de un solo toque",
+          "Taladro sin escobillas con mandril de 13 mm"
+        ],
+        [
+          "Modos y ajustes",
+          "2 modos de trabajo ajustables; hasta 1.400 rpm y 4.200 bpm",
+          "Control mecánico de 2 velocidades con disparador variable; modos no constan",
+          "3 modos: solo rotación, martillado con rotación o solo martillado",
+          "21 ajustes de torsión; velocidades y modos no constan"
+        ],
+        [
+          "Capacidad y fuerza",
+          "2,2 julios de energía de impacto; para concreto, metal y piedra",
+          "Diámetro de 38 mm en madera",
+          "SDS+ de 20 mm; perforación 2 veces más rápida con RPM y BPM sincronizados",
+          "Capacidad de 13 mm en acero y 51 mm en madera"
+        ],
+        [
+          "Accesorios y extras",
+          "Incluye 8 brocas, guantes, mango ajustable de 360° y sistema antivibración",
+          "Mango ergonómico de agarre suave; accesorios no constan",
+          "Incluye estuche de transporte, juego de 10 brocas, embrague limitador de torque y luz",
+          "Baterías y cargador no incluidos; no compatible con baterías de la serie G"
+        ],
+        [
+          "Para quién",
+          "Quien busca un martillo SDS Plus con motor sin escobillas y accesorios compatible con baterías Makita 18V",
+          "Quien necesita un taladro percutor compacto de 198 mm de longitud para madera",
+          "Quien precisa un martillo rotativo Makita LXT con 3 modos, embrague de seguridad y estuche con brocas",
+          "Quien busca un taladro Makita LXT sin escobillas con 21 ajustes de par para acero y madera"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Revisa la compatibilidad de la batería: estos modelos están preparados para baterías de 18 V del sistema LXT. Ten en cuenta que el DDF489Z indica de forma expresa que no es compatible con baterías de la serie G.",
+      "Elige el mandril según el material: para taladrar hormigón o mampostería conviene un martillo con mandril SDS Plus (como el DHR202ZKX6 o el Liropau), mientras que para metal y madera bastan mandriles convencionales de 13 mm.",
+      "Comprueba los modos de trabajo: si necesitas cincelar o solo martillear, el Makita DHR202ZKX6 ofrece 3 modos separados. Para tareas habituales de atornillado, el DDF489Z permite calibrar la fuerza con sus 21 posiciones de par.",
+      "Verifica el paquete incluido: modelos como el DHR202ZKX6 traen estuche y 10 brocas, y el Liropau suma 8 brocas y guantes; en cambio, el DDF489Z especifica que se entrega sin baterías ni cargador."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más taladros y martillos para Makita 18V LXT",
+        "version": "makita-18v-lxt",
+        "categoria": "taladros"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Se pueden usar baterías Makita de la serie G en estos modelos?",
+        "respuesta": "No. La ficha del taladro Makita DDF489Z indica expresamente que no es compatible con baterías de la serie G, ya que funcionan con la plataforma Makita 18V LXT."
+      },
+      {
+        "pregunta": "¿Qué taladro de la comparativa incluye embrague de seguridad?",
+        "respuesta": "El martillo rotativo Makita DHR202ZKX6 cuenta con un embrague limitador de torque incorporado que se desconecta si la broca se atasca contra una barra de refuerzo, además de freno eléctrico."
+      },
+      {
+        "pregunta": "¿Qué diferencia de modos hay entre el Liropau y el Makita DHR202ZKX6?",
+        "respuesta": "El Liropau dispone de 2 modos de trabajo ajustables, mientras que el Makita DHR202ZKX6 cuenta con un interruptor de 3 modos: solo rotación, martillado con rotación o solo martillado."
+      }
+    ],
+    "version": "makita-18v-lxt",
+    "busqueda": "taladro percutor makita",
+    "publicar": "2026-12-31"
+  },
+  {
+    "slug": "mejores-taladros-dewalt-18v-xr",
+    "titulo": "Los 5 mejores taladros inalámbricos DeWalt 18V XR",
+    "h1": "Taladro inalámbrico DeWalt 18V XR: comparativa de 5 modelos",
+    "descripcion": "Compara 5 taladros inalámbricos y percutores DeWalt 18V XR: potencias, mandril SDS Plus o de 13 mm, velocidades y funciones según sus fichas oficiales.",
+    "resumen": "Comparativa de 5 taladros y martillos percutores a batería compatibles con la gama DeWalt 18V XR.",
+    "intro": [
+      "Elegir un taladro inalámbrico DeWalt dentro del ecosistema DeWalt 18V XR requiere fijarse en el tipo de portabrocas, el motor y las velocidades que declara el fabricante. En esta comparativa analizamos cinco modelos compatibles con baterías de 18 V de esta plataforma para que conozcas sus diferencias sobre el papel.",
+      "En corto: para perforar hormigón y mampostería con anclaje específico tienes el martillo percutor SDS Plus DCH172N-XJ de 1,4J. Si buscas un taladro percutor de 13 mm para taller o montaje, el DCD796N ofrece motor sin escobillas y 15 niveles de par, mientras que el DCD776 aporta una opción de 2 velocidades. Para exigencias superiores en fuerza o revoluciones, el DCD996N entrega 820 W con 3 velocidades, y el DCD996NT-XJ suma 95Nm de torsión con maletín TSTAK."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 31 de diciembre de 2026). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "dewalt-martillo-combinado-de-litio-inalambrico-de-18-v",
+        "dewalt-dcd796n-18v-xr-taladro-atornillador-inalambrico-sin-escobillas",
+        "dewalt-dcd996n-18v-xr-3-velocidades-sin-escobillas-martillo",
+        "dewalt-taladro-percutor-de-18-v-xr-sds-plus",
+        "dewalt-dcd996nt-xj-taladro-percutor-sin-escobillas-xr-18v"
+      ],
+      "nombres": [
+        "DeWalt DCD776 18V",
+        "DeWalt DCD796N 18V",
+        "DeWalt DCD996N 18V",
+        "DeWalt DCH172N-XJ SDS Plus",
+        "DeWalt DCD996NT-XJ XRP"
+      ],
+      "filas": [
+        [
+          "Tipo y portabrocas",
+          "Taladro con acción de martillo; portabrocas de 13 mm con bloqueo de husillo",
+          "Taladradora-atornilladora de impacto; portabrocas de metal sólido de 13 mm",
+          "Martillo combinado y taladro de alta velocidad; portabrocas no consta",
+          "Taladro percutor con mandril SDS PLUS de 16 mm",
+          "Taladro percutor XRP; portabrocas de 13mm"
+        ],
+        [
+          "Motor y potencia",
+          "Batería de iones de litio de 18V; tipo de motor no consta",
+          "Motor sin escobillas (brushless)",
+          "Motor sin escobillas de alto rendimiento; 820 W",
+          "Motor brushless de 18V",
+          "Motor sin escobillas"
+        ],
+        [
+          "Velocidades y control",
+          "2 velocidades variables con marcha atrás y gatillo inteligente",
+          "2 velocidades; módulo de torque de 15 niveles",
+          "Transmisión de metal resistente de 3 velocidades",
+          "Velocidad en vacío de 0–1060 rpm; selector de marcha no consta",
+          "3. Velocidades con 20% de aumento de torsión"
+        ],
+        [
+          "Impacto y perforación",
+          "Acción de martillo; datos de impacto no constan",
+          "Impacto y atornillado; valores numéricos no constan",
+          "Alta velocidad de perforación de mampostería",
+          "1,4J de energía de impacto y 0–4980 golpes/min en hormigón de 4mm a 16mm",
+          "95Nm de par máximo; mayor número de golpes en régimen"
+        ],
+        [
+          "Para quién",
+          "Quien busca un taladro con acción de martillo básico de 13 mm y 2 marchas",
+          "Quien necesita un taladro percutor sin escobillas con 15 niveles de torque para atornillar con precisión",
+          "Quien requiere un taladro potente de 820 W con 3 velocidades y linterna LED de 3 posiciones",
+          "Quien busca perforar mampostería y hormigón de 4mm a 16mm con anclaje SDS PLUS y baja vibración",
+          "Quien precisa un taladro percutor de 95Nm con maletín TSTAK"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Comprueba el sistema de portabrocas: para perforación continua en hormigón o mampostería de 4mm a 16mm, el anclaje SDS PLUS del DCH172N-XJ está pensado para brocas de impacto. Si vas a utilizar brocas cilíndricas comunes, encajan los mandriles de 13 mm del DCD776, DCD796N o DCD996NT-XJ.",
+      "Valora el tipo de motor: los modelos DCD796N, DCD996N, DCD996NT-XJ y DCH172N-XJ cuentan con motor sin escobillas (brushless), lo que requiere menos mantenimiento y optimiza la autonomía.",
+      "Ten en cuenta las velocidades y el par: para labores de atornillado controlado, el DCD796N ofrece 15 niveles de torque. Para tareas que demanden mayor fuerza continua, el DCD996NT-XJ declara 95Nm y caja de 3 marchas.",
+      "Revisa los accesorios incluidos: la mayoría se entregan como solo herramienta o sin batería ni cargador, pero el DCD996NT-XJ incluye de serie el maletín TSTAK."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más taladros y martillos para DeWalt 18V XR",
+        "version": "dewalt-18v-xr",
+        "categoria": "taladros"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué taladro de la comparativa utiliza brocas SDS Plus?",
+        "respuesta": "El DEWALT DCH172N-XJ cuenta con mandril SDS PLUS de 16 mm y rinde 1,4J de energía de impacto para perforar en hormigón, ladrillo y mampostería de 4mm a 16mm."
+      },
+      {
+        "pregunta": "¿Cuál de estos modelos DeWalt 18V XR incluye maletín de transporte?",
+        "respuesta": "El DEWALT DCD996NT-XJ especifica en su ficha que incluye maletín TSTAK, suministrándose sin cargador ni batería."
+      },
+      {
+        "pregunta": "¿Qué modelo cuenta con ajuste específico de par de apriete?",
+        "respuesta": "El DEWALT DCD796N dispone de un módulo de torque preciso de 15 niveles con parada confiable para atornillado."
+      }
+    ],
+    "version": "dewalt-18v-xr",
+    "busqueda": "taladro inalambrico dewalt",
+    "publicar": "2026-12-31"
   }
 ]
