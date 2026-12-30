@@ -4,6 +4,7 @@
 import opennext from "./.open-next/worker.js";
 import { conCopia } from "./cache-paginas.mjs";
 import { atenderBot } from "./bot/bot.mjs";
+import { canalPinterest } from "./pinterest.mjs";
 
 // En el recuento propio, la red de la que llega la visita (para apartar centros de datos). Nunca la que mande el navegador.
 function conRed(peticion) {
@@ -32,6 +33,8 @@ const sinCacheVieja = {
     if (unica) return unica;
     const delBot = await atenderBot(original, env, ctx);
     if (delBot) return delBot;
+    const canal = await canalPinterest(original);
+    if (canal) return canal;
     const peticion = conRed(original);
     const res = await conCopia(peticion, env.VERSION?.id, ctx, () => opennext.fetch(peticion, env, ctx));
     if (!/s-maxage|stale-while-revalidate/.test(res.headers.get("cache-control") ?? "")) return res;
