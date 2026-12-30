@@ -10,6 +10,12 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Hasta el lanzamiento la web NO se indexa (`NEXT_PUBLIC_INDEXAR=si` en Cloudflare para activarlo).
 - Pendiente: textos de guías y comparativas propios (ahora solo hay rankings generados y los artículos automáticos de Gemini), fotos de plataformas, hubs escritos a mano.
 
+## 30/12/2026 - Pinterest (pedido de Vic)
+
+- `pines.py` + workflow «Pins de Pinterest» (3 al día): láminas de solo texto con los consejos de averías, baterías, brocas, lijas y guías. Sin fotos de Amazon ni precios.
+- Textos: `sitio/src/lib/pines.ts` → `/pines.json`. Canales: `/pinterest/{averias,baterias,taller,guias}.xml` (`sitio/pinterest.mjs`, lee la rama `pines`).
+- Vic reclama la web en Pinterest y conecta cada canal a su tablero. Deshacer: apagar el workflow y quitar los canales en Pinterest.
+
 ## 29/12/2026 - Títulos y descripciones para Google (pedido de Vic)
 
 - Fichas: el título es el nombre del producto entero, sin precio (`lib/titulo-ficha.ts`). El precio sigue en la descripción.
