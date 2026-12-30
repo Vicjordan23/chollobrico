@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T11:12:41Z",
+ "generado": "2026-12-30T13:10:57Z",
  "dias": 7,
  "youtube": {
   "usuario": "chollobrico",
@@ -7,10 +7,10 @@
   "publicaciones": 1,
   "vistas_total": 0,
   "recientes": 1,
-  "vistas": 290,
-  "me_gusta": 9,
+  "vistas": 670,
+  "me_gusta": 11,
   "ultimo": "2026-12-30T09:03:44Z",
-  "leido": "2026-12-30T11:12:41Z",
+  "leido": "2026-12-30T13:10:57Z",
   "error": null
  },
  "x": null,
@@ -21,6 +21,6 @@
   "leidos": 4,
   "guardados": 0,
   "leido": "2026-12-30T11:12:41Z",
-  "error": null
+  "error": "widgets.pinterest.com respondió 429"
  }
 }
