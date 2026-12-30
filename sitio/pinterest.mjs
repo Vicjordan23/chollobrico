@@ -5,7 +5,7 @@ const RAMA = "https://raw.githubusercontent.com/Vicjordan23/chollobrico/pines/";
 export async function canalPinterest(peticion, pedir = fetch) {
   const tablero = new URL(peticion.url).pathname.match(/^\/pinterest\/(baterias|averias|taller|guias)\.xml$/)?.[1];
   if (!tablero || (peticion.method !== "GET" && peticion.method !== "HEAD")) return null;
-  const res = await pedir(`${RAMA}${tablero}.xml`, { cf: { cacheTtl: 1800, cacheEverything: true } });
+  const res = await pedir(`${RAMA}${tablero}.xml?web`, { cf: { cacheEverything: true, cacheTtlByStatus: { "200-299": 1800, "300-599": 0 } } });
   if (!res.ok) return new Response("Canal no disponible ahora", { status: 503, headers: { "retry-after": "3600" } });
   return new Response(res.body, {
     headers: { "content-type": "application/rss+xml; charset=utf-8", "cache-control": "public, max-age=1800", "x-robots-tag": "noindex" },
