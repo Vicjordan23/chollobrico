@@ -633,5 +633,26 @@
       "hablado": "¿Ese rincón donde no entra ninguna máquina?",
       "pantalla": "¿RINCONES DONDE NADA ENTRA?"
     }
+  },
+  {
+    "id": "video-muse-chollobrico-2026-12-31",
+    "desde": "2026-12-31 20:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-muse-chollobrico-2026-12-31.mp4",
+    "facebook": "Recta estaba. Lo torcido era el suelo, la pared y el sofá 📚\n\nNilo lleva el nivel en la cabeza por si hay que discutir.\n\n🌐 Herramientas rebajadas y averías explicadas: https://chollobrico.es/comparativas/baterias?utm_source=facebook&utm_medium=reel&utm_campaign=video-muse-chollobrico-2026-12-31\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien cuelga las estanterías a ojo.\n\nAnimación 3D y voces creadas con IA.\n#nilo #estanteria #bricolaje #humor",
+    "instagram": "Recta estaba. Lo torcido era el suelo, la pared y el sofá 📚\n\nNilo lleva el nivel en la cabeza por si hay que discutir.\n\n🌐 Herramientas rebajadas y averías explicadas: chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien cuelga las estanterías a ojo.\n\nAnimación 3D y voces creadas con IA.\n#nilo #estanteria #bricolaje #humor",
+    "tiktok": "Recta estaba. Lo torcido era el suelo, la pared y el sofá 📚\n\nNilo lleva el nivel en la cabeza por si hay que discutir.\n\n🌐 Herramientas rebajadas y averías explicadas: chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien cuelga las estanterías a ojo.\n\nAnimación 3D y voces creadas con IA.\n#nilo #estanteria #bricolaje #humor",
+    "telegram": {
+      "texto": "Recta estaba. Lo torcido era el suelo, la pared y el sofá 📚\n\nNilo lleva el nivel en la cabeza por si hay que discutir.\n\nMándaselo a quien cuelga las estanterías a ojo.\n\nAnimación 3D y voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=Recta%20estaba.%20Lo%20torcido%20era%20el%20suelo%2C%20la%20pared%20y%20el%20sof%C3%A1%20%F0%9F%93%9A"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/comparativas/baterias?utm_source=telegram&utm_medium=reel&utm_campaign=video-muse-chollobrico-2026-12-31"
+        ]
+      ]
+    }
   }
 ]
