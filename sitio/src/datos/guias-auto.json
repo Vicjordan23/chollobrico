@@ -757,5 +757,190 @@
     "version": "dewalt-18v-xr",
     "busqueda": "taladro inalambrico dewalt",
     "publicar": "2026-12-31"
+  },
+  {
+    "slug": "taladro-inalambrico-einhell-power-x-change-guia",
+    "titulo": "Taladro inalámbrico Einhell Power X-Change: guía de compra",
+    "h1": "Taladro inalámbrico Einhell Power X-Change: guía de taladros percutores",
+    "descripcion": "Guía para elegir tu taladro inalámbrico Einhell Power X-Change de 18 V: compara par máximo, motor sin escobillas, baterías y accesorios de cada modelo.",
+    "resumen": "Guía de compra de taladros percutores a batería compatibles con la plataforma Einhell Power X-Change de 18 V.",
+    "intro": [
+      "Si buscas un taladro inalámbrico Einhell dentro de la plataforma Einhell Power X-Change de 18 V, conviene fijarse en el par de apriete, si monta motor sin escobillas y si incluye baterías o solo el cuerpo de la herramienta. En esta guía analizamos estos taladros percutores de la marca según los datos oficiales de cada ficha.",
+      "En corto: el TP-CD 18/70-C Li-i BL ofrece 70 Nm, diseño compacto, motor sin escobillas y función antirretroceso sin batería. El TP-CD 18/60 Li-i BL-Solo aporta 60 Nm, motor sin escobillas, 23 niveles de par y un set de 101 piezas de brocas y puntas sin batería. Si prefieres un equipo completo con batería, el set TE-CD 18/40 Li-i +64 entrega 40 Nm e incluye 2 baterías de 2,0 Ah, cargador, maletín y 64 accesorios."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 1 de enero de 2027). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "einhell-professional-taladro-percutor-a-bateria-tp-cd-18",
+        "einhell-profesional-taladro-percutor-con-bateria-tp-cd-18",
+        "einhell-set-de-taladro-percutor-con-bateria-te-cd"
+      ],
+      "nombres": [
+        "Einhell TP-CD 18/70-C",
+        "Einhell TP-CD 18/60",
+        "Einhell TE-CD 18/40"
+      ],
+      "filas": [
+        [
+          "Motor y par máximo",
+          "Motor sin escobillas (Brushless); 70 Nm",
+          "Motor sin escobillas; 60 Nm",
+          "Tipo de motor no consta; 40 Nm"
+        ],
+        [
+          "Velocidades y ajuste de par",
+          "2 velocidades; niveles de par no constan",
+          "2 marchas con parada rápida y marcha izquierda/derecha; 23 niveles de par",
+          "2 velocidades; 21+1 niveles de par"
+        ],
+        [
+          "Portabrocas y percusión",
+          "Portabrocas de 13 mm; percusión (nº de impactos no consta)",
+          "Portabrocas de sujeción rápida de 13 mm de una capa; nº de impactos 32.000 rpm",
+          "Portabrocas de cambio rápido de 13 mm con un solo casquillo; percusión (nº de impactos no consta)"
+        ],
+        [
+          "Baterías y accesorios",
+          "Sin batería; cargador y accesorios no constan",
+          "Sin batería; incluye set de 101 piezas de brocas y puntas",
+          "Incluye 2 baterías de 2,0 Ah, cargador, maletín y 64 accesorios"
+        ],
+        [
+          "Diseño y seguridad",
+          "Diseño compacto, función antirretroceso y 10 años de garantía en el motor tras el registro",
+          "Función de parada rápida; otros extras no constan",
+          "Incluye maletín de transporte; otros extras de seguridad no constan"
+        ],
+        [
+          "Para quién",
+          "Quien ya tiene baterías Einhell Power X-Change y busca un taladro percutor compacto de 70 Nm con motor sin escobillas y antirretroceso",
+          "Quien ya dispone de baterías Power X-Change y quiere 60 Nm, motor sin escobillas y un set de 101 piezas de brocas y puntas",
+          "Quien busca un equipo completo de 40 Nm listo para usar con 2 baterías de 2,0 Ah, cargador, maletín y 64 accesorios"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Comprueba si ya tienes baterías de 18 V: los modelos TP-CD 18/70-C Li-i BL y TP-CD 18/60 Li-i BL-Solo se entregan sin batería, mientras que el set TE-CD 18/40 Li-i +64 incluye 2 baterías Power X-Change de 2,0 Ah y cargador.",
+      "Valora el par máximo y el tipo de motor: si necesitas mayor fuerza y bajo mantenimiento, el TP-CD 18/70-C Li-i BL declara 70 Nm y el TP-CD 18/60 Li-i BL-Solo alcanza 60 Nm, ambos con motor sin escobillas. El TE-CD 18/40 Li-i +64 ofrece 40 Nm.",
+      "Fíjate en el control de atornillado y la seguridad: el TP-CD 18/60 Li-i BL-Solo dispone de 23 niveles de par y el TE-CD 18/40 Li-i +64 cuenta con 21+1 niveles. Si priorizas el control ante bloqueos, el TP-CD 18/70-C Li-i BL añade función antirretroceso y diseño compacto.",
+      "Ten en cuenta los consumibles y el transporte: el TP-CD 18/60 Li-i BL-Solo incorpora un set de 101 piezas de brocas y puntas, y el TE-CD 18/40 Li-i +64 suma maletín y 64 accesorios."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más taladros y martillos para Einhell Power X-Change",
+        "version": "einhell-power-x-change",
+        "categoria": "taladros"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué taladro percutor Einhell incluye batería y cargador?",
+        "respuesta": "El set Einhell TE-CD 18/40 Li-i +64 incluye 2 baterías Power X-Change de 2,0 Ah, un cargador, maletín y 64 accesorios. Los modelos TP-CD 18/70-C Li-i BL y TP-CD 18/60 Li-i BL-Solo se suministran sin batería."
+      },
+      {
+        "pregunta": "¿Qué diferencias hay entre los taladros Einhell Professional de 18 V?",
+        "respuesta": "El TP-CD 18/70-C Li-i BL alcanza 70 Nm, tiene diseño compacto, función antirretroceso y 10 años de garantía en el motor tras el registro. El TP-CD 18/60 Li-i BL-Solo ofrece 60 Nm, 23 niveles de par, parada rápida, 32.000 rpm de impactos y un set de 101 piezas de brocas y puntas. Ambos montan motor sin escobillas y portabrocas de 13 mm."
+      },
+      {
+        "pregunta": "¿Son compatibles las baterías entre estos taladros Einhell?",
+        "respuesta": "Sí, todos estos modelos forman parte de la familia Einhell Power X-Change de 18 V, donde pueden combinarse baterías, cargadores y equipos del sistema."
+      }
+    ],
+    "version": "einhell-power-x-change",
+    "busqueda": "taladro inalambrico einhell",
+    "publicar": "2027-01-01"
+  },
+  {
+    "slug": "mejores-taladros-metabo-18v",
+    "titulo": "Los 4 mejores taladros Metabo 18V inalámbricos",
+    "h1": "Los 4 mejores taladros Metabo 18V: cuál elegir según tu uso",
+    "descripcion": "Comparamos estos taladros atornilladores Metabo 18V inalámbricos: motor sin escobillas, par de giro, sistema CAS, baterías y accesorios.",
+    "resumen": "Comparativa de taladros atornilladores inalámbricos de la plataforma Metabo 18V con y sin batería incluida.",
+    "intro": [
+      "Si buscas un taladro inalámbrico Metabo de 18 V para atornillar y perforar sin cables, conviene revisar si ya tienes baterías o necesitas el kit completo. También importa fijarse en si monta motor sin escobillas y en el tipo de portabrocas o control que ofrece. Aquí comparamos estos taladros atornilladores de la plataforma Metabo 18V usando solo los datos de cada ficha.",
+      "En corto: el BS 18 BL Edition es un taladro compacto sin escobillas de 60 Nm que viene listo para usar con 1 batería de 4.0 Ah, cargador SC 36 y maletín. El BS 18 Set ofrece entre 24 y 48 Nm con 2 baterías de 2.0 Ah, cargador SC 30 y maletín plástico. Si ya tienes baterías y cargador, el BS 18 LT BL Q aporta motor Brushless y cambio rápido Quick, mientras que el BS 18 LTX BL I suma función de impulso, parada de precisión y apagado de seguridad."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 1 de enero de 2027). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "metabo-bs-18-bl-edition-taladro-atornillador-sin-escobillas",
+        "metabo-bs-18-lt-bl-q-taladro-atornillador-18v",
+        "metabo-taladro-atornillador-a-bateria-bs-18-ltx-bl",
+        "metabo-bs-18-set-taladro-atornillador-a-bateria-18v"
+      ],
+      "nombres": [
+        "Metabo BS 18 BL",
+        "Metabo BS 18 LT",
+        "Metabo BS 18 LTX",
+        "Metabo BS 18 Set"
+      ],
+      "filas": [
+        [
+          "Motor y par de giro",
+          "Motor sin escobillas (Brushless); 60 Nm",
+          "Motor Metabo Brushless (sin escobillas); par de giro no consta",
+          "Motor sin escobillas (Brushless) con protección contra sobrecarga; par máximo no consta (parada de precisión)",
+          "Tipo de motor no consta; par de 24 a 48 Nm"
+        ],
+        [
+          "Velocidad y portabrocas",
+          "Velocidad no consta; incluye portabrocas",
+          "Velocidad no consta; sistema de cambio rápido Quick y portabrocas rápido",
+          "Velocidad y portabrocas no constan",
+          "0 - 450 / 0 - 1600 rpm; portabrocas de 10 mm"
+        ],
+        [
+          "Batería, cargador y sistema",
+          "Incluye 1 batería 4.0 Ah y cargador SC 36; sistema CAS de 18 V",
+          "Sin batería ni cargador; sistema CAS no consta",
+          "Sin batería ni cargador; sistema de batería CAS de 18 V",
+          "Incluye 2 baterías 2.0 Ah y cargador SC 30; sistema CAS no consta"
+        ],
+        [
+          "Extras y equipamiento",
+          "Diseño corto y ligero, luz LED con retroiluminación y maletín",
+          "Luz de trabajo integrada; maletín no consta",
+          "Función de impulso, apagado electrónico de seguridad, mango adicional, gancho para cinturón y depósito de puntas",
+          "Diseño ligero y compacto con maletín plástico; 70 dB de presión acústica y 81 dB de potencia acústica"
+        ],
+        [
+          "Para quién",
+          "Quien busca un taladro compacto sin escobillas de 60 Nm listo para trabajar con 1 batería de 4.0 Ah, cargador SC 36 y maletín",
+          "Quien ya tiene baterías Metabo 18V y necesita un modelo sin escobillas con cambio rápido Quick para uso exigente",
+          "Quien ya dispone de baterías CAS de 18 V y realiza trabajos pesados que requieren función de impulso, mango adicional y seguridad antirretroceso",
+          "Quien quiere un equipo completo y compacto de 24 a 48 Nm con 2 baterías de 2.0 Ah, cargador SC 30 y maletín plástico"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Revisa si necesitas batería y cargador: el BS 18 BL Edition incluye 1 batería de 4.0 Ah y cargador SC 36, y el BS 18 Set trae 2 baterías de 2.0 Ah y cargador SC 30. En cambio, los modelos BS 18 LT BL Q y BS 18 LTX BL I se venden sin batería ni cargador.",
+      "Ten en cuenta el tipo de motor y el par de giro: los modelos BS 18 BL Edition, BS 18 LT BL Q y BS 18 LTX BL I montan motor sin escobillas (Brushless), y el BS 18 BL Edition declara 60 Nm. El BS 18 Set indica un par de 24 a 48 Nm y un rango de 0 - 450 / 0 - 1600 rpm.",
+      "Valora la ergonomía y la rapidez de cambio: el BS 18 LT BL Q integra el sistema rápido Quick para cambiar el portaherramientas y la herramienta de inserción. Por su parte, el BS 18 BL Edition destaca por su diseño extremadamente corto y ligero con luz LED con retroiluminación.",
+      "Fíjate en la seguridad y los accesorios para tareas exigentes: el BS 18 LTX BL I añade función de impulso para tornillos atascados, apagado electrónico de seguridad contra contragolpes, protección contra sobrecarga, mango adicional, gancho para cinturón y depósito de puntas."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más taladros y martillos para Metabo 18V",
+        "version": "metabo-18v",
+        "categoria": "taladros"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué taladro Metabo 18V incluye batería y cargador?",
+        "respuesta": "El BS 18 BL Edition incluye 1 batería de 4.0 Ah, cargador SC 36, portabrocas y maletín. El BS 18 Set trae 2 baterías de 2.0 Ah, cargador SC 30 y maletín plástico. Los modelos BS 18 LT BL Q y BS 18 LTX BL I se entregan sin batería ni cargador."
+      },
+      {
+        "pregunta": "¿Son compatibles con el sistema de baterías CAS de 18 V?",
+        "respuesta": "Las fichas de los modelos BS 18 BL Edition y BS 18 LTX BL I indican expresamente que son compatibles con baterías y cargadores de 18 V de las marcas del sistema CAS. En las fichas del BS 18 LT BL Q y del BS 18 Set consta compatibilidad con la plataforma Metabo 18V, pero no se menciona el sistema CAS."
+      },
+      {
+        "pregunta": "¿Qué diferencia aporta el BS 18 LTX BL I frente al BS 18 LT BL Q?",
+        "respuesta": "Ambos son taladros atornilladores de 18 V con motor sin escobillas que vienen sin batería ni cargador. El BS 18 LT BL Q destaca por su sistema de cambio rápido Quick y luz de trabajo integrada, mientras que el BS 18 LTX BL I incorpora función de impulso, parada de precisión, apagado electrónico de seguridad, protección contra sobrecarga, mango adicional, gancho para cinturón y depósito de puntas."
+      }
+    ],
+    "version": "metabo-18v",
+    "busqueda": "taladro metabo",
+    "publicar": "2027-01-01"
   }
 ]
