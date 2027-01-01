@@ -942,5 +942,271 @@
     "version": "metabo-18v",
     "busqueda": "taladro metabo",
     "publicar": "2027-01-01"
+  },
+  {
+    "slug": "atornillador-ryobi-one-18v-guia",
+    "titulo": "Atornillador Ryobi 18V ONE+: guía y modelos de impacto",
+    "h1": "Atornillador Ryobi 18V ONE+: cuál elegir según tu trabajo",
+    "descripcion": "Guía de atornillador Ryobi 18V ONE+: comparamos el atornillador de impacto de 200 Nm y la llave de impacto de 400 Nm con anclaje hexagonal y cuadrado.",
+    "resumen": "Guía comparativa de herramientas de atornillado e impacto Ryobi ONE+ de 18 V para bricolaje y fijación.",
+    "intro": [
+      "Si buscas un atornillador Ryobi para fijar tornillos largos, tablas o pernos, la plataforma Ryobi ONE+ dispone de herramientas de impacto pensadas para atornillar sin resistencia. Para acertar con la compra conviene revisar el par de apriete, el tipo de recepción para accesorios y el control de velocidad que ofrece cada modelo. Aquí comparamos dos alternativas sin cable basándonos exclusivamente en los datos de sus fichas.",
+      "En corto: el atornillador de impacto R18ID2-0 alcanza hasta 200 Nm, cuenta con receptor hexagonal de 1/4\", luz LED y un peso de 1,7 kg para fijar revestimientos, tablas y vigas. La llave de impacto R18IW3-0 ofrece hasta 400 Nm con fijación cuadrada de 1/2\", adaptador hexagonal de 1/4\", 3 velocidades y triple iluminación LED para tareas más exigentes como aflojar pernos o el montaje de ruedas."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 2 de enero de 2027). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "ryobi-atornillador-de-impacto-18v-one",
+        "ryobi-llave-de-impacto-electrica-sin-cable-18v-one"
+      ],
+      "nombres": [
+        "Ryobi R18ID2-0",
+        "Ryobi R18IW3-0"
+      ],
+      "filas": [
+        [
+          "Par de apriete y ajuste",
+          "Hasta 200 Nm con gatillo de velocidad variable",
+          "Hasta 400 Nm con 3 velocidades y 3 pares de apriete"
+        ],
+        [
+          "Anclaje y portapuntas",
+          "Receptor hexagonal de 1/4\"",
+          "Fijación cuadrada de 1/2\" y adaptador hexagonal de 1/4\""
+        ],
+        [
+          "Velocidad e impacto",
+          "Hasta 2600 rpm y hasta 3200 cps/min",
+          "Frecuencia y velocidad en vacío no constan (dispone de 3 velocidades)"
+        ],
+        [
+          "Equipamiento y extras",
+          "1 luz LED, bandeja magnética, portapuntas, empuñadura GripZone y peso de 1,7 kg",
+          "Triple iluminación LED, regulador de velocidad de doble material y empuñadura GripZone micro-alveolada"
+        ],
+        [
+          "Batería y cargador",
+          "Batería y cargador no incluidos (sistema Ryobi ONE+)",
+          "Se vende sin batería ni cargador (sistema 18V ONE+)"
+        ],
+        [
+          "Para quién",
+          "Quien busca un atornillador de impacto manejable de 200 Nm con receptor de 1/4\" para revestimientos, suelos, tablas y vigas",
+          "Quien necesita más fuerza de apriete con 400 Nm para atornillado extremo, aflojar pernos y montaje de ruedas"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Valora la fuerza requerida: el modelo R18ID2-0 proporciona hasta 200 Nm para ensamblar vigas, tablas y revestimientos, mientras que el modelo R18IW3-0 llega a 400 Nm para aflojar pernos y tareas de atornillado extremo.",
+      "Fíjate en el sistema de recepción: el atornillador de impacto monta una fijación hexagonal directa de 1/4\", mientras que la llave dispone de fijación cuadrada de 1/2\" e incorpora 1 adaptador hexagonal de 1/4\" para cambiar de función.",
+      "Revisa el ajuste de giro: el modelo R18ID2-0 regula el avance mediante un gatillo de velocidad variable, mientras que el R18IW3-0 incorpora 3 velocidades y 3 pares para repartir la potencia.",
+      "Comprueba la compatibilidad: las dos herramientas operan con baterías del sistema 18V ONE+, pero ninguna incluye batería ni cargador en su paquete de venta."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más atornilladores e impacto para Ryobi ONE+",
+        "version": "ryobi-one",
+        "categoria": "atornilladores"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Se puede usar la llave de impacto Ryobi como atornillador de impacto?",
+        "respuesta": "Sí, el modelo R18IW3-0 cuenta con una fijación cuadrada de 1/2\" e incluye 1 adaptador hexagonal de 1/4\" para pasar al modo de atornillado de impacto."
+      },
+      {
+        "pregunta": "¿Vienen con batería y cargador?",
+        "respuesta": "No, en las fichas de ambos modelos consta de forma expresa que la batería y el cargador no están incluidos, funcionando con la plataforma 18V ONE+ de Ryobi."
+      }
+    ],
+    "version": "ryobi-one",
+    "busqueda": "atornillador ryobi",
+    "publicar": "2027-01-02"
+  },
+  {
+    "slug": "mejores-atornilladores-impacto-metabo-18v",
+    "titulo": "Los 4 mejores atornilladores de impacto Metabo 18V",
+    "h1": "Los 4 mejores atornilladores y llaves de impacto Metabo 18V",
+    "descripcion": "Guía de atornilladores y llaves de impacto Metabo 18V sin escobillas: modelos de 200 Nm, 300 Nm y 800 Nm con anclaje de 1/4\", 1/2\" y maletín MetaBOX 145.",
+    "resumen": "Comparativa de atornilladores y llaves de impacto Metabo 18V con motor sin escobillas, de 200 Nm a 800 Nm, según las fichas del catálogo.",
+    "intro": [
+      "Si buscas un atornillador eléctrico Metabo o una llave de impacto para tu plataforma Metabo 18V, conviene fijarse en el par máximo, el tipo de conexión y los extras de cada ficha. Aquí repasamos las opciones sin cable disponibles con motor sin escobillas para que elijas según el trabajo que vayas a hacer.",
+      "En corto: el SSD 18 LTX 200 BL ofrece 200 Nm, hexágono interior de 1/4\", 12 niveles y función APS para tornillos autorroscantes. El SSW 18 LTX 300 BL sube a 300 Nm con carcasa de aluminio, 12 niveles, luz LED y APS, mientras que su variante con maletín MetaBOX 145 detalla conexión de 1/2 pulgada. Por encima queda el SSW 18 LTX 800 BL, con 800 Nm y cuadrado exterior de 1/2\" para tareas exigentes."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 2 de enero de 2027). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "metabo-ssd-18-ltx-200-bl-atornillador-de-impacto",
+        "metabo-ssw-18-ltx-300-bl-llave-de-impacto",
+        "metabo-ssw-18-ltx-300-bl-atornillador-de-impacto-b07jqfs6zn",
+        "metabo-ssw-18-ltx-800-bl-atornillador-de-impacto"
+      ],
+      "nombres": [
+        "Metabo SSD 200 BL",
+        "Metabo SSW 300 BL",
+        "SSW 300 BL MetaBOX",
+        "Metabo SSW 800 BL"
+      ],
+      "filas": [
+        [
+          "Par de apriete máximo",
+          "200 Nm",
+          "300 Nm",
+          "300 Nm",
+          "800 Nm"
+        ],
+        [
+          "Conexión o anclaje",
+          "Hexágono interior de 1/4\"",
+          "No consta",
+          "Conexión de 1/2 pulgada",
+          "Cuadrado exterior de 1/2\""
+        ],
+        [
+          "Niveles y función APS",
+          "Doce niveles de velocidad y par; cambio de potencia automático (APS)",
+          "12 niveles de velocidad y par; Power Shift automático (APS)",
+          "No consta",
+          "No consta"
+        ],
+        [
+          "Motor, luz y equipamiento",
+          "Motor sin escobillas, luz LED integrada y gancho; maletín no consta",
+          "Motor sin escobillas, carcasa de aluminio fundido y luz LED; maletín no consta",
+          "Motor sin escobillas, diseño moderno y maletín MetaBOX 145; luz LED no consta",
+          "Motor sin escobillas y diseño ergonómico; luz LED y maletín no constan"
+        ],
+        [
+          "Batería y compatibilidad",
+          "Sin batería ni cargador; compatible con sistema CAS de 18 V y Metabo 18V",
+          "Sin batería ni cargador; plataforma Metabo 18V",
+          "Sin batería ni cargador; plataforma Metabo 18V",
+          "Sin batería ni cargador; compatible con baterías CAS y Metabo 18V"
+        ],
+        [
+          "Para quién",
+          "Quien busca un atornillador de impacto de 1/4\" con 200 Nm, control de 12 niveles y APS para tornillos autorroscantes",
+          "Quien necesita una llave de impacto de 300 Nm con carcasa de aluminio, luz LED, 12 niveles y función APS",
+          "Quien quiere el modelo de 300 Nm con conexión de 1/2 pulgada especificada e incluye maletín MetaBOX 145",
+          "Quien requiere la máxima fuerza de 800 Nm con vaso cuadrado de 1/2\" para tareas de impacto exigentes"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Fíjate en el par de giro que necesitas: 200 Nm en el SSD 18 LTX 200 BL para múltiples aplicaciones, 300 Nm en las versiones SSW 18 LTX 300 BL o 800 Nm en el SSW 18 LTX 800 BL para trabajos muy exigentes.",
+      "Revisa el tipo de anclaje en la ficha: el SSD 18 LTX 200 BL monta hexágono interior de 1/4\", mientras que el SSW 18 LTX 800 BL y la versión con MetaBOX 145 del SSW 18 LTX 300 BL indican conexión de 1/2 pulgada (en el otro SSW 18 LTX 300 BL no consta).",
+      "Valora si usas tornillos autorroscantes: tanto el SSD 18 LTX 200 BL como el SSW 18 LTX 300 BL (en la ficha sin maletín) detallan 12 niveles de velocidad y la función APS que reduce el par tras taladrar.",
+      "Comprueba los extras incluidos y la batería: ninguno trae batería ni cargador en la caja, y solo la variante SSW 18 LTX 300 BL MetaBOX especifica el maletín MetaBOX 145."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más atornilladores e impacto para Metabo 18V",
+        "version": "metabo-18v",
+        "categoria": "atornilladores"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Incluyen batería o cargador estos atornilladores Metabo 18V?",
+        "respuesta": "No. En todas las fichas consta que se suministran sin batería ni cargador. Además, en los modelos SSD 18 LTX 200 BL y SSW 18 LTX 800 BL se indica compatibilidad con el sistema de baterías multimarcas CAS de 18 V."
+      },
+      {
+        "pregunta": "¿Qué diferencia de anclaje hay entre el atornillador de impacto y la llave de impacto Metabo 1/2?",
+        "respuesta": "Según las fichas, el atornillador de impacto SSD 18 LTX 200 BL lleva hexágono interior de 1/4\". Por su parte, el SSW 18 LTX 800 BL y la ficha con maletín MetaBOX 145 del SSW 18 LTX 300 BL especifican conexión de 1/2 pulgada, mientras que en el otro SSW 18 LTX 300 BL el anclaje no consta."
+      },
+      {
+        "pregunta": "¿Para qué sirve la función APS que aparece en algunas fichas?",
+        "respuesta": "El Power Shift automático o cambio de potencia automático (APS) optimiza el trabajo con tornillos autorroscantes reduciendo automáticamente el par tras taladrar para evitar el exceso de torsión. Consta en el SSD 18 LTX 200 BL y en el SSW 18 LTX 300 BL sin maletín."
+      }
+    ],
+    "version": "metabo-18v",
+    "busqueda": "atornillador metabo",
+    "publicar": "2027-01-02"
+  },
+  {
+    "slug": "taladro-inalambrico-bosch-professional-18v-guia",
+    "titulo": "Taladro inalámbrico Bosch Professional 18V: guía de compra",
+    "h1": "Taladro inalámbrico Bosch Professional 18V y percutor",
+    "descripcion": "Guía del taladro inalámbrico Bosch Professional 18V: repasamos los modelos GSB 18V-25, GSB 18V-52 y el martillo GBH 18V-22 según sus fichas oficiales.",
+    "resumen": "Comparamos los taladros percutores y el martillo SDS plus Bosch Professional 18V a partir de sus especificaciones oficiales.",
+    "intro": [
+      "A la hora de elegir un taladro inalámbrico Bosch de la gama Bosch Professional 18V, conviene revisar si necesitas una herramienta para perforación estándar y atornillado o un martillo para trabajos con anclaje SDS plus. Cada modelo del catálogo presenta características técnicas distintas de motor, par y accesorios.",
+      "En corto: el taladro percutor GSB 18V-25 cubre tornillos de 10 mm a 35 mm en madera y hasta 10 mm en mampostería y metal, con protección electrónica y compatibilidad AMPShare. El GSB 18V-52 destaca por su motor Brushless, cabezal de 146 mm, par de 25 Nm y 52 Nm, e incluye batería GBA 18V 2.0Ah, cargador GAL 18V-20 y L-case. Por su parte, el martillo GBH 18V-22 aporta fijación SDS plus, KickBack Control y función antivibración."
+    ],
+    "aviso": "No hemos probado estos productos: las características son las que declara cada vendedor en su ficha (consultada el 2 de enero de 2027). El precio es el último revisado en nuestro catálogo.",
+    "comparativa": {
+      "slugs": [
+        "bosch-professional-18v-system-taladro-percutor-a-bateria-gsb",
+        "bosch-pro-martillo-perforador-sds-plus-a-bateria-gbh",
+        "bosch-pro-18v-system-taladro-percutor-a-bateria-gsb18v"
+      ],
+      "nombres": [
+        "Bosch GSB 18V-25",
+        "Bosch GBH 18V-22",
+        "Bosch GSB 18V-52"
+      ],
+      "filas": [
+        [
+          "Tipo de herramienta y sujeción",
+          "Taladro percutor; portabrocas no consta",
+          "Martillo perforador SDS plus",
+          "Taladro percutor con portaherramienta metálico"
+        ],
+        [
+          "Fuerza y capacidades",
+          "Tornillos de 10 mm a 35 mm en madera y hasta 10 mm en mampostería y metal; par no consta",
+          "Motor de velocidad constante para más perforaciones por carga; par no consta",
+          "Par blando de 25 Nm y par duro de 52 Nm; diámetros de tornillo no constan"
+        ],
+        [
+          "Motor y diseño",
+          "Protección electrónica de motor y batería; motor sin escobillas no consta",
+          "Motor de velocidad constante, diseño ergonómico y compacto",
+          "Motor Brushless sin escobillas y cabezal de 146 mm"
+        ],
+        [
+          "Funciones y accesorios incluidos",
+          "Compatible con alianza AMPShare; batería y cargador no constan",
+          "Función antivibración, KickBack Control, compatible con GDE 18V-12 o GDE 12 y caja de cartón",
+          "Incluye batería GBA 18V 2.0Ah, cargador GAL 18V-20, set de AC y maletín L-case"
+        ],
+        [
+          "Para quién",
+          "Quien busca un taladro percutor para madera, metal y mampostería y ya cuenta con baterías compatibles AMPShare",
+          "Quien necesita perforar con anclaje SDS plus, absorción de golpeo antivibración y protección KickBack Control",
+          "Quien busca un taladro percutor Brushless compacto de 146 mm con 52 Nm y conjunto completo con batería, cargador y L-case"
+        ]
+      ]
+    },
+    "comoElegir": [
+      "Valora el tipo de trabajo: para taladrar y atornillar en madera, metal o mampostería encajan los taladros percutores GSB 18V-25 y GSB 18V-52; si requieres anclaje SDS plus para perforar con absorción de golpeo, el martillo GBH 18V-22 es la opción indicada.",
+      "Comprueba las dimensiones y el motor: el GSB 18V-52 integra motor Brushless sin escobillas y un cabezal de 146 mm adecuado para zonas estrechas, mientras que el GBH 18V-22 cuenta con motor de velocidad constante y el GSB 18V-25 incorpora protección electrónica del motor.",
+      "Revisa el par y los diámetros de trabajo: el GSB 18V-52 especifica un par blando de 25 Nm y duro de 52 Nm, mientras que el GSB 18V-25 detalla capacidad para tornillos de 10 mm a 35 mm en madera y hasta 10 mm en mampostería y metal (en el GBH 18V-22 el par no consta).",
+      "Verifica el equipamiento suministrado: el GSB 18V-52 incluye batería GBA 18V 2.0Ah, cargador GAL 18V-20, set de AC y maletín L-case, mientras que el GBH 18V-22 trae caja de cartón y el GSB 18V-25 no detalla cargador ni batería en su paquete."
+    ],
+    "bloques": [
+      {
+        "titulo": "Más taladros y martillos para Bosch Professional 18V",
+        "version": "bosch-professional-18v",
+        "categoria": "taladros"
+      }
+    ],
+    "preguntas": [
+      {
+        "pregunta": "¿Qué taladro inalámbrico Bosch Professional 18V incluye batería y cargador?",
+        "respuesta": "En las fichas facilitadas, únicamente el taladro percutor Bosch GSB 18V-52 especifica el suministro con batería GBA 18V 2.0Ah y cargador GAL 18V-20, acompañados de set de AC y maletín L-case. En los otros dos modelos no consta que incluyan batería ni cargador."
+      },
+      {
+        "pregunta": "¿Qué par de apriete declaran los taladros percutores Bosch analizados?",
+        "respuesta": "El taladro percutor GSB 18V-52 declara un par blando de 25 Nm y un par duro de 52 Nm. En el GSB 18V-25 el dato del par de giro no consta, aunque señala capacidad para tornillos de 10 mm a 35 mm en madera y de hasta 10 mm en metal y mampostería."
+      },
+      {
+        "pregunta": "¿Qué funciones de seguridad y trabajo incorpora el martillo GBH 18V-22?",
+        "respuesta": "El GBH 18V-22 cuenta con KickBack Control para evitar atascos imprevistos, función antivibración para absorber el golpeo y compatibilidad con los dispositivos de aspiración con autoencendido GDE 18V-12 o GDE 12."
+      }
+    ],
+    "version": "bosch-professional-18v",
+    "busqueda": "taladro inalambrico bosch",
+    "publicar": "2027-01-02"
   }
 ]
