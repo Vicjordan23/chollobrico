@@ -1,21 +1,21 @@
 {
- "generado": "2027-01-01T13:57:59Z",
+ "generado": "2027-01-01T22:53:12Z",
  "dias": 7,
  "facebook": {
   "pagina": "Chollobrico",
-  "seguidores": 0,
-  "me_gusta": 0,
-  "reels": 27,
-  "reels_leidos": 27,
-  "vistas": 4362
+  "seguidores": 1,
+  "me_gusta": 1,
+  "reels": 29,
+  "reels_leidos": 29,
+  "vistas": 4675
  },
  "instagram": {
   "usuario": "chollo.brico",
   "seguidores": 0,
-  "publicaciones": 40,
-  "reels": 27,
-  "reels_leidos": 27,
-  "vistas": 2588
+  "publicaciones": 43,
+  "reels": 29,
+  "reels_leidos": 29,
+  "vistas": 2979
  },
  "error": null,
  "avisos": null
