@@ -563,8 +563,9 @@
   },
   "video-trastero-brico": {
     "facebook": {
-      "estado": "revisar",
-      "fecha": "2027-01-01 09:01 UTC"
+      "estado": "publicado",
+      "fecha": "2027-01-01 09:01 UTC",
+      "id": "3970214443120686"
     }
   }
 }
