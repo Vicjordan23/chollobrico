@@ -675,5 +675,26 @@
       "hablado": "Si montas los muebles a mano, mira esto.",
       "pantalla": "¿MONTAS MUEBLES A MANO?"
     }
+  },
+  {
+    "id": "video-muse-chollobrico-2027-01-01",
+    "desde": "2027-01-01 20:00",
+    "video": "https://raw.githubusercontent.com/Vicjordan23/chollobrico/main/reels/video-muse-chollobrico-2027-01-01.mp4",
+    "facebook": "Encajar, encaja. A martillazos encaja todo 🔨\n\nIba al revés, pero eso no se lo contamos a nadie.\n\n🌐 Herramientas rebajadas y averías explicadas: https://chollobrico.es/me-vale-mi-bateria?utm_source=facebook&utm_medium=reel&utm_campaign=video-muse-chollobrico-2027-01-01\n📢 Telegram: https://t.me/chollobrico_es\n\nMándaselo a quien mete la batería sin mirar.\n\nAnimación 3D y voces creadas con IA.\n#nilo #baterias #herramientas #bricolaje #humor",
+    "instagram": "Encajar, encaja. A martillazos encaja todo 🔨\n\nIba al revés, pero eso no se lo contamos a nadie.\n\n🌐 Herramientas rebajadas y averías explicadas: chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien mete la batería sin mirar.\n\nAnimación 3D y voces creadas con IA.\n#nilo #baterias #herramientas #bricolaje #humor",
+    "tiktok": "Encajar, encaja. A martillazos encaja todo 🔨\n\nIba al revés, pero eso no se lo contamos a nadie.\n\n🌐 Herramientas rebajadas y averías explicadas: chollobrico.es (enlace en la bio)\n📢 Telegram: @chollobrico_es\n\nMándaselo a quien mete la batería sin mirar.\n\nAnimación 3D y voces creadas con IA.\n#nilo #baterias #herramientas #bricolaje #humor",
+    "telegram": {
+      "texto": "Encajar, encaja. A martillazos encaja todo 🔨\n\nIba al revés, pero eso no se lo contamos a nadie.\n\nMándaselo a quien mete la batería sin mirar.\n\nAnimación 3D y voces creadas con IA.",
+      "botones": [
+        [
+          "📲 Mandárselo a alguien",
+          "https://t.me/share/url?url=https%3A%2F%2Ft.me%2Fchollobrico_es&text=Encajar%2C%20encaja.%20A%20martillazos%20encaja%20todo%20%F0%9F%94%A8"
+        ],
+        [
+          "🌐 Ver Chollobrico",
+          "https://chollobrico.es/me-vale-mi-bateria?utm_source=telegram&utm_medium=reel&utm_campaign=video-muse-chollobrico-2027-01-01"
+        ]
+      ]
+    }
   }
 ]
