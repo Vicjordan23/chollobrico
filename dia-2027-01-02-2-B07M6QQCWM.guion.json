@@ -1,0 +1,208 @@
+{
+ "titulo": "Bosch PRO Cargador GAL 18V-40 | 37,99 €",
+ "estilo": "viral",
+ "marca": "brico",
+ "fecha": "2027-01-02",
+ "sin_telegram": true,
+ "producto": {
+  "asin": "B07M6QQCWM",
+  "nombre": "Bosch PRO Cargador GAL 18V-40",
+  "corto": "Bosch PRO Cargador GAL 18V-40",
+  "precio": "37,99 €",
+  "fecha_precio": "02/01/2027",
+  "ficha_web": "https://chollobrico.es/chollo/bosch-pro-cargador-gal-18v-40",
+  "campana": "brico-flash-bosch-pro-cargador-gal-18v-40",
+  "cierre_titulo": "Lo tienes en",
+  "etiqueta_extra": "#BoschProfessional18V",
+  "frase": "¿La batería se acaba a mitad de faena?"
+ },
+ "resumen": "¿La batería se acaba a mitad de faena?\n👉 Bosch PRO Cargador GAL 18V-40: 37,99 € (-32 %)",
+ "fotos_origen": "Fotos de la ficha de Amazon.es B07M6QQCWM.",
+ "datos": [
+  {
+   "dato": "Precio 37,99 € en Amazon.es",
+   "fuentes": [
+    "https://www.amazon.es/dp/B07M6QQCWM (02/01/2027)"
+   ]
+  }
+ ],
+ "voces": {
+  "narra": {
+   "gemini": "Fenrir",
+   "ritmo": 1.0,
+   "rate": "+12%",
+   "edge": "es-ES-AlvaroNeural",
+   "estilo": "Creador joven hablando a cámara a un amigo, con energía; nada de teletienda"
+  }
+ },
+ "musica": [
+  {
+   "estilo": "electronica"
+  },
+  {
+   "linea": "precio",
+   "desde": "Hoy",
+   "estilo": "epica"
+  }
+ ],
+ "cola": 0.5,
+ "lineas": [
+  {
+   "id": "gancho",
+   "voz": "narra",
+   "pausa": 0.1,
+   "texto": "¿La batería se acaba a mitad de faena?",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "¿SIN BATERÍA\nA MITAD?",
+      "estilo": "gancho",
+      "chip": "-32 % HOY",
+      "fijo": true,
+      "y": 0.235
+     }
+    }
+   ]
+  },
+  {
+   "id": "l0",
+   "voz": "narra",
+   "texto": "tamaño reducido gracias a su moderno diseño.",
+   "planos": [
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "izq",
+     "efecto": "destello",
+     "sonido": "golpe",
+     "rotulo": {
+      "txt": "Diseño compacto",
+      "estilo": "beneficio"
+     }
+    },
+    {
+     "foto": "a04",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der",
+     "desde": "a#1"
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "voz": "narra",
+   "texto": "Compatible con todas las baterías del Professional 18V System de Bosch y con la alianza AMPShare.",
+   "planos": [
+    {
+     "foto": "a03",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "der"
+    },
+    {
+     "foto": "a05",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "sube",
+     "desde": "System#1"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "voz": "narra",
+   "texto": "Hoy, un {32 %|treinta y dos por ciento} más barato: {37,99 €|treinta y siete euros con noventa y nueve}.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "aleja",
+     "rotulo": {
+      "txt": "37,99 €",
+      "estilo": "rebaja",
+      "antes": "55,66 €",
+      "pct": "-32 %",
+      "y": 0.24
+     },
+     "sonido": "caja_registradora"
+    },
+    {
+     "foto": "a02",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "rotulo": {
+      "txt": "37,99 €",
+      "estilo": "rebaja",
+      "antes": "55,66 €",
+      "pct": "-32 %",
+      "y": 0.24,
+      "fijo": true
+     },
+     "desde": "barato#1"
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "voz": "narra",
+   "texto": "Lo tienes en {chollobrico.es|chollo brico punto es}. Mándaselo a quien tenga Bosch Professional 18V.",
+   "planos": [
+    {
+     "foto": "a01",
+     "caja": [
+      0,
+      0,
+      500,
+      500
+     ],
+     "aspecto": 1.0,
+     "mov": "acerca",
+     "modo": "cierre"
+    }
+   ]
+  }
+ ]
+}
