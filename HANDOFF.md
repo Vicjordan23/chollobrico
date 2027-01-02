@@ -140,3 +140,11 @@ Copia del ecosistema Chollo Voltio / Chollesla hecha el 20/12/2026 (decisión de
 - Decisión de vic: las fichas de producto dejan de llevar `noindex` y entran todas en el sitemap (`TODAS_ABIERTAS` en `datos/textos.ts`). La puerta de calidad de antes se llama ahora `fichaConTexto` y solo ordena las fotos de las guías.
 - `/favicon.ico` daba 404: ahora está en `public/`.
 - Medir hacia el 26/1: páginas indexadas y «Rastreada, actualmente sin indexar». Si bajan las guías, poner `TODAS_ABIERTAS` en `false`.
+
+## 02/01/2027 - Páginas como archivos fijos: casi cero consumo en Cloudflare
+- `paginas-fijas.mjs` (igual en Chollesla, Chollo Voltio y Chollobrico) se ejecuta al final de `cf:build` y copia cada página generada a los archivos fijos. Cloudflare los sirve gratis, sin límite y sin CPU. Solo pasan por el Worker `/api`, `/ir`, `/buscar`, `/pinterest`, las redirecciones y las páginas que no existen.
+- `components/Enlace.tsx` es ahora un enlace normal. No importar `next/link`: pediría cada página dos veces.
+- `/api/populares` y `/api/destacado` se copian una hora. Las direcciones típicas de robots (`.php`, `/wp-…`, `/.env`) se contestan con 404 sin gastar CPU.
+- La redirección de www la hace ahora el Worker `chollos-www` (`scripts/www` del repo teslachollos).
+- Se publica desde GitHub («Publicar las webs», repo teslachollos), cada hora si hay cambios o a mano.
+- Deshacer: quitar `&& node paginas-fijas.mjs` de `cf:build` y lanzar «Publicar las webs».
