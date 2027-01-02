@@ -2,7 +2,7 @@
 // el navegador podía enseñar tras un despliegue un HTML antiguo que pide archivos que ya no existen (página en blanco).
 // El HTML y los datos de navegación se revalidan siempre; los archivos de /_next/static siguen cacheados (nombre con hash).
 import opennext from "./.open-next/worker.js";
-import { conCopia } from "./cache-paginas.mjs";
+import { conCopia, respuestaSondeo } from "./cache-paginas.mjs";
 import { atenderBot } from "./bot/bot.mjs";
 import { canalPinterest } from "./pinterest.mjs";
 
@@ -33,6 +33,8 @@ const sinCacheVieja = {
     if (unica) return unica;
     const delBot = await atenderBot(original, env, ctx);
     if (delBot) return delBot;
+    const sondeo = respuestaSondeo(original);
+    if (sondeo) return sondeo;
     const canal = await canalPinterest(original);
     if (canal) return canal;
     const peticion = conRed(original);
